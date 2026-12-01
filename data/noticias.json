@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "30/11/2026 18:54 UTC",
+  "atualizado_em": "01/12/2026 01:09 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 345",
     "edicao": "Edição nº 345",
@@ -11,83 +11,91 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Brasil registra 3.271 novos empregos em outubro e tem pior mês em série iniciada em 2020",
-      "resumo": "Por Luany Galdeano (Folhapress) – O Brasil gerou apenas 3.271 postos de trabalho formais em outubro, uma queda de 96% em comparação com igual mês do ano passado, segundo dados do Caged (Cadastro Geral de Empregados e...",
-      "url": "https://iclnoticias.com.br/economia/brasil-registra-3271-novos-empregos-em/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/11/carteira-de-trabalho-digital_mcamgo_abr_240620211818-6-1.webp",
-      "data": "Mon, 30 Nov 2026"
+      "titulo": "Justiça Militar expulsa militares condenados por corrupção e estupro, mas mantém pensões",
+      "resumo": "Por Cleber Lourenço O Superior Tribunal Militar (STM) determinou, por unanimidade, a perda do posto e da patente de dois capitães das Forças Armadas condenados por corrupção e estupro, mas preservou expressamente o...",
+      "url": "https://iclnoticias.com.br/justica-militar-expulsa-militares-condenados-por-corrupcao-e-estupro-mas-mantem-pensoes/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/11/1_militares-43151905.webp",
+      "data": "Tue, 01 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "‘Não somos herança das Missões’: o encontro Mbya Guarani e a luta por reparação histórica",
-      "resumo": "“Não somos herança das Missões. Nossa história começou antes e não terminou com elas”. A faixa pendurada em frente ao palco do Encontro Mbya Guarani reflete o espírito do evento e a luta que os guaranis travam há 400...",
-      "url": "https://www.brasildefato.com.br/2026/11/30/nao-somos-heranca-das-missoes-o-encontro-mbya-guarani-e-a-luta-por-reparacao-historica/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-27-at-191725-66c5723c.webp",
-      "data": "Mon, 30 Nov 2026"
+      "titulo": "Vitória da direita na Espanha abre caminho para ‘tesouraço’ e corte de gastos sociais ao estilo Milei, avalia professor",
+      "resumo": "Pedro Velasco pondera que nem mesmo os ganhos nas políticas sociais foram suficientes para dar vitória a Sánchez Fonte",
+      "url": "https://www.brasildefato.com.br/2026/11/30/vitoria-da-direita-na-espanha-abre-caminho-para-tesouraco-e-corte-de-gastos-sociais-ao-estilo-milei-avalia-professor/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/10/afp20261003herediasanchez-marchove261003npuhbv1midresmarchoverthehousingc-79db8b1c.webp",
+      "data": "Tue, 01 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Brasil registra 3.271 novos empregos em outubro e tem pior mês em série iniciada em 2020",
-      "resumo": "Por Luany Galdeano (Folhapress) – O Brasil gerou apenas 3.271 postos de trabalho formais em outubro, uma queda de 96% em comparação com igual mês do ano passado, segundo dados do Caged (Cadastro Geral de Empregados e...",
-      "url": "https://iclnoticias.com.br/economia/brasil-registra-3271-novos-empregos-em/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/11/carteira-de-trabalho-digital_mcamgo_abr_240620211818-6-1.webp",
-      "data": "Mon, 30 Nov 2026"
+      "titulo": "Justiça Militar expulsa militares condenados por corrupção e estupro, mas mantém pensões",
+      "resumo": "Por Cleber Lourenço O Superior Tribunal Militar (STM) determinou, por unanimidade, a perda do posto e da patente de dois capitães das Forças Armadas condenados por corrupção e estupro, mas preservou expressamente o...",
+      "url": "https://iclnoticias.com.br/justica-militar-expulsa-militares-condenados-por-corrupcao-e-estupro-mas-mantem-pensoes/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/11/1_militares-43151905.webp",
+      "data": "Tue, 01 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "MP pede rejeição das contas de Michelle Bolsonaro e aponta omissões de R$ 160 mil",
-      "resumo": "Por Cleber Lourenço O Ministério Público Eleitoral pediu que a Justiça rejeite as contas da campanha de Michelle Bolsonaro (PL-DF), eleita senadora em outubro. A Procuradoria identificou mais de R$ 160 mil em receitas e...",
-      "url": "https://iclnoticias.com.br/mp-pede-rejeicao-das-contas-de-michelle/",
+      "titulo": "Lula anuncia Geraldo Alckmin como ministro da Segurança Pública",
+      "resumo": "Por Raquel Lopes e Mariana Brasil (Folhapress) – O presidente Lula (PT) anunciou nesta segunda-feira (30) que o vice-presidente Geraldo Alckmin comandará o novo Ministério da Segurança Pública. Lula havia condicionado a...",
+      "url": "https://iclnoticias.com.br/alckmin-ministro-seguranca-publica-lula/",
       "imagem": "",
-      "data": "Mon, 30 Nov 2026"
+      "data": "Tue, 01 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Janja é nomeada coordenadora da posse de Lula em comissão com outras 13 pessoas",
-      "resumo": "Por Caio Spechoto (Folhapress) – A primeira-dama, Janja, foi oficialmente nomeada coordenadora do grupo que organiza a cerimônia de posse do presidente Lula (PT), em portaria publicada nesta segunda-feira (30) no Diário...",
-      "url": "https://iclnoticias.com.br/janja-e-nomeada-coordenadora-da-posse-de-lula/",
+      "titulo": "Criado na periferia de SP, doutorando da Unicamp viraliza com ‘foto de cria’",
+      "resumo": "Criado na comunidade de Heliópolis, na zona sul de São Paulo, o pesquisador Gregory Alexandre, de 32 anos, ganhou repercussão nas redes sociais após a divulgação de uma fotografia no convite para a defesa de sua tese de...",
+      "url": "https://iclnoticias.com.br/criado-heliopolis-doutorando-unicamp-viraliza/",
       "imagem": "",
-      "data": "Mon, 30 Nov 2026"
+      "data": "Tue, 01 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "TCU identifica 8.499 armas em nome de mortos, e controle tem pendências para Lula 4",
-      "resumo": "Por Raquel Lopes (Folhapress) – O TCU (Tribunal de Contas da União) identificou 8.499 armas de fogo registradas em nome de pessoas mortas há mais de 90 dias que ainda constavam como regulares no sistema do Exército. O...",
-      "url": "https://iclnoticias.com.br/tcu-identifica-8-499-armas-em-nome-de-mortos/",
+      "titulo": "Partidos registram maior entrada de filiados em 12 anos; só 3 de cada 10 integrantes são mulheres",
+      "resumo": "Por João Pedro Abdo (Folhapress) – Entre novembro de 2025 e outubro de 2026, mês das eleições, os partidos receberam 265 mil novos filiados, mais do que em qualquer ano de eleição geral desde 2014, segundo levantamento...",
+      "url": "https://iclnoticias.com.br/partidos-registram-maior-entrada-de-filiados/",
+      "imagem": "",
+      "data": "Tue, 01 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Vitória da direita na Espanha abre caminho para ‘tesouraço’ e corte de gastos sociais ao estilo Milei, avalia professor",
+      "resumo": "Pedro Velasco pondera que nem mesmo os ganhos nas políticas sociais foram suficientes para dar vitória a Sánchez Fonte",
+      "url": "https://www.brasildefato.com.br/2026/11/30/vitoria-da-direita-na-espanha-abre-caminho-para-tesouraco-e-corte-de-gastos-sociais-ao-estilo-milei-avalia-professor/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/10/afp20261003herediasanchez-marchove261003npuhbv1midresmarchoverthehousingc-79db8b1c.webp",
+      "data": "Tue, 01 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "43% dos feminicídios registrados no Paraná aparecem como ‘passionais’ em base oficial",
+      "resumo": "Em uma tabela com centenas de linhas — cada uma destinada ao assassinato de uma mulher por sua condição de mulher no Paraná —, colunas separam informações relevantes sobre os crimes, como o número de registro do boletim...",
+      "url": "https://www.brasildefato.com.br/2026/11/30/43-dos-feminicidios-registrados-no-parana-aparecem-como-passionais-em-base-oficial/",
+      "imagem": "",
+      "data": "Tue, 01 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "‘Nem um passo atrás’: milhares protestam na Espanha contra vitória do PP e Vox",
+      "resumo": "Após a vitória do Partido Popular (PP) aliado ao partido de extrema-direita Vox, milhares de pessoas foram às ruas nesta segunda-feira (30) protestar em diferentes cidades espanholas. Diversas organizações, incluindo o...",
+      "url": "https://www.brasildefato.com.br/2026/11/30/nem-um-passo-atras-milhares-protestam-na-espanha-contra-vitoria-do-pp-e-vox/",
       "imagem": "",
       "data": "Mon, 30 Nov 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "‘Não somos herança das Missões’: o encontro Mbya Guarani e a luta por reparação histórica",
-      "resumo": "“Não somos herança das Missões. Nossa história começou antes e não terminou com elas”. A faixa pendurada em frente ao palco do Encontro Mbya Guarani reflete o espírito do evento e a luta que os guaranis travam há 400...",
-      "url": "https://www.brasildefato.com.br/2026/11/30/nao-somos-heranca-das-missoes-o-encontro-mbya-guarani-e-a-luta-por-reparacao-historica/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-27-at-191725-66c5723c.webp",
-      "data": "Mon, 30 Nov 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Com bombas de gás lacrimogêneo, Brigada Militar reprime protesto de servidores em São Leopoldo (RS)",
-      "resumo": "A Brigada Militar utilizou bombas de gás lacrimogêneo e de efeito moral contra servidores municipais de São Leopoldo, na região Metropolitana de Porto Alegre, na manhã desta segunda-feira (30). Os trabalhadores estavam...",
-      "url": "https://www.brasildefato.com.br/2026/11/30/com-bombas-de-gas-lacrimogeneo-brigada-militar-reprime-protesto-de-servidores-em-sao-leopoldo-rs/",
+      "titulo": "Lula anuncia Geraldo Alckmin como ministro da Segurança Pública",
+      "resumo": "O vice-presidente da República, Geraldo Alckmin (PSB), será o novo ministro da Segurança Pública, conforme anúncio oficial do presidente Luiz Inácio Lula da Silva (PT), após audiência entre os dois, nesta segunda-feira...",
+      "url": "https://www.brasildefato.com.br/2026/11/30/lula-anuncia-geraldo-alckmin-como-ministro-da-seguranca-publica/",
       "imagem": "",
       "data": "Mon, 30 Nov 2026"
     },
     {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Governo federal amplia para R$ 20,6 milhões o apoio a Tupanciretã (RS) após temporal",
-      "resumo": "O governo federal ampliou para R$ 20,6 milhões os recursos destinados à recuperação de Tupanciretã, na região central do Rio Grande do Sul, após o temporal que atingiu o município na madrugada de 20 de novembro. O...",
-      "url": "https://www.brasildefato.com.br/2026/11/30/governo-federal-amplia-para-r-206-milhoes-o-apoio-a-tupancireta-rs-apos-temporal/",
-      "imagem": "",
-      "data": "Mon, 30 Nov 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Livramento (RS) busca se unir para salvar a Biblioteca Municipal e os quadros de grandes artistas que estão abandonados",
-      "resumo": "O jornalista, escritor e historiador Marlon Gonsalves Aseff, 59 anos, com forte atuação em Sant’Ana do Livramento, é mais uma voz que denuncia o descaso do município com a cultura, o fechamento da Biblioteca Municipal e...",
-      "url": "https://www.brasildefato.com.br/2026/11/30/livramento-rs-busca-se-unir-para-salvar-a-biblioteca-municipal-e-os-quadros-de-grandes-artistas-que-estao-abandonados/",
+      "veiculo": "Jornal A Verdade",
+      "titulo": "Polícia de Tarcisio de Freitas ataca e tortura mulheres em São Paulo",
+      "resumo": "Mesmo com a repressão da Polícia fascista do governador Tarcisio de Freitas às mulheres trabalhadoras, o Movimento Olga Benario segue na luta contra os feminicídios e a violência contras às mulheres, organizando novos...",
+      "url": "https://averdade.org.br/2026/11/policia-de-tarcisio-de-freitas-ataca-e-tortura-mulheres-em-sao-paulo/",
       "imagem": "",
       "data": "Mon, 30 Nov 2026"
     },
@@ -98,14 +106,6 @@
       "url": "https://averdade.org.br/2026/11/estudantes-combatem-controle-de-gremios-em-sao-paulo/",
       "imagem": "",
       "data": "Mon, 30 Nov 2026"
-    },
-    {
-      "veiculo": "Jornal A Verdade",
-      "titulo": "Prefeitura de Mogi das Cruzes quer fechar abrigo para mulheres",
-      "resumo": "Mesmo com alta de 31,89% nos casos de violência doméstica na cidade, a gestão municipal decidiu fechar o único abrigo municipal sigiloso em 31 de dezembro de 2026, reduzindo drasticamente as vagas de proteção....",
-      "url": "https://averdade.org.br/2026/11/prefeitura-de-mogi-das-cruzes-quer-fechar-abrigo-para-mulheres/",
-      "imagem": "",
-      "data": "Sun, 29 Nov 2026"
     }
   ]
 }
