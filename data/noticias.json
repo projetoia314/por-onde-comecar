@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "02/12/2026 08:03 UTC",
+  "atualizado_em": "02/12/2026 13:48 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 345",
     "edicao": "Edição nº 345",
@@ -11,60 +11,76 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "As quatro pessoas que habitam uma relação",
-      "resumo": "Nem sempre o conflito está entre duas pessoas. Às vezes, está entre as diferentes versões de nós mesmos que tentam ocupar o mesmo espaço. Quantos relacionamentos terminam diariamente? E quantos casais de gerações...",
-      "url": "https://iclnoticias.com.br/as-quatro-pessoas-que-habitam-uma-relacao/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/11/pixel2013-portrait-3033408-scaled.webp",
+      "titulo": "Trabuco e Durigan se reúnem em Brasília, em meio à transição na Fazenda e discussão de novo ajuste",
+      "resumo": "Por Luany Galdeano (Folhapress) – O ministro da Fazenda, Dario Durigan, e o futuro titular da pasta, Luiz Carlos Trabuco, se reúnem nesta quarta-feira (2) em Brasília. A expectativa é que ele inicie com Durigan as...",
+      "url": "https://iclnoticias.com.br/economia/trabuco-e-durigan-se-reunem-brasilia/",
+      "imagem": "",
       "data": "Wed, 02 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Brasil refém do rentismo: ‘Elite não tem interesse na produção’",
-      "resumo": "Apesar da distância temporal e das transformações do mundo, o pensamento de Karl Marx se conecta com a atualidade e, mais que isso, traz muitos elementos para compreender o debate econômico que dominou o Brasil nos...",
-      "url": "https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/01/brasil-refem-do-rentismo-elite-nao-tem-interesse-na-producao/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/06/marx-924f00a2.webp",
+      "titulo": "O custo de esperar a próxima enchente",
+      "resumo": "Em 1941, Porto Alegre viu escolas, cinemas e até vagões de trem se transformarem em abrigos. Cerca de 70 mil pessoas, um quarto da população da cidade, tiveram de deixar suas casas. A enchente atingiu a Usina do...",
+      "url": "https://www.brasildefato.com.br/2026/12/02/o-custo-de-esperar-a-proxima-enchente/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/09/enchentesrs1-a2561cb7.webp",
       "data": "Wed, 02 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "As quatro pessoas que habitam uma relação",
-      "resumo": "Nem sempre o conflito está entre duas pessoas. Às vezes, está entre as diferentes versões de nós mesmos que tentam ocupar o mesmo espaço. Quantos relacionamentos terminam diariamente? E quantos casais de gerações...",
-      "url": "https://iclnoticias.com.br/as-quatro-pessoas-que-habitam-uma-relacao/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/11/pixel2013-portrait-3033408-scaled.webp",
-      "data": "Wed, 02 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Após proibição das bets por Lula, 97% dos apostadores abandonaram ou reduziram jogos",
-      "resumo": "A proibição das bets pelo governo do presidente Luiz Inácio Lula da Silva (PT) levou 97,1% dos apostadores acompanhados em uma pesquisa da Universidade Estadual de Campinas (Unicamp) a abandonar os jogos de azar online...",
-      "url": "https://iclnoticias.com.br/economia/apos-proibicao-das-bets-por-lula-97/",
+      "titulo": "Trabuco e Durigan se reúnem em Brasília, em meio à transição na Fazenda e discussão de novo ajuste",
+      "resumo": "Por Luany Galdeano (Folhapress) – O ministro da Fazenda, Dario Durigan, e o futuro titular da pasta, Luiz Carlos Trabuco, se reúnem nesta quarta-feira (2) em Brasília. A expectativa é que ele inicie com Durigan as...",
+      "url": "https://iclnoticias.com.br/economia/trabuco-e-durigan-se-reunem-brasilia/",
       "imagem": "",
       "data": "Wed, 02 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Empresa suspeita de pirâmide foi denunciada quando Paulo Guedes ainda era ministro",
-      "resumo": "Por Cleber Lourenço A OnilX, grupo empresarial alvo de uma operação da Polícia Federal na terça-feira (01) por suspeita de operar uma pirâmide financeira envolvendo criptomoedas, já havia sido denunciada às autoridades...",
-      "url": "https://iclnoticias.com.br/empresa-piramide-denunciada-guedes-ministro/",
+      "titulo": "PIB do Brasil tem queda de 0,4% no terceiro trimestre",
+      "resumo": "Por Leonardo Vieceli e Douglas Gavras (Folhapress) – O PIB (Produto Interno Bruto) do Brasil teve queda de 0,4% no terceiro trimestre de 2026, na comparação com os três meses imediatamente anteriores, apontam dados...",
+      "url": "https://iclnoticias.com.br/economia/pib-do-brasil-tem-queda/",
       "imagem": "",
       "data": "Wed, 02 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Mendonça ignorou PGR e informe de ministro do STJ ao arquivar casos de Cláudio Castro",
-      "resumo": "Ao decidir a favor de Cláudio Castro, ex-governador do Rio, o ministro André Mendonça, do Supremo Tribunal Federal (STF), foi contra o parecer da Procuradoria-Geral da República (PGR) e também contra a informação do...",
-      "url": "https://iclnoticias.com.br/mendonca-ignorou-pgr-e-informe-de-ministro-stj/",
+      "titulo": "Lula orienta Alckmin a priorizar combate às finanças de facções na Segurança Pública",
+      "resumo": "Por Caio Spechoto e Augusto Tenório (Folhapress) – O presidente Luiz Inácio Lula da Silva (PT) instruiu o vice-presidente Geraldo Alckmin (PSB) a focar sua gestão no novo Ministério da Segurança Pública em ações para...",
+      "url": "https://iclnoticias.com.br/lula-orienta-alckmin-priorizar-financas-faccoes/",
+      "imagem": "",
+      "data": "Wed, 02 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Frente fria provoca novos temporais no Centro-Sul nesta quarta-feira (2)",
+      "resumo": "A passagem de uma frente fria aumenta o risco de temporais em áreas do Sul, Sudeste e Centro-Oeste nesta quarta-feira (2). Segundo o INMET, a previsão indica chuva forte, grandes volumes de precipitação e rajadas de...",
+      "url": "https://iclnoticias.com.br/frente-fria-provoca-novos-temporais/",
+      "imagem": "",
+      "data": "Wed, 02 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "O custo de esperar a próxima enchente",
+      "resumo": "Em 1941, Porto Alegre viu escolas, cinemas e até vagões de trem se transformarem em abrigos. Cerca de 70 mil pessoas, um quarto da população da cidade, tiveram de deixar suas casas. A enchente atingiu a Usina do...",
+      "url": "https://www.brasildefato.com.br/2026/12/02/o-custo-de-esperar-a-proxima-enchente/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/09/enchentesrs1-a2561cb7.webp",
+      "data": "Wed, 02 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "‘Como um filme apocalíptico’: moradores de Santarém relatam cotidiano com aumento das queimadas no Pará",
+      "resumo": "Um amanhecer coberto por uma neblina de fuligem que não deixa ver a outra margem do rio Tapajós, pessoas com falta de ar, olhos e narizes irritados, problemas para dormir, roupas cheirando à fumaça e moradores evitando...",
+      "url": "https://www.brasildefato.com.br/2026/12/02/como-um-filme-apocaliptico-moradores-de-santarem-relatam-cotidiano-com-aumento-das-queimadas-no-para/",
       "imagem": "",
       "data": "Wed, 02 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
       "titulo": "Brasil refém do rentismo: ‘Elite não tem interesse na produção’",
-      "resumo": "Apesar da distância temporal e das transformações do mundo, o pensamento de Karl Marx se conecta com a atualidade e, mais que isso, traz muitos elementos para compreender o debate econômico que dominou o Brasil nos...",
+      "resumo": "Brasil refém do rentismo: 'Elite não tem interesse na produção' Fonte",
       "url": "https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/01/brasil-refem-do-rentismo-elite-nao-tem-interesse-na-producao/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/06/marx-924f00a2.webp",
+      "imagem": "",
       "data": "Wed, 02 Dec 2026"
     },
     {
@@ -72,22 +88,6 @@
       "titulo": "A confusão entre a tecnologia e um modelo de negócios",
       "resumo": "Na última quarta-feira (25), o Ministério das Comunicações comemorou uma marca histórica: o Brasil atingiu 1 gigawatt de energia elétrica contratada para data centers, com projeção de chegar a 1,5 GW já em 2027, puxado...",
       "url": "https://www.brasildefato.com.br/colunista/rafael-da-guia/2026/12/01/a-confusao-entre-a-tecnologia-e-um-modelo-de-negocios/",
-      "imagem": "",
-      "data": "Wed, 02 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Lula avança na montagem do quarto governo; veja os cotados para a próxima leva",
-      "resumo": "O presidente Luiz Inácio Lula da Silva (PT) intensificou nesta terça-feira (1º) as negociações para a composição de seu quarto governo. Após definir o comando do Ministério da Fazenda, o presidente passou a conduzir...",
-      "url": "https://www.brasildefato.com.br/2026/12/01/lula-avanca-na-montagem-do-quarto-governo-veja-os-cotados-para-a-proxima-leva/",
-      "imagem": "",
-      "data": "Wed, 02 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Olhando para o futuro, Lula leva Boulos e parte da ‘Revolução Solidária’ do Psol para o PT",
-      "resumo": "O ministro da Secretaria-Geral da Presidência da República, Guilherme Boulos (Psol), decidiu deixar o atual partido para se filiar ao Partido dos Trabalhadores (PT). Junto com ele, devem sair alguns nomes da corrente...",
-      "url": "https://www.brasildefato.com.br/2026/12/01/olhando-para-o-futuro-lula-leva-boulos-e-parte-da-revolucao-solidaria-do-psol-para-o-pt/",
       "imagem": "",
       "data": "Wed, 02 Dec 2026"
     },
