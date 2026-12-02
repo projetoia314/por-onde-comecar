@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "02/12/2026 13:48 UTC",
+  "atualizado_em": "02/12/2026 19:45 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 345",
     "edicao": "Edição nº 345",
@@ -11,83 +11,83 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Trabuco e Durigan se reúnem em Brasília, em meio à transição na Fazenda e discussão de novo ajuste",
-      "resumo": "Por Luany Galdeano (Folhapress) – O ministro da Fazenda, Dario Durigan, e o futuro titular da pasta, Luiz Carlos Trabuco, se reúnem nesta quarta-feira (2) em Brasília. A expectativa é que ele inicie com Durigan as...",
-      "url": "https://iclnoticias.com.br/economia/trabuco-e-durigan-se-reunem-brasilia/",
-      "imagem": "",
+      "titulo": "Manual orienta mercado de turismo para receber animais de estimação",
+      "resumo": "Por Fabíola Sinimbú – Agência Brasil O Ministério do Turismo lançou nesta quarta-feira (2) o Manual de Boas Práticas para o Turismo Pet Friendly. A publicação reúne orientações e regulamentos para que o setor de turismo...",
+      "url": "https://iclnoticias.com.br/manual-orienta-mercado-de-turismo-para-receber/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/pets_doacao_25.webp",
       "data": "Wed, 02 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "O custo de esperar a próxima enchente",
-      "resumo": "Em 1941, Porto Alegre viu escolas, cinemas e até vagões de trem se transformarem em abrigos. Cerca de 70 mil pessoas, um quarto da população da cidade, tiveram de deixar suas casas. A enchente atingiu a Usina do...",
-      "url": "https://www.brasildefato.com.br/2026/12/02/o-custo-de-esperar-a-proxima-enchente/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/09/enchentesrs1-a2561cb7.webp",
+      "titulo": "Coletivo Angu de Teatro apresenta seu primeiro espetáculo inédito em dez anos no Recife",
+      "resumo": "'Infâmia' marca retorno do grupo em novas dramaturgias e conta com texto escrito por Marcelino Freire e Newton Moreno Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/02/coletivo-angu-de-teatro-apresenta-seu-primeiro-espetaculo-inedito-em-dez-anos-no-recife/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/infamia-foto-jessica-mendes-b7c43b5f-scaled.webp",
       "data": "Wed, 02 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Trabuco e Durigan se reúnem em Brasília, em meio à transição na Fazenda e discussão de novo ajuste",
-      "resumo": "Por Luany Galdeano (Folhapress) – O ministro da Fazenda, Dario Durigan, e o futuro titular da pasta, Luiz Carlos Trabuco, se reúnem nesta quarta-feira (2) em Brasília. A expectativa é que ele inicie com Durigan as...",
-      "url": "https://iclnoticias.com.br/economia/trabuco-e-durigan-se-reunem-brasilia/",
+      "titulo": "Manual orienta mercado de turismo para receber animais de estimação",
+      "resumo": "Por Fabíola Sinimbú – Agência Brasil O Ministério do Turismo lançou nesta quarta-feira (2) o Manual de Boas Práticas para o Turismo Pet Friendly. A publicação reúne orientações e regulamentos para que o setor de turismo...",
+      "url": "https://iclnoticias.com.br/manual-orienta-mercado-de-turismo-para-receber/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/pets_doacao_25.webp",
+      "data": "Wed, 02 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Buffett acumulou bilhões pagando poucos impostos e destina fortuna a fundações dos filhos",
+      "resumo": "Por Felipe Rabioglio O investidor americano Warren Buffett, sétimo homem mais rico do mundo, morreu nesta terça-feira (1º), aos 96 anos, deixando uma fortuna estimada em US$ 157,5 bilhões, segundo a Forbes. Conhecido...",
+      "url": "https://iclnoticias.com.br/economia/fortuna-de-warren-buffett-sera-doada/",
       "imagem": "",
       "data": "Wed, 02 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "PIB do Brasil tem queda de 0,4% no terceiro trimestre",
-      "resumo": "Por Leonardo Vieceli e Douglas Gavras (Folhapress) – O PIB (Produto Interno Bruto) do Brasil teve queda de 0,4% no terceiro trimestre de 2026, na comparação com os três meses imediatamente anteriores, apontam dados...",
-      "url": "https://iclnoticias.com.br/economia/pib-do-brasil-tem-queda/",
+      "titulo": "Brasil sobe no IDH, mas patina em novo índice ambiental da ONU",
+      "resumo": "Por Ana Paula Branco (Folhapress) – O Brasil está a 0,002 ponto de entrar no grupo de países com desenvolvimento humano muito alto, mas ainda enfrenta dificuldades para converter seus avanços sociais e econômicos em um...",
+      "url": "https://iclnoticias.com.br/brasil-sobe-no-idh/",
       "imagem": "",
       "data": "Wed, 02 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Lula orienta Alckmin a priorizar combate às finanças de facções na Segurança Pública",
-      "resumo": "Por Caio Spechoto e Augusto Tenório (Folhapress) – O presidente Luiz Inácio Lula da Silva (PT) instruiu o vice-presidente Geraldo Alckmin (PSB) a focar sua gestão no novo Ministério da Segurança Pública em ações para...",
-      "url": "https://iclnoticias.com.br/lula-orienta-alckmin-priorizar-financas-faccoes/",
-      "imagem": "",
-      "data": "Wed, 02 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Frente fria provoca novos temporais no Centro-Sul nesta quarta-feira (2)",
-      "resumo": "A passagem de uma frente fria aumenta o risco de temporais em áreas do Sul, Sudeste e Centro-Oeste nesta quarta-feira (2). Segundo o INMET, a previsão indica chuva forte, grandes volumes de precipitação e rajadas de...",
-      "url": "https://iclnoticias.com.br/frente-fria-provoca-novos-temporais/",
+      "titulo": "Reportagens do ICL Notícias são liberadas pela Justiça após tentativa de censura",
+      "resumo": "A Justiça do Distrito Federal derrubou restrições impostas a duas reportagens do Núcleo Investigativo do ICL Notícias, sobre a participação de uma mulher que afirmou ser, em um primeiro momento, empregada doméstica na...",
+      "url": "https://iclnoticias.com.br/reportagens-icl-noticias-liberadas-justica/",
       "imagem": "",
       "data": "Wed, 02 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "O custo de esperar a próxima enchente",
-      "resumo": "Em 1941, Porto Alegre viu escolas, cinemas e até vagões de trem se transformarem em abrigos. Cerca de 70 mil pessoas, um quarto da população da cidade, tiveram de deixar suas casas. A enchente atingiu a Usina do...",
-      "url": "https://www.brasildefato.com.br/2026/12/02/o-custo-de-esperar-a-proxima-enchente/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/09/enchentesrs1-a2561cb7.webp",
+      "titulo": "Coletivo Angu de Teatro apresenta seu primeiro espetáculo inédito em dez anos no Recife",
+      "resumo": "'Infâmia' marca retorno do grupo em novas dramaturgias e conta com texto escrito por Marcelino Freire e Newton Moreno Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/02/coletivo-angu-de-teatro-apresenta-seu-primeiro-espetaculo-inedito-em-dez-anos-no-recife/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/infamia-foto-jessica-mendes-b7c43b5f-scaled.webp",
       "data": "Wed, 02 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "‘Como um filme apocalíptico’: moradores de Santarém relatam cotidiano com aumento das queimadas no Pará",
-      "resumo": "Um amanhecer coberto por uma neblina de fuligem que não deixa ver a outra margem do rio Tapajós, pessoas com falta de ar, olhos e narizes irritados, problemas para dormir, roupas cheirando à fumaça e moradores evitando...",
-      "url": "https://www.brasildefato.com.br/2026/12/02/como-um-filme-apocaliptico-moradores-de-santarem-relatam-cotidiano-com-aumento-das-queimadas-no-para/",
+      "titulo": "Atraso nas compras públicas atinge renda da agricultura familiar no Paraná",
+      "resumo": "Um atraso na homologação das chamadas públicas para compra de alimentos da agricultura familiar no Paraná mantém famílias agricultoras em incerteza. As compras para merenda escolar, por meio da Fundação para o...",
+      "url": "https://www.brasildefato.com.br/2026/12/02/atraso-nas-compras-publicas-atinge-renda-da-agricultura-familiar-no-parana/",
       "imagem": "",
       "data": "Wed, 02 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Brasil refém do rentismo: ‘Elite não tem interesse na produção’",
-      "resumo": "Brasil refém do rentismo: 'Elite não tem interesse na produção' Fonte",
-      "url": "https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/01/brasil-refem-do-rentismo-elite-nao-tem-interesse-na-producao/",
+      "titulo": "Dez questões sobre a dívida pública",
+      "resumo": "Debaixo do céu e da lua não há firmeza alguma– Provérbio popular português *Valerio Arcary é professor titular no Instituto Federal de São Paulo (IFSP), militante da Resistência/Psol e autor de “O Martelo da história”,...",
+      "url": "https://www.brasildefato.com.br/colunista/valerio-arcary/2026/12/02/dez-questoes-sobre-a-divida-publica/",
       "imagem": "",
       "data": "Wed, 02 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "A confusão entre a tecnologia e um modelo de negócios",
-      "resumo": "Na última quarta-feira (25), o Ministério das Comunicações comemorou uma marca histórica: o Brasil atingiu 1 gigawatt de energia elétrica contratada para data centers, com projeção de chegar a 1,5 GW já em 2027, puxado...",
-      "url": "https://www.brasildefato.com.br/colunista/rafael-da-guia/2026/12/01/a-confusao-entre-a-tecnologia-e-um-modelo-de-negocios/",
+      "titulo": "Delcy Rodríguez anuncia indulto a presos por violência política e ‘criminalização da pobreza’",
+      "resumo": "Presidenta em exercício da Venezuela não detalhou os critérios e o número de eventuais beneficiários da medida Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/02/delcy-rodriguez-anuncia-indulto-a-presos-por-violencia-politica-e-criminalizacao-da-pobreza/",
       "imagem": "",
       "data": "Wed, 02 Dec 2026"
     },
@@ -101,11 +101,11 @@
     },
     {
       "veiculo": "Jornal A Verdade",
-      "titulo": "Sabesp deixa de pagar horas extras aos trabalhadores enquanto multiplica bônus milionários da diretoria",
-      "resumo": "A privatização da Sabesp, apresentada pelo governo Tarcísio de Freitas e pelos defensores da iniciativa privada como caminho para modernizar a empresa e aumentar sua eficiência, começa a revelar uma realidade bastante...",
-      "url": "https://averdade.org.br/2026/12/sabesp-deixa-de-pagar-horas-extras-aos-trabalhadores-enquanto-multiplica-bonus-milionarios-da-diretoria/",
+      "titulo": "Polícia de Tarcisio de Freitas ataca e tortura mulheres em São Paulo",
+      "resumo": "Mesmo com a repressão da Polícia fascista do governador Tarcisio de Freitas às mulheres trabalhadoras, o Movimento Olga Benario segue na luta contra os feminicídios e contra a violência contras às mulheres, organizando...",
+      "url": "https://averdade.org.br/2026/11/policia-de-tarcisio-de-freitas-ataca-e-tortura-mulheres-em-sao-paulo/",
       "imagem": "",
-      "data": "Tue, 01 Dec 2026"
+      "data": "Mon, 30 Nov 2026"
     }
   ]
 }
