@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "04/12/2026 06:58 UTC",
+  "atualizado_em": "04/12/2026 13:03 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 345",
     "edicao": "Edição nº 345",
@@ -11,28 +11,36 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Após privatização, câmaras municipais têm onda inédita de CPIs contra a Sabesp em SP",
-      "resumo": "Por Kaique Dalapola – Brasil de Fato Em um movimento sem precedentes na história do saneamento básico paulista, câmaras municipais de diversas cidades do estado de São Paulo instauraram Comissões Parlamentares de...",
-      "url": "https://iclnoticias.com.br/apos-privatizacao-tarcisio-camaras-municipais/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/sabesp-814c467e.webp",
+      "titulo": "Temporais avançam pelo Brasil e mantêm risco de enchentes nesta sexta-feira (4)",
+      "resumo": "A previsão do tempo para esta sexta-feira (4) aponta para a continuidade das chuvas fortes em diferentes regiões do Brasil, segundo o Inmet. No Norte, o Acre e o sul do Amazonas devem registrar volumes elevados, com...",
+      "url": "https://iclnoticias.com.br/temporais-avancam-pelo-brasil/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2025/12/chuva_2601214141_0.webp",
       "data": "Fri, 04 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Crise humanitária dos Yanomami foi agravada por ação do PCC e CV no território, mostra estudo",
-      "resumo": "Rodrigo Chagas fala sobre a entrada das facções no garimpo e os impactos para os povos indígenas Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/03/crise-humanitaria-dos-yanomami-foi-agravada-por-acao-do-pcc-e-cv-no-territorio-mostra-estudo/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/10/yanomami-6-aadf1163.webp",
+      "titulo": "Há mais de 10 anos sem ganho acima da inflação, trabalhadores da Copergás ameaçam greve em Pernambuco",
+      "resumo": "Líder sindical diz que acionistas privados têm ditado as regras na companhia; categoria rejeita proposta sem ganho real Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/04/ha-mais-de-10-anos-sem-ganho-acima-da-inflacao-trabalhadores-da-copergas-ameacam-greve-em-pernambuco/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-11-06-at-161452-37197c6a.webp",
       "data": "Fri, 04 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Após privatização, câmaras municipais têm onda inédita de CPIs contra a Sabesp em SP",
-      "resumo": "Por Kaique Dalapola – Brasil de Fato Em um movimento sem precedentes na história do saneamento básico paulista, câmaras municipais de diversas cidades do estado de São Paulo instauraram Comissões Parlamentares de...",
-      "url": "https://iclnoticias.com.br/apos-privatizacao-tarcisio-camaras-municipais/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/sabesp-814c467e.webp",
+      "titulo": "Temporais avançam pelo Brasil e mantêm risco de enchentes nesta sexta-feira (4)",
+      "resumo": "A previsão do tempo para esta sexta-feira (4) aponta para a continuidade das chuvas fortes em diferentes regiões do Brasil, segundo o Inmet. No Norte, o Acre e o sul do Amazonas devem registrar volumes elevados, com...",
+      "url": "https://iclnoticias.com.br/temporais-avancam-pelo-brasil/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2025/12/chuva_2601214141_0.webp",
+      "data": "Fri, 04 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "STF deve deixar para 2027 discussão sobre abertura de investigação de ministros por elo com Master",
+      "resumo": "Por Constança Rezende e Ana Pompeu (Folhapress)- A expectativa no STF (Supremo Tribunal Federal) é a de que os relatórios sobre as suspeitas envolvendo as relações de seus ministros com o Banco Master sejam avaliados em...",
+      "url": "https://iclnoticias.com.br/stf-deixa-2027-abertura-investigacao-ministros/",
+      "imagem": "",
       "data": "Fri, 04 Dec 2026"
     },
     {
@@ -45,17 +53,33 @@
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Prefeito de SP prevê R$ 173 milhões para vigiar população, mas rejeita câmeras nos guardas",
-      "resumo": "Por Cleber Lourenço O prefeito de São Paulo, Ricardo Nunes (MDB), prevê destinar R$ 173,6 milhões ao sistema de monitoramento da população em 2027, enquanto resiste à instalação de câmeras corporais nos agentes da...",
-      "url": "https://iclnoticias.com.br/prefeito-de-sp-preve-r-173-milhoes/",
+      "titulo": "Janja muda protocolo da posse de Lula e transfere líderes estrangeiros para o Itamaraty",
+      "resumo": "Por Caio Spechoto (Folhapress)- Coordenada pela primeira-dama Janja Lula da Silva, a posse do presidente Lula (PT) em 5 de janeiro terá uma mudança de protocolo: os líderes estrangeiros aguardarão para cumprimentá-lo no...",
+      "url": "https://iclnoticias.com.br/janja-posse-lula-estrangeiros-itamaraty/",
       "imagem": "",
       "data": "Fri, 04 Dec 2026"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "Mendonça mantém caso do filho de Lula no STF e prorroga inquéritos da Polícia Federal",
-      "resumo": "Por Aguirre Talento (Folhapress) – O ministro do STF (Supremo Tribunal Federal) André Mendonça manteve sob competência da corte as investigações envolvendo Fábio Luís Lula da Silva, filho mais velho do presidente da...",
-      "url": "https://iclnoticias.com.br/mendonca-mantem-caso-do-filho-de-lula/",
+      "veiculo": "Brasil de Fato",
+      "titulo": "Há mais de 10 anos sem ganho acima da inflação, trabalhadores da Copergás ameaçam greve em Pernambuco",
+      "resumo": "Líder sindical diz que acionistas privados têm ditado as regras na companhia; categoria rejeita proposta sem ganho real Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/04/ha-mais-de-10-anos-sem-ganho-acima-da-inflacao-trabalhadores-da-copergas-ameacam-greve-em-pernambuco/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-11-06-at-161452-37197c6a.webp",
+      "data": "Fri, 04 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "‘Privatiza que piora’: manifestação em SP denuncia falhas nos trens privatizados e cobra Tarcísio por sequência de panes",
+      "resumo": "Uma manifestação tomou o centro de São Paulo (SP) nesta quinta-feira (3) para denunciar as sucessivas falhas nos trens após as privatizações e exigir que o governador Tarcísio de Freitas (Republicanos) devolva as linhas...",
+      "url": "https://www.brasildefato.com.br/2026/12/04/privatiza-que-piora-manifestacao-em-sp-denuncia-falhas-nos-trens-privatizados-e-cobra-tarcisio-por-sequencia-de-panes/",
+      "imagem": "",
+      "data": "Fri, 04 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Sabesp acumula 118 infrações trabalhistas: como descaso com funcionários impulsiona casos de contaminação em SP",
+      "resumo": "A Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) foi autuada em 118 infrações por auditores fiscais do Ministério do Trabalho e Emprego (MTE) após inspeções que constataram práticas sistemáticas de...",
+      "url": "https://www.brasildefato.com.br/2026/12/04/sabesp-acumula-118-infracoes-trabalhistas-como-descaso-com-funcionarios-impulsiona-casos-de-contaminacao-em-sp/",
       "imagem": "",
       "data": "Fri, 04 Dec 2026"
     },
@@ -64,32 +88,8 @@
       "titulo": "Crise humanitária dos Yanomami foi agravada por ação do PCC e CV no território, mostra estudo",
       "resumo": "Rodrigo Chagas fala sobre a entrada das facções no garimpo e os impactos para os povos indígenas Fonte",
       "url": "https://www.brasildefato.com.br/2026/12/03/crise-humanitaria-dos-yanomami-foi-agravada-por-acao-do-pcc-e-cv-no-territorio-mostra-estudo/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/10/yanomami-6-aadf1163.webp",
-      "data": "Fri, 04 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Família pede prisão domiciliar humanitária para mãe que teve filho de 4 anos morto pela PM",
-      "resumo": "Beatriz da Silva Rosa, mãe de Ryan, menino de 4 anos morto pela Polícia Militar em Santos em 2024, foi presa ao ir a uma agência do INSS para uma perícia médica. A família diz que ela só soube do mandado de prisão...",
-      "url": "https://www.brasildefato.com.br/2026/12/03/familia-pede-prisao-domiciliar-humanitaria-para-mae-que-teve-filho-de-4-anos-morto-pela-pm/",
       "imagem": "",
       "data": "Fri, 04 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "PEC da Segurança marca vitória estratégica de Lula e dá protagonismo federal contra o crime organizado, avalia analista",
-      "resumo": "Paulo Niccoli Ramirez considera que, caso ficasse para 2027, o governo encontraria muito mais resistência no Congresso Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/03/pec-da-seguranca-marca-vitoria-estrategica-de-lula-e-da-protagonismo-federal-contra-o-crime-organizado-avalia-analista/",
-      "imagem": "",
-      "data": "Fri, 04 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Quando o capital rende mais que o alimento",
-      "resumo": "Mal passaram as eleições, e as mídias já ficaram tomadas pelo tema do ajuste fiscal. As classes dominantes já se movimentam para dobrar o governo eleito e submetê-lo à tradicional cartilha do Estado mínimo da Faria...",
-      "url": "https://www.brasildefato.com.br/2026/12/03/quando-o-capital-rende-mais-que-o-alimento/",
-      "imagem": "",
-      "data": "Thu, 03 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
