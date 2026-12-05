@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "05/12/2026 00:58 UTC",
+  "atualizado_em": "05/12/2026 06:54 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 345",
     "edicao": "Edição nº 345",
@@ -11,28 +11,36 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Bahia tem menor salário por hora do país, e 38,8% da população vive na pobreza",
-      "resumo": "A Bahia apresenta o menor rendimento médio por hora trabalhada do Brasil e tem cerca de 5,7 milhões de pessoas vivendo abaixo da linha da pobreza. Os dados fazem parte da Síntese de Indicadores Sociais (SIS) 2026,...",
-      "url": "https://iclnoticias.com.br/bahia-menor-salario-por-hora-pais/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/shutterstock_9fou5X5.webp",
+      "titulo": "Diretor da Sabesp evita responder se beberia água que chega suja às torneiras",
+      "resumo": "Por Cleber Lourenço O diretor de Engenharia e Operações da Sabesp, Roberval Tavares, evitou responder nesta sexta-feira (4) se beberia a água com coloração alterada que tem chegado às torneiras dos moradores de São José...",
+      "url": "https://iclnoticias.com.br/diretor-sabesp-evita-responder-agua-suja/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/ROBERVAL-1024x681-1.webp",
       "data": "Sat, 05 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Longe das disputas dentro do Mercosul: visita de Lula ao Uruguai representou apoio necessário ao governo de Yamandú Orsi",
-      "resumo": "Longe das disputas dentro do Mercosul: visita de Lula ao Uruguai representou apoio necessário ao governo de Yamandú Orsi Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/04/longe-das-disputas-dentro-do-mercosul-visita-de-lula-ao-uruguai-representou-apoio-necessario-ao-governo-de-yamandu-orsi/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/55690119038ebe3b80a63o-715f50d8.webp",
+      "titulo": "‘Queria fazer livros sobre arte brasileira para crianças, especialmente bebês’, diz criadora da coleção ‘Vejo Vejo’",
+      "resumo": "Aloma, da editora Bamboozinho, dá detalhes do trabalho que traz artistas plásticos em uma linguagem para crianças Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/04/queria-fazer-livros-sobre-arte-brasileira-para-criancas-especialmente-bebes-diz-criadora-da-colecao-vejo-vejo/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-04-at-214654-97fd63c2.webp",
       "data": "Sat, 05 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "Diretor da Sabesp evita responder se beberia água que chega suja às torneiras",
+      "resumo": "Por Cleber Lourenço O diretor de Engenharia e Operações da Sabesp, Roberval Tavares, evitou responder nesta sexta-feira (4) se beberia a água com coloração alterada que tem chegado às torneiras dos moradores de São José...",
+      "url": "https://iclnoticias.com.br/diretor-sabesp-evita-responder-agua-suja/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/ROBERVAL-1024x681-1.webp",
+      "data": "Sat, 05 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "Bahia tem menor salário por hora do país, e 38,8% da população vive na pobreza",
       "resumo": "A Bahia apresenta o menor rendimento médio por hora trabalhada do Brasil e tem cerca de 5,7 milhões de pessoas vivendo abaixo da linha da pobreza. Os dados fazem parte da Síntese de Indicadores Sociais (SIS) 2026,...",
       "url": "https://iclnoticias.com.br/bahia-menor-salario-por-hora-pais/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/shutterstock_9fou5X5.webp",
+      "imagem": "",
       "data": "Sat, 05 Dec 2026"
     },
     {
@@ -52,10 +60,18 @@
       "data": "Sat, 05 Dec 2026"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "TCU abre fiscalização sobre arenas olímpicas sob gestão do Exército",
-      "resumo": "Por Cleber Lourenço O Tribunal de Contas da União (TCU) abriu, na noite desta quinta-feira (3), um processo para fiscalizar a manutenção e a utilização das instalações olímpicas de Deodoro, no Rio de Janeiro,...",
-      "url": "https://iclnoticias.com.br/tcu-abre-fiscalizacao-arenas-olimpicas/",
+      "veiculo": "Brasil de Fato",
+      "titulo": "‘Queria fazer livros sobre arte brasileira para crianças, especialmente bebês’, diz criadora da coleção ‘Vejo Vejo’",
+      "resumo": "Aloma, da editora Bamboozinho, dá detalhes do trabalho que traz artistas plásticos em uma linguagem para crianças Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/04/queria-fazer-livros-sobre-arte-brasileira-para-criancas-especialmente-bebes-diz-criadora-da-colecao-vejo-vejo/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-04-at-214654-97fd63c2.webp",
+      "data": "Sat, 05 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Unidade do Mercosul vai além da economia e significa fortalecimento político da América Latina, afirma analista internacional",
+      "resumo": "O presidente dos Estados Unidos, Donald Trump, declarou que gosta de Lula, mas voltou a colocar em xeque a credibilidade das eleições brasileiras, mesmo sem apresentar provas. A declaração acontece no mesmo dia em que...",
+      "url": "https://www.brasildefato.com.br/2026/12/04/unidade-do-mercosul-vai-alem-da-economia-e-significa-fortalecimento-politico-da-america-latina-afirma-analista-internacional/",
       "imagem": "",
       "data": "Sat, 05 Dec 2026"
     },
@@ -64,7 +80,7 @@
       "titulo": "Longe das disputas dentro do Mercosul: visita de Lula ao Uruguai representou apoio necessário ao governo de Yamandú Orsi",
       "resumo": "Longe das disputas dentro do Mercosul: visita de Lula ao Uruguai representou apoio necessário ao governo de Yamandú Orsi Fonte",
       "url": "https://www.brasildefato.com.br/2026/12/04/longe-das-disputas-dentro-do-mercosul-visita-de-lula-ao-uruguai-representou-apoio-necessario-ao-governo-de-yamandu-orsi/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/55690119038ebe3b80a63o-715f50d8.webp",
+      "imagem": "",
       "data": "Sat, 05 Dec 2026"
     },
     {
@@ -72,22 +88,6 @@
       "titulo": "‘O que está em jogo é o equilíbrio institucional entre os Três Poderes’, diz analista sobre PL da dosimetria",
       "resumo": "'O que está em jogo é o equilíbrio institucional entre os três Poderes', diz analista sobre PL da dosimetria Fonte",
       "url": "https://www.brasildefato.com.br/2026/12/04/o-que-esta-em-jogo-e-o-equilibrio-institucional-entre-os-tres-poderes-diz-analista-sobre-pl-da-dosimetria/",
-      "imagem": "",
-      "data": "Fri, 04 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Lula realiza bilaterais com presidentes do Paraguai e Bolívia, que confirmam presença na posse em janeiro",
-      "resumo": "Lula realiza bilaterais com presidentes do Paraguai e Bolívia, que confirmam presença na posse Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/04/lula-realiza-bilaterais-com-presidentes-do-paraguai-e-bolivia-que-confirmam-presenca-na-posse-em-janeiro/",
-      "imagem": "",
-      "data": "Fri, 04 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Planalto confirma Roger Waters na cerimônia de posse de Lula",
-      "resumo": "Planalto confirma Roger Waters na cerimônia de posse de Lula Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/04/planalto-confirma-roger-waters-na-cerimonia-de-posse-de-lula/",
       "imagem": "",
       "data": "Fri, 04 Dec 2026"
     },
