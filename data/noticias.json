@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "05/12/2026 06:54 UTC",
+  "atualizado_em": "05/12/2026 12:48 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 345",
     "edicao": "Edição nº 345",
@@ -11,51 +11,75 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Diretor da Sabesp evita responder se beberia água que chega suja às torneiras",
-      "resumo": "Por Cleber Lourenço O diretor de Engenharia e Operações da Sabesp, Roberval Tavares, evitou responder nesta sexta-feira (4) se beberia a água com coloração alterada que tem chegado às torneiras dos moradores de São José...",
-      "url": "https://iclnoticias.com.br/diretor-sabesp-evita-responder-agua-suja/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/ROBERVAL-1024x681-1.webp",
+      "titulo": "EUA fazem primeira execução militar por fuzilamento desde a Segunda Guerra",
+      "resumo": "Os Estados Unidos devem realizar neste sábado (5) a primeira execução militar por fuzilamento desde a Segunda Guerra Mundial. O ex-major do Exército americano Nidal Hasan foi condenado à morte pelo assassinato de 13...",
+      "url": "https://iclnoticias.com.br/eua-fazem-neste-sabado-1-execucao-militar-por/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/nidal-hasan-recorre-a-suprema-corte-dos-eua-contra-execucao-por-fuzilamento-1796314473079_v2_900x506.png.webp",
       "data": "Sat, 05 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "‘Queria fazer livros sobre arte brasileira para crianças, especialmente bebês’, diz criadora da coleção ‘Vejo Vejo’",
-      "resumo": "Aloma, da editora Bamboozinho, dá detalhes do trabalho que traz artistas plásticos em uma linguagem para crianças Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/04/queria-fazer-livros-sobre-arte-brasileira-para-criancas-especialmente-bebes-diz-criadora-da-colecao-vejo-vejo/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-04-at-214654-97fd63c2.webp",
+      "titulo": "A desonestidade da Rede Globo",
+      "resumo": "No Roda Viva, em maio de 2002, Ariano Suassuna disse que nunca tinha ouvido ninguém no Nordeste falar com aquele sotaque que inventavam nas novelas. Lembrei dele enquanto assistia “Lá na Minha Terra”, a novela das seis....",
+      "url": "https://www.brasildefato.com.br/colunista/fabio-potiguar/2026/12/05/a-desonestidade-da-rede-globo/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/globo-2db82a90.webp",
       "data": "Sat, 05 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Diretor da Sabesp evita responder se beberia água que chega suja às torneiras",
-      "resumo": "Por Cleber Lourenço O diretor de Engenharia e Operações da Sabesp, Roberval Tavares, evitou responder nesta sexta-feira (4) se beberia a água com coloração alterada que tem chegado às torneiras dos moradores de São José...",
-      "url": "https://iclnoticias.com.br/diretor-sabesp-evita-responder-agua-suja/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/ROBERVAL-1024x681-1.webp",
+      "titulo": "EUA fazem primeira execução militar por fuzilamento desde a Segunda Guerra",
+      "resumo": "Os Estados Unidos devem realizar neste sábado (5) a primeira execução militar por fuzilamento desde a Segunda Guerra Mundial. O ex-major do Exército americano Nidal Hasan foi condenado à morte pelo assassinato de 13...",
+      "url": "https://iclnoticias.com.br/eua-fazem-neste-sabado-1-execucao-militar-por/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/nidal-hasan-recorre-a-suprema-corte-dos-eua-contra-execucao-por-fuzilamento-1796314473079_v2_900x506.png.webp",
       "data": "Sat, 05 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Bahia tem menor salário por hora do país, e 38,8% da população vive na pobreza",
-      "resumo": "A Bahia apresenta o menor rendimento médio por hora trabalhada do Brasil e tem cerca de 5,7 milhões de pessoas vivendo abaixo da linha da pobreza. Os dados fazem parte da Síntese de Indicadores Sociais (SIS) 2026,...",
-      "url": "https://iclnoticias.com.br/bahia-menor-salario-por-hora-pais/",
+      "titulo": "Dosimetria, indulto e anistia: entenda os efeitos nas penas da tentativa de golpe",
+      "resumo": "Por João Pedro Abdo (Folhapress) – Nesta sexta-feira, o ministro Alexandre de Moraes, do STF (Supremo Tribunal Federal), votou para validar a Lei da Dosimetria, que permite reduzir a pena de condenados pelos ataques de...",
+      "url": "https://iclnoticias.com.br/dosimetria-indulto-anistia-penas-golpe/",
       "imagem": "",
       "data": "Sat, 05 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "PCC amplia presença internacional, chega à África e já está em 36 países, diz jornal",
-      "resumo": "O Primeiro Comando da Capital (PCC) ampliou sua presença internacional e já possui integrantes identificados em 36 países, oito a mais do que no levantamento anterior, divulgado em junho de 2025. Os dados fazem parte de...",
-      "url": "https://iclnoticias.com.br/pcc-amplia-presenca-internacional-chega-africa/",
+      "titulo": "Colesterol alto: conheça alimento que reduz LDL e hábito que protege o coração",
+      "resumo": "O consumo regular de aveia pode ser um importante aliado no controle do colesterol alto. Rica em betaglucano, um tipo de fibra solúvel, a aveia contribui para a redução dos níveis de LDL, conhecido popularmente como...",
+      "url": "https://iclnoticias.com.br/colesterol-alto-conheca-o-alimento/",
       "imagem": "",
       "data": "Sat, 05 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Mercosul divulga comunicado conjunto sem mencionar divergências entre Lula e Milei",
-      "resumo": "O comunicado conjunto divulgado ao fim da cúpula do Mercosul, nesta sexta-feira (4), em Montevidéu, no Uruguai, deixou de mencionar um dos principais pontos de discordância entre os presidentes Luiz Inácio Lula da Silva...",
-      "url": "https://iclnoticias.com.br/mercosul-divulga-comunicado-sem-lula-milei/",
+      "titulo": "Exposição resgata história de resistência dos trabalhadores portuários negros do Rio",
+      "resumo": "Quase dez anos de pesquisa, uma relação de confiança construída com trabalhadores portuários e a recuperação de documentos históricos que chegaram a ser armazenados em sacos de lixo estão na origem da exposição...",
+      "url": "https://iclnoticias.com.br/exposicao-historia-resistencia-negros-rj/",
+      "imagem": "",
+      "data": "Sat, 05 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "A desonestidade da Rede Globo",
+      "resumo": "No Roda Viva, em maio de 2002, Ariano Suassuna disse que nunca tinha ouvido ninguém no Nordeste falar com aquele sotaque que inventavam nas novelas. Lembrei dele enquanto assistia “Lá na Minha Terra”, a novela das seis....",
+      "url": "https://www.brasildefato.com.br/colunista/fabio-potiguar/2026/12/05/a-desonestidade-da-rede-globo/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/globo-2db82a90.webp",
+      "data": "Sat, 05 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Ferrovia China-Laos completa cinco anos e simboliza a cooperação entre dois países socialistas, com US$ 15 bilhões em volume comercial",
+      "resumo": "Nesta edição, a China aprofunda alianças socialistas e abre sua economia, com a visita de Estado de Kim Jong Un, os cinco anos da ferrovia China-Laos e a isenção de vistos estendida ao Brasil e a mais 48 países....",
+      "url": "https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/05/ferrovia-china-laos-completa-cinco-anos-e-simboliza-a-cooperacao-entre-dois-paises-socialistas-com-us-15-bilhoes-em-volume-comercial/",
+      "imagem": "",
+      "data": "Sat, 05 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Como a Longa Marcha encontrou seu destino e qual foi o papel das mulheres e de diferentes etnias nela",
+      "resumo": "Como a Longa Marcha encontrou seu destino e qual foi o papel das mulheres e de diferentes etnias nela Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/05/como-a-longa-marcha-encontrou-seu-destino-e-qual-foi-o-papel-das-mulheres-e-de-diferentes-etnias-nela/",
       "imagem": "",
       "data": "Sat, 05 Dec 2026"
     },
@@ -64,32 +88,8 @@
       "titulo": "‘Queria fazer livros sobre arte brasileira para crianças, especialmente bebês’, diz criadora da coleção ‘Vejo Vejo’",
       "resumo": "Aloma, da editora Bamboozinho, dá detalhes do trabalho que traz artistas plásticos em uma linguagem para crianças Fonte",
       "url": "https://www.brasildefato.com.br/2026/12/04/queria-fazer-livros-sobre-arte-brasileira-para-criancas-especialmente-bebes-diz-criadora-da-colecao-vejo-vejo/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-04-at-214654-97fd63c2.webp",
-      "data": "Sat, 05 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Unidade do Mercosul vai além da economia e significa fortalecimento político da América Latina, afirma analista internacional",
-      "resumo": "O presidente dos Estados Unidos, Donald Trump, declarou que gosta de Lula, mas voltou a colocar em xeque a credibilidade das eleições brasileiras, mesmo sem apresentar provas. A declaração acontece no mesmo dia em que...",
-      "url": "https://www.brasildefato.com.br/2026/12/04/unidade-do-mercosul-vai-alem-da-economia-e-significa-fortalecimento-politico-da-america-latina-afirma-analista-internacional/",
       "imagem": "",
       "data": "Sat, 05 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Longe das disputas dentro do Mercosul: visita de Lula ao Uruguai representou apoio necessário ao governo de Yamandú Orsi",
-      "resumo": "Longe das disputas dentro do Mercosul: visita de Lula ao Uruguai representou apoio necessário ao governo de Yamandú Orsi Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/04/longe-das-disputas-dentro-do-mercosul-visita-de-lula-ao-uruguai-representou-apoio-necessario-ao-governo-de-yamandu-orsi/",
-      "imagem": "",
-      "data": "Sat, 05 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "‘O que está em jogo é o equilíbrio institucional entre os Três Poderes’, diz analista sobre PL da dosimetria",
-      "resumo": "'O que está em jogo é o equilíbrio institucional entre os três Poderes', diz analista sobre PL da dosimetria Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/04/o-que-esta-em-jogo-e-o-equilibrio-institucional-entre-os-tres-poderes-diz-analista-sobre-pl-da-dosimetria/",
-      "imagem": "",
-      "data": "Fri, 04 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
