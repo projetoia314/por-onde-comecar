@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "05/12/2026 18:39 UTC",
+  "atualizado_em": "06/12/2026 00:44 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 345",
     "edicao": "Edição nº 345",
@@ -11,83 +11,91 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Promotoria investiga secretaria do governo Tarcísio por aval em contas suspeitas de sobrepreço",
-      "resumo": "Por Ana Luiza Albuquerque (Folhapress) – O Ministério Público de São Paulo instaurou um inquérito civil para investigar se houve envolvimento da Secretaria de Esportes do governo Tarcísio de Freitas (Republicanos) em um...",
-      "url": "https://iclnoticias.com.br/promotoria-investiga-secretariagoverno-tarcisio/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/07/tarcisio-posse-671816b9-1536x1024-1.webp",
+      "titulo": "Moraes pede vista e interrompe julgamento sobre escolas cívico-militares em SP",
+      "resumo": "Por Augusto Tenório (Folhapress) – O ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes pediu vista e interrompeu neste sábado (5) o julgamento sobre a constitucionalidade das escolas cívico-militares na...",
+      "url": "https://iclnoticias.com.br/moraes-pede-vista-e-interrompe-julgamento-sobre/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/09/55530502380_9b336750b8_c.webp",
       "data": "Sat, 05 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Da Pastoral Afro aos terreiros: os caminhos da espiritualidade negra no Bixiga (SP)",
-      "resumo": "Há histórias que não estão escritas nas fachadas dos casarões, nem aparecem nos cartões-postais de uma cidade. No Bixiga, bairro da região central de São Paulo, parte dessa memória se manifesta nos sons dos atabaques,...",
-      "url": "https://www.brasildefato.com.br/2026/12/05/da-pastoral-afro-aos-terreiros-os-caminhos-da-espiritualidade-negra-no-bixiga-sp/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-02-105939-5c8acb93.webp",
+      "titulo": "Auditores do trabalho cobram convocação de aprovados para recomposição de quadro e fiscalização do fim da escala 6×1",
+      "resumo": "Auditores-fiscais do trabalho e aprovados no cadastro reserva do último concurso para a carreira cobram do governo federal a recomposição do quadro da Inspeção do Trabalho. A reivindicação cresce às vésperas da entrada...",
+      "url": "https://www.brasildefato.com.br/2026/12/05/auditores-do-trabalho-cobram-convocacao-de-aprovados-para-recomposicao-de-quadro-e-fiscalizacao-do-fim-da-escala-6x1/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/image-66-c1890c5e.webp",
       "data": "Sat, 05 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Promotoria investiga secretaria do governo Tarcísio por aval em contas suspeitas de sobrepreço",
-      "resumo": "Por Ana Luiza Albuquerque (Folhapress) – O Ministério Público de São Paulo instaurou um inquérito civil para investigar se houve envolvimento da Secretaria de Esportes do governo Tarcísio de Freitas (Republicanos) em um...",
-      "url": "https://iclnoticias.com.br/promotoria-investiga-secretariagoverno-tarcisio/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/07/tarcisio-posse-671816b9-1536x1024-1.webp",
+      "titulo": "Moraes pede vista e interrompe julgamento sobre escolas cívico-militares em SP",
+      "resumo": "Por Augusto Tenório (Folhapress) – O ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes pediu vista e interrompeu neste sábado (5) o julgamento sobre a constitucionalidade das escolas cívico-militares na...",
+      "url": "https://iclnoticias.com.br/moraes-pede-vista-e-interrompe-julgamento-sobre/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/09/55530502380_9b336750b8_c.webp",
       "data": "Sat, 05 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "STF caminha para validar Lei da Dosimetria, que abre caminho para redução de penas de golpistas",
-      "resumo": "Por Brasil de Fato O Supremo Tribunal Federal (STF) está a um voto de formar maioria para validar a Lei da Dosimetria, norma aprovada pelo Congresso Nacional que altera os critérios de cálculo de penas para crimes...",
-      "url": "https://iclnoticias.com.br/stf-caminha-para-validar-lei-da-dosimetria/",
-      "imagem": "",
-      "data": "Sat, 05 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Fogo subterrâneo dificulta combate a incêndios na floresta amazônica",
-      "resumo": "Por Flávio Ferreira e Bruno Santos (Folhapress) – A ocorrência de focos de incêndio em vegetação subterrânea na floresta amazônica é indicada por brigadistas do Ibama (Instituto Brasileiro do Meio Ambiente e dos...",
-      "url": "https://iclnoticias.com.br/fogo-subterraneo-dificulta-combate-a-incendios/",
+      "titulo": "Bolsonaro deve deixar hospital neste sábado, diz Michelle",
+      "resumo": "(Folhapress) – O ex-presidente Jair Bolsonaro (PL) deixará o hospital neste sábado (5), afirmou a ex-primeira-dama e senadora eleita Michelle Bolsonaro (PL-DF). Ele está internado no hospital DF Star, em Brasília, desde...",
+      "url": "https://iclnoticias.com.br/bolsonaro-deve-deixar-hospital-neste-sabado-diz/",
       "imagem": "",
       "data": "Sat, 05 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Sindicatos e associações aprovam regras do fim da 6×1, mas criticam prazo apertado",
-      "resumo": "Por Guilherme Matos e Guilherme W. Almeida (Folhapress) – Entidades sindicais e representantes patronais avaliaram como um avanço a portaria do Ministério do Trabalho e Emprego que regulamentou jornadas especiais no...",
-      "url": "https://iclnoticias.com.br/sindicatos-e-associacoes-aprovam-regras-do-fim/",
+      "titulo": "EUA fuzilam ex-major na primeira execução militar do tipo desde a 2ª Guerra",
+      "resumo": "O Exército dos Estados Unidos executou por fuzilamento neste sábado (5) o ex-major Nidal Hasan, de 56 anos, condenado à morte pelo assassinato de 13 pessoas em um atentado contra a base militar de Fort Hood, no Texas,...",
+      "url": "https://iclnoticias.com.br/eua-fuzilam-ex-major-na-primeria-execucao/",
+      "imagem": "",
+      "data": "Sat, 05 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Mercado de criptomoedas perde US$ 242 bilhões em um dia após alerta dos EUA",
+      "resumo": "O mercado mundial de criptomoedas perdeu US$ 242 bilhões em menos de 24 horas após um alerta do governo dos Estados Unidos sobre possíveis vulnerabilidades nas tecnologias de criptografia utilizadas para proteger dados...",
+      "url": "https://iclnoticias.com.br/economia/mercado-de-criptomoedas-perde-242-bi/",
       "imagem": "",
       "data": "Sat, 05 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Da Pastoral Afro aos terreiros: os caminhos da espiritualidade negra no Bixiga (SP)",
-      "resumo": "Há histórias que não estão escritas nas fachadas dos casarões, nem aparecem nos cartões-postais de uma cidade. No Bixiga, bairro da região central de São Paulo, parte dessa memória se manifesta nos sons dos atabaques,...",
-      "url": "https://www.brasildefato.com.br/2026/12/05/da-pastoral-afro-aos-terreiros-os-caminhos-da-espiritualidade-negra-no-bixiga-sp/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-02-105939-5c8acb93.webp",
+      "titulo": "Auditores do trabalho cobram convocação de aprovados para recomposição de quadro e fiscalização do fim da escala 6×1",
+      "resumo": "Auditores-fiscais do trabalho e aprovados no cadastro reserva do último concurso para a carreira cobram do governo federal a recomposição do quadro da Inspeção do Trabalho. A reivindicação cresce às vésperas da entrada...",
+      "url": "https://www.brasildefato.com.br/2026/12/05/auditores-do-trabalho-cobram-convocacao-de-aprovados-para-recomposicao-de-quadro-e-fiscalizacao-do-fim-da-escala-6x1/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/image-66-c1890c5e.webp",
       "data": "Sat, 05 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Festival em São Paulo (SP) debate cultura e lança rede de solidariedade ao Haiti",
-      "resumo": "O campus da Fundação Escola de Sociologia e Política de São Paulo (FESPSP), na região central da capital paulista, sedia neste sábado (5) o “Festival O Haiti É Aqui“. O encontro, que teve início às 10h e segue até as...",
-      "url": "https://www.brasildefato.com.br/2026/12/05/festival-em-sao-paulo-sp-debate-cultura-e-lanca-rede-de-solidariedade-ao-haiti/",
+      "titulo": "Esporte e organização popular marcam debate sobre resistência das mulheres em festa que celebra 115 anos de Marighella",
+      "resumo": "A celebração dos 115 anos de nascimento do dirigente revolucionário baiano Carlos Marighella dedica espaço central ao debate sobre autodefesa e resistência de gênero neste sábado (5), no Espaço Cultural Elza Soares, na...",
+      "url": "https://www.brasildefato.com.br/2026/12/05/esporte-e-organizacao-popular-marcam-debate-sobre-resistencia-das-mulheres-em-festa-que-celebra-115-anos-de-marighella/",
       "imagem": "",
       "data": "Sat, 05 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Operações na Baixada Santista (SP) deixaram trauma duradouro, diz estudo",
-      "resumo": "Moradores e trabalhadores dos serviços essenciais de comunidades da Baixada Santista (SP) ainda são afetados pelas operações policiais Escudo e Verão, realizadas entre 2023 e 2025. A conclusão é feita a partir do...",
-      "url": "https://www.brasildefato.com.br/2026/12/05/operacoes-na-baixada-santista-sp-deixaram-trauma-duradouro-diz-estudo/",
+      "titulo": "‘Emocionante, histórica e simbólica’, diz diretor sobre exibição de documentário do BdF no cinema São Luiz, no Recife",
+      "resumo": "O diretor Afonso Bezerra definiu como “emocionante, histórica e simbólica” a exibição do documentário “Mãos que Educam, Mãos que Alimentam”, do Brasil de Fato, neste sábado (5), no Cinema São Luiz, no Recife (PE). A...",
+      "url": "https://www.brasildefato.com.br/2026/12/05/emocionante-historica-e-simbolica-diz-diretor-sobre-exibicao-de-documentario-do-bdf-no-cinema-sao-luiz-no-recife/",
       "imagem": "",
       "data": "Sat, 05 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "STF caminha para validar Lei da Dosimetria, que abre caminho para redução de penas de golpistas",
-      "resumo": "O Supremo Tribunal Federal (STF) está a um voto de formar maioria para validar a Lei da Dosimetria, norma aprovada pelo Congresso Nacional que altera os critérios de cálculo de penas para crimes contra as instituições...",
-      "url": "https://www.brasildefato.com.br/2026/12/05/stf-caminha-para-validar-dosimetria-e-abre-brecha-para-golpistas-cumprirem-penas-menores/",
+      "titulo": "Diante de Super El Niño, blocos de SP cobram protocolo climático no Carnaval com água gratuita e proteção a trabalhadores",
+      "resumo": "Diante da previsão meteorológica de ocorrência de um episódio de Super El Niño durante o verão, uma articulação formada por mais de 40 blocos de rua, coletivos culturais e entidades socioambientais protocolou, nesta...",
+      "url": "https://www.brasildefato.com.br/2026/12/05/diante-de-super-el-nino-blocos-de-sp-cobram-protocolo-climatico-no-carnaval-com-agua-gratuita-e-protecao-a-trabalhadores/",
+      "imagem": "",
+      "data": "Sat, 05 Dec 2026"
+    },
+    {
+      "veiculo": "Jornal A Verdade",
+      "titulo": "Movimento de Mulheres Olga Benario dá resposta à PM de Tarcísio e retoma ocupação em São Paulo",
+      "resumo": "Ocupação da Mulher Operária Laudelina de Campos Melo Vive, Amelinha Teles presente! foi reorganizada por centenas de militantes na região central da capital paulista; a ação realizada no bairro do Bom Retiro acontece em...",
+      "url": "https://averdade.org.br/2026/12/movimento-de-mulheres-olga-benario-da-resposta-a-pm-de-tarcisio-e-retoma-ocupacao-em-sao-paulo/",
       "imagem": "",
       "data": "Sat, 05 Dec 2026"
     },
@@ -98,14 +106,6 @@
       "url": "https://averdade.org.br/2026/12/volta-da-privatizacao-da-linha-11-coral-gera-incendio-na-fiacao/",
       "imagem": "",
       "data": "Tue, 01 Dec 2026"
-    },
-    {
-      "veiculo": "Jornal A Verdade",
-      "titulo": "Polícia de Tarcisio de Freitas ataca e tortura mulheres em São Paulo",
-      "resumo": "Mesmo com a repressão da Polícia fascista do governador Tarcisio de Freitas às mulheres trabalhadoras, o Movimento Olga Benario segue na luta contra os feminicídios e contra a violência contras às mulheres, organizando...",
-      "url": "https://averdade.org.br/2026/11/policia-de-tarcisio-de-freitas-ataca-e-tortura-mulheres-em-sao-paulo/",
-      "imagem": "",
-      "data": "Mon, 30 Nov 2026"
     }
   ]
 }
