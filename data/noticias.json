@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "07/12/2026 00:44 UTC",
+  "atualizado_em": "07/12/2026 07:14 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 345",
     "edicao": "Edição nº 345",
@@ -19,11 +19,11 @@
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Lula descarta cortes em saúde e educação e celebra proibição das bets em live",
-      "resumo": "O presidente Luiz Inácio Lula da Silva participou de uma live de 1h30 com o deputado federal André Janones (Rede-MG), neste domingo (6), e comentou sobre ajuste fiscal, apostas on-line e política internacional. Durante...",
-      "url": "https://www.brasildefato.com.br/2026/12/06/lula-descarta-cortes-na-saude-e-educacao-e-celebra-proibicao-das-bets-em-live/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/live-1-50adbf78.webp",
-      "data": "Sun, 06 Dec 2026"
+      "titulo": "Big techs exercem ‘poder moderador’ sobre o Estado e ameaçam soberania e democracia, aponta estudo",
+      "resumo": "No cotidiano da sociedade de forma definitiva e indissociável, a internet, mediada pelas big techs, transformou essas companhias em uma espécie de “poder moderador”, exercendo influência sobre o Estado, o mercado e as...",
+      "url": "https://www.brasildefato.com.br/2026/12/07/big-techs-exercem-poder-moderador-sobre-o-estado-e-ameacam-soberania-e-democracia-aponta-estudo/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/bigtechs-1-f737234c.webp",
+      "data": "Mon, 07 Dec 2026"
     }
   ],
   "manchetes": [
@@ -61,10 +61,18 @@
     },
     {
       "veiculo": "Brasil de Fato",
+      "titulo": "Big techs exercem ‘poder moderador’ sobre o Estado e ameaçam soberania e democracia, aponta estudo",
+      "resumo": "No cotidiano da sociedade de forma definitiva e indissociável, a internet, mediada pelas big techs, transformou essas companhias em uma espécie de “poder moderador”, exercendo influência sobre o Estado, o mercado e as...",
+      "url": "https://www.brasildefato.com.br/2026/12/07/big-techs-exercem-poder-moderador-sobre-o-estado-e-ameacam-soberania-e-democracia-aponta-estudo/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/bigtechs-1-f737234c.webp",
+      "data": "Mon, 07 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
       "titulo": "Lula descarta cortes em saúde e educação e celebra proibição das bets em live",
       "resumo": "O presidente Luiz Inácio Lula da Silva participou de uma live de 1h30 com o deputado federal André Janones (Rede-MG), neste domingo (6), e comentou sobre ajuste fiscal, apostas on-line e política internacional. Durante...",
       "url": "https://www.brasildefato.com.br/2026/12/06/lula-descarta-cortes-na-saude-e-educacao-e-celebra-proibicao-das-bets-em-live/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/live-1-50adbf78.webp",
+      "imagem": "",
       "data": "Sun, 06 Dec 2026"
     },
     {
@@ -84,26 +92,18 @@
       "data": "Sun, 06 Dec 2026"
     },
     {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Imigrantes detidos pelo ICE fazem greve de fome em oito centros dos EUA",
-      "resumo": "Centenas de imigrantes presos em pelo menos oito centros de detenção de cinco estados estadunidenses iniciaram greve de fome entre o final de novembro e o início de dezembro de 2026. Esta é a segunda greve em centros de...",
-      "url": "https://www.brasildefato.com.br/2026/12/06/imigrantes-detidos-pelo-ice-fazem-greve-de-fome-em-oito-centros-dos-eua/",
+      "veiculo": "Jornal A Verdade",
+      "titulo": "MLB organiza famílias para o Natal Sem Fome",
+      "resumo": "O MLB realiza anualmente a campanha Natal Sem Fome, denunciando a carestia do preço dos alimentos e organizando famílias trabalhadoras na luta pelo direito à alimentação. Vitória Rodrigues | MLB PA LUTA POPULAR – O...",
+      "url": "https://averdade.org.br/2026/12/mlb-organiza-familias-para-o-natal-sem-fome/",
       "imagem": "",
-      "data": "Sun, 06 Dec 2026"
+      "data": "Mon, 07 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
       "titulo": "Como banir a fome do mundo",
       "resumo": "A fome não é resultado do acaso. É resultado de um sistema que nega o acesso ao consumo à população, inclusive aos que trabalham. Wanderson Pinheriro (SP) BRASIL – A fome é apresentada pela mídia burguesa como resultado...",
       "url": "https://averdade.org.br/2026/12/como-banir-a-fome-do-mundo/",
-      "imagem": "",
-      "data": "Sun, 06 Dec 2026"
-    },
-    {
-      "veiculo": "Jornal A Verdade",
-      "titulo": "Comunidades da Amazônia enfrentam queimadas e destruição ambiental",
-      "resumo": "Diante da insuficiência das respostas do poder público, os moradores se organizam para combater queimadas e destruição ambiental. Ronni Souza (PA) BRASIL – Há anos, a crise climática deixou de ser apenas um alerta de...",
-      "url": "https://averdade.org.br/2026/12/comunidades-da-amazonia-enfrentam-queimadas-e-destruicao-ambiental/",
       "imagem": "",
       "data": "Sun, 06 Dec 2026"
     }
