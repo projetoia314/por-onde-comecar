@@ -1,109 +1,109 @@
 {
-  "atualizado_em": "08/12/2026 00:51 UTC",
+  "atualizado_em": "08/12/2026 06:59 UTC",
   "capa_averdade": {
-    "titulo": "Jornal A Verdade — Edição nº 345",
-    "edicao": "Edição nº 345",
+    "titulo": "Jornal A Verdade — Edição nº 346",
+    "edicao": "Edição nº 346",
     "descricao": "Capa da edição impressa extraída diretamente do arquivo oficial (padrão javNNN) do Jornal A Verdade.",
     "url": "https://averdade.org.br/2026/11/sexta-edicao-da-feira-de-livros-do-ccml-movimenta-o-calendario-cultural-do-recife/",
     "imagem": "img/capa-a-verdade.jpg",
-    "origem_url": "https://averdade.org.br/wp-content/uploads/2026/11/jav345.jpeg"
+    "origem_url": "https://averdade.org.br/wp-content/uploads/2026/12/jav346.jpeg"
   },
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Lula prioriza deputados na divisão de ministérios e aposta na Câmara para conter Senado",
-      "resumo": "Por Augusto Tenório e Raphael Di Cunto (Folhapress) – O presidente Lula (PT) tem priorizado deputados nas negociações de ministérios, apostando na construção de uma base sólida na Câmara para conter eventuais derrotas...",
-      "url": "https://iclnoticias.com.br/lula-deputados-ministerios-camara-conter-senado/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/55593461249_5dd441c2a1_b.webp",
-      "data": "Mon, 07 Dec 2026"
+      "titulo": "Tarcísio corta repasses da assistência social a 261 cidades de São Paulo",
+      "resumo": "Por Cleber Lourenço O governo de Tarcísio de Freitas (Republicanos) vai reduzir os repasses regulares destinados à assistência social de 261 dos 645 municípios paulistas em 2027. Juntas, as cidades atingidas perderão...",
+      "url": "https://iclnoticias.com.br/tarcisio-corta-repasses-assistencia-social-sp/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/SEASS01.webp",
+      "data": "Tue, 08 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Mulheres acusam PM de Tarcísio de omissão durante ataque a ocupação em SP: ‘os agressores foram embora caminhando’",
-      "resumo": "A co-deputada Simone Nascimento atacou o governo paulista: \"é um absurdo, é grave demais. Esse é um governo omisso\" Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/07/mulheres-acusam-pm-de-tarcisio-de-omissao-durante-ataque-a-ocupacao-em-sp-os-agressores-foram-embora-caminhando/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-07-at-1926051-90c34781.webp",
-      "data": "Mon, 07 Dec 2026"
+      "titulo": "‘Declaração de Zelenky mostra prestígio de Lula, mas Brasil não tem muito o que contribuir’, diz analista geopolítico",
+      "resumo": "O presidente da Ucrânia, Volodymyr Zelensky, disse que aceitaria se reunir com o presidente da Rússia, Vladimir Putin, caso o presidente brasileiro, Luiz Inácio Lula da Silva (PT), organizasse esse encontro. A...",
+      "url": "https://www.brasildefato.com.br/2026/12/07/declaracao-de-zelenky-mostra-prestigio-de-lula-mas-brasil-nao-tem-muito-o-que-contribuir-diz-analista-geopolitico/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/09/thumb-afp-90570ee3-scaled.webp",
+      "data": "Tue, 08 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "Tarcísio corta repasses da assistência social a 261 cidades de São Paulo",
+      "resumo": "Por Cleber Lourenço O governo de Tarcísio de Freitas (Republicanos) vai reduzir os repasses regulares destinados à assistência social de 261 dos 645 municípios paulistas em 2027. Juntas, as cidades atingidas perderão...",
+      "url": "https://iclnoticias.com.br/tarcisio-corta-repasses-assistencia-social-sp/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/SEASS01.webp",
+      "data": "Tue, 08 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Valdemar vai aos EUA se encontrar com Eduardo Bolsonaro em meio a racha no PL",
+      "resumo": "Por Isadora Albernaz (Folhapress) – O presidente do PL, Valdemar Costa Neto, vai se reunir no fim desta semana com o ex-deputado federal Eduardo Bolsonaro (PL-SP), nos Estados Unidos, em uma tentativa de estancar a...",
+      "url": "https://iclnoticias.com.br/valdemar-vai-aos-eua-encontrar-eduardo/",
+      "imagem": "",
+      "data": "Tue, 08 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "4 linhas privatizadas de SP têm seis falhas em um dia; estatais, nenhuma",
+      "resumo": "Por Cleber Lourenço Quatro linhas de trens privatizadas de São Paulo registraram pelo menos seis falhas técnicas e operacionais nesta segunda-feira (7), provocando atrasos, superlotação e aumento dos intervalos entre as...",
+      "url": "https://iclnoticias.com.br/4-linhas-privatizadas-sp-falhas-um-dia/",
+      "imagem": "",
+      "data": "Tue, 08 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "Lula prioriza deputados na divisão de ministérios e aposta na Câmara para conter Senado",
       "resumo": "Por Augusto Tenório e Raphael Di Cunto (Folhapress) – O presidente Lula (PT) tem priorizado deputados nas negociações de ministérios, apostando na construção de uma base sólida na Câmara para conter eventuais derrotas...",
       "url": "https://iclnoticias.com.br/lula-deputados-ministerios-camara-conter-senado/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/55593461249_5dd441c2a1_b.webp",
-      "data": "Mon, 07 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "TCU aponta irregularidades em R$ 9 milhões de emendas ligadas a Valdemar Costa Neto",
-      "resumo": "Por Cleber Lourenço O Tribunal de Contas da União (TCU) identificou irregularidades na aplicação de R$ 9,15 milhões em emendas parlamentares associadas ao presidente nacional do PL, Valdemar Costa Neto. A fiscalização...",
-      "url": "https://iclnoticias.com.br/tcu-irregularidades-emendas-valdemar/",
-      "imagem": "",
-      "data": "Mon, 07 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Robinho obtém redução de pena com leitura de livros e avança para regime semiaberto",
-      "resumo": "Condenado a 9 anos de prisão por estupro coletivo na Itália, o ex-jogador Robinho conseguiu reduzir em 301 dias o tempo de prisão por meio da leitura de livros. O benefício contribuiu para que ele alcançasse os...",
-      "url": "https://iclnoticias.com.br/robinho-obtem-reducao-pena-livros/",
-      "imagem": "",
-      "data": "Mon, 07 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Porteiro respondeu a mais de 60 ações penais injustamente no Rio de Janeiro",
-      "resumo": "Por Cristina Índio do Brasil – Agência Brasil O porteiro Paulo Alberto Costa, um homem negro de 39 anos, passou mais de três anos preso, foi alvo de sete inquéritos policiais e chegou a responder a 62 ações penais...",
-      "url": "https://iclnoticias.com.br/porteiro-respondeu-60-acoes-penais-injustamente/",
       "imagem": "",
       "data": "Mon, 07 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Mulheres acusam PM de Tarcísio de omissão durante ataque a ocupação em SP: ‘os agressores foram embora caminhando’",
-      "resumo": "A co-deputada Simone Nascimento atacou o governo paulista: \"é um absurdo, é grave demais. Esse é um governo omisso\" Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/07/mulheres-acusam-pm-de-tarcisio-de-omissao-durante-ataque-a-ocupacao-em-sp-os-agressores-foram-embora-caminhando/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-07-at-1926051-90c34781.webp",
-      "data": "Mon, 07 Dec 2026"
+      "titulo": "‘Declaração de Zelenky mostra prestígio de Lula, mas Brasil não tem muito o que contribuir’, diz analista geopolítico",
+      "resumo": "O presidente da Ucrânia, Volodymyr Zelensky, disse que aceitaria se reunir com o presidente da Rússia, Vladimir Putin, caso o presidente brasileiro, Luiz Inácio Lula da Silva (PT), organizasse esse encontro. A...",
+      "url": "https://www.brasildefato.com.br/2026/12/07/declaracao-de-zelenky-mostra-prestigio-de-lula-mas-brasil-nao-tem-muito-o-que-contribuir-diz-analista-geopolitico/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/09/thumb-afp-90570ee3-scaled.webp",
+      "data": "Tue, 08 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "‘Plantar tecnologia, colher soberania’: BdF lança nesta quarta (9) documentário sobre cooperação chinesa para mecanização da agricultura familiar",
-      "resumo": "O Brasil de Fato lança nesta quarta-feira (9), às 18h, o documentário “Plantar tecnologia, colher soberania: o Sul Global e as máquinas chinesas”, com exibição presencial e debate na Livraria Expressão Popular, em São...",
-      "url": "https://www.brasildefato.com.br/2026/12/07/plantar-tecnologia-colher-soberania-bdf-lanca-nesta-quarta-9-documentario-sobre-cooperacao-chinesa-para-mecanizacao-da-agricultura-familiar/",
+      "titulo": "Privatizações e cortes de Nunes agravam efeitos da emergência climática em SP, afirma Silvia Ferraro",
+      "resumo": "A forte ventania que atingiu algumas regiões do estado de São Paulo desde o final do domingo (6) deixou mais de 760 mil imóveis sem luz na capital paulista e Região Metropolitana. Segundo a própria Enel, em Ribeirão...",
+      "url": "https://www.brasildefato.com.br/2026/12/07/privatizacoes-e-cortes-de-nunes-agravam-efeitos-da-emergencia-climatica-em-sp-afirma-silvia-ferraro/",
       "imagem": "",
-      "data": "Mon, 07 Dec 2026"
+      "data": "Tue, 08 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Trabuco diz que ajuste ‘não é bala de prata’ e sinaliza mais cortes",
-      "resumo": "O banqueiro Luiz Carlos Trabuco, futuro ministro da Fazenda, indicou nesta segunda-feira (7) que a segunda etapa do ajuste fiscal pode não ser a última e que não existe “bala de prata”. Na entrevista coletiva de...",
-      "url": "https://www.brasildefato.com.br/2026/12/07/trabuco-diz-que-ajuste-nao-e-bala-de-prata-e-sinaliza-mais-cortes/",
+      "titulo": "Com 103 mil tendas alagadas por temporal, ONU alerta para risco de mortes por hipotermia em Gaza",
+      "resumo": "Chuvas torrenciais e ventos fortes atingiram a Faixa de Gaza na última semana e inundaram cerca de 103,6 mil tendas usadas como abrigo por palestinos deslocados pela ofensiva israelense. Mais de 220 mil pessoas foram...",
+      "url": "https://www.brasildefato.com.br/2026/12/07/com-103-mil-tendas-alagadas-por-temporal-onu-alerta-para-risco-de-mortes-por-hipotermia-em-gaza/",
       "imagem": "",
-      "data": "Mon, 07 Dec 2026"
+      "data": "Tue, 08 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "21ª Panorama Internacional Coisa de Cinema: mostra reúne clássicos, filmes premiados e obras raras em Brasília",
-      "resumo": "O cinema independente brasileiro, produções internacionais premiadas e obras que marcaram diferentes momentos da história do audiovisual estarão reunidos em Brasília durante os próximos dias. Pela primeira vez na...",
-      "url": "https://www.brasildefato.com.br/2026/12/07/21a-panorama-internacional-coisa-de-cinema-mostra-reune-classicos-filmes-premiados-e-obras-raras-em-brasilia/",
+      "titulo": "Com taxação de bancos e big techs, Lula cumpre compromisso de preservar salário mínimo e saúde, avalia cientista político",
+      "resumo": "A segunda etapa do ajuste fiscal foi apresentada pelo governo federal nesta segunda-feira (7), e entre as medidas estão o corte de 30% nas emendas parlamentares em caso de crescimento da dívida pública, o aumento da...",
+      "url": "https://www.brasildefato.com.br/2026/12/07/com-taxacao-de-bancos-e-big-techs-lula-cumpre-compromisso-de-preservar-salario-minimo-e-saude-avalia-cientista-politico/",
       "imagem": "",
-      "data": "Mon, 07 Dec 2026"
+      "data": "Tue, 08 Dec 2026"
+    },
+    {
+      "veiculo": "Jornal A Verdade",
+      "titulo": "Quem atacou a ocupação de mulheres é sócio da empresa que diz ser dona do imóvel",
+      "resumo": "Zhibin Liu foi identificado nas gravações durante as agressões e aparece no CNPJ como um dos sócios da empresa que arrematou o antigo prédio do Governo do Estado de São Paulo em leilão. O Movimento Olga Benario exige...",
+      "url": "https://averdade.org.br/2026/12/quem-atacou-a-ocupacao-de-mulheres-e-socio-da-empresa-que-diz-ser-dona-do-imovel/",
+      "imagem": "",
+      "data": "Tue, 08 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
       "titulo": "Amaro Luiz de Carvalho, fundador do PCR, tem certidão de óbito retificada",
       "resumo": "Margareth de Carvalho Bezerra dos Santos, 65 anos, filha de Amaro Luiz de Carvalho, viajou de Recife para Brasília para receber a certidão de óbito retificada. Alexandre Ferreira e Vinicius Lima | Brasília – DF MEMÓRIA...",
       "url": "https://averdade.org.br/2026/12/amaro-luiz-de-carvalho-fundador-do-pcr-tem-certidao-de-obito-retificada/",
-      "imagem": "",
-      "data": "Mon, 07 Dec 2026"
-    },
-    {
-      "veiculo": "Jornal A Verdade",
-      "titulo": "Fascistas armados atacam Ocupação do Movimento de Mulheres Olga Benario em SP",
-      "resumo": "Ataque realizado por bando de 30 fascistas armados ocorreu ontem (06/12) na Ocupação Laudelina de Campos Melo, no bairro de Bom Retiro, na capital paulista. Governo de SP, de forma conivente com o ataque, até agora não...",
-      "url": "https://averdade.org.br/2026/12/fascistas-atacam-ocupacao-olga-benario-sp/",
       "imagem": "",
       "data": "Mon, 07 Dec 2026"
     }
