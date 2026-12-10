@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "10/12/2026 01:13 UTC",
+  "atualizado_em": "10/12/2026 07:35 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,10 +11,10 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "PF envia ao STF relatórios do Master e vê indícios de crimes de Moraes, Toffoli e Kassio",
-      "resumo": "Por Aguirre Talento e José Marques (Folhapress) – Os delegados da Polícia Federal da Operação Compliance Zero enviaram ao STF (Supremo Tribunal Federal) nesta quarta-feira (9) os relatórios sobre menções aos ministros...",
-      "url": "https://iclnoticias.com.br/pf-envia-ao-stf-relatorios-master/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/49941682313_f556fd5f08_c.webp",
+      "titulo": "Se Lula não quebrar os trabalhadores, o Banco Central vai quebrar o Brasil",
+      "resumo": "Por Cleber Lourenço A decisão do Banco Central de Gabriel Galípolo de manter a taxa básica de juros em 13,75% ao ano nesta quarta-feira (9) pode ser traduzida, na minha avaliação, como uma imposição ao presidente Lula:...",
+      "url": "https://iclnoticias.com.br/se-lula-trabalhadores-banco-central/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/20231025_150203.webp",
       "data": "Thu, 10 Dec 2026"
     },
     {
@@ -29,10 +29,18 @@
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "Se Lula não quebrar os trabalhadores, o Banco Central vai quebrar o Brasil",
+      "resumo": "Por Cleber Lourenço A decisão do Banco Central de Gabriel Galípolo de manter a taxa básica de juros em 13,75% ao ano nesta quarta-feira (9) pode ser traduzida, na minha avaliação, como uma imposição ao presidente Lula:...",
+      "url": "https://iclnoticias.com.br/se-lula-trabalhadores-banco-central/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/20231025_150203.webp",
+      "data": "Thu, 10 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "PF envia ao STF relatórios do Master e vê indícios de crimes de Moraes, Toffoli e Kassio",
       "resumo": "Por Aguirre Talento e José Marques (Folhapress) – Os delegados da Polícia Federal da Operação Compliance Zero enviaram ao STF (Supremo Tribunal Federal) nesta quarta-feira (9) os relatórios sobre menções aos ministros...",
       "url": "https://iclnoticias.com.br/pf-envia-ao-stf-relatorios-master/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/49941682313_f556fd5f08_c.webp",
+      "imagem": "",
       "data": "Thu, 10 Dec 2026"
     },
     {
@@ -48,14 +56,6 @@
       "titulo": "Senado não identifica quem elaborou propostas de emendas de Flávio Bolsonaro",
       "resumo": "Por Cleber Lourenço O Senado Federal não identificou, nos documentos encaminhados ao Supremo Tribunal Federal (STF), os responsáveis por elaborar dez propostas de emendas parlamentares importadas pela conta do senador...",
       "url": "https://iclnoticias.com.br/senado-nao-identifica-emendas-flavio/",
-      "imagem": "",
-      "data": "Thu, 10 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Lula veta integralmente projeto que reconhece síndrome de Tourette como deficiência",
-      "resumo": "Por Luiza Lopes (Folhapress) – O presidente Luiz Inácio Lula da Silva (PT) vetou integralmente o projeto de lei que previa o reconhecimento de pessoas com síndrome de Tourette como pessoas com deficiência para todos os...",
-      "url": "https://iclnoticias.com.br/lula-veta-projeto-sindrome-tourette-deficiencia/",
       "imagem": "",
       "data": "Thu, 10 Dec 2026"
     },
