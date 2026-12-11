@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 01:04 UTC",
+  "atualizado_em": "11/12/2026 07:29 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,52 +11,60 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "MP aponta risco de choque na decoração de Natal de SP e cobra desligamento imediato",
-      "resumo": "Por Mariana Zylberkan (Folhapress) – Perícia técnica do Ministério Público apontou “risco elétrico grave e iminente” de choque nas luzes usadas em decoração de Natal da gestão do prefeito Ricardo Nunes (MDB) na região...",
-      "url": "https://iclnoticias.com.br/risco-choque-decoracao-natal-sp-desligamento/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/decoracao_natal_sp07-5-scaled.webp",
+      "titulo": "Gadi Eisenkot é eleito primeiro-ministro de Israel e desbanca rival Netanyahu",
+      "resumo": "Gadi Eisenkot, de 66 anos, foi eleito primeiro-ministro de Israel nesta quinta-feira (10), com 58 votos favoráveis, 50 contrários e 12 abstenções no Knesset, o Parlamento israelense. O ex-chefe das Forças Armadas...",
+      "url": "https://iclnoticias.com.br/eisenkot-eleito-israel-desbanca-rival-netanyahu/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/AFP__20261025__D4DY7ML__v2__MidRes__IsraelPoliticsElection-1024x683-1.webp",
       "data": "Fri, 11 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Prisões de mulheres grávidas realizadas pelo ICE aumentaram 1.320% nos EUA",
-      "resumo": "As prisões de mulheres migrantes grávidas pelo Serviço de Imigração e Alfândega dos Estados Unidos (ICE, na sigla em inglês) aumentaram 1.320% entre janeiro de 2025 e março de 2026, passando de nove casos mensais no...",
-      "url": "https://www.brasildefato.com.br/2026/12/10/prisoes-de-mulheres-gravidas-realizadas-pelo-ice-aumentaram-1320-nos-eua/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/afp20261009hoen-antiicep281008np8hcv1midresantiiceprotestersclashwithlawe-b0fd0ca1.webp",
+      "titulo": "Câmara inicia análise da PEC do ajuste fiscal após aprovação no Senado",
+      "resumo": "A Câmara dos Deputados iniciou, na noite desta quinta-feira (10), a análise da Proposta de Emenda à Constituição (PEC) 26/2026, que integra o novo pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da...",
+      "url": "https://www.brasildefato.com.br/2026/12/10/camara-inicia-analise-da-pec-do-ajuste-fiscal-apos-aprovacao-no-senado/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/ajuste-fiscal-na-camara-9195577c.webp",
       "data": "Fri, 11 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "Gadi Eisenkot é eleito primeiro-ministro de Israel e desbanca rival Netanyahu",
+      "resumo": "Gadi Eisenkot, de 66 anos, foi eleito primeiro-ministro de Israel nesta quinta-feira (10), com 58 votos favoráveis, 50 contrários e 12 abstenções no Knesset, o Parlamento israelense. O ex-chefe das Forças Armadas...",
+      "url": "https://iclnoticias.com.br/eisenkot-eleito-israel-desbanca-rival-netanyahu/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/AFP__20261025__D4DY7ML__v2__MidRes__IsraelPoliticsElection-1024x683-1.webp",
+      "data": "Fri, 11 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Câmara inicia votação da PEC do ajuste e excluirá trava a fundos dos estados e municípios",
+      "resumo": "Por Idiana Tomazelli, Raphael Di Cunto e Isadora Albernaz (Folhapress) – A Câmara dos Deputados começou a analisar a PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT) na noite desta...",
+      "url": "https://iclnoticias.com.br/camara-inicia-votacao-da-pec-ajuste/",
+      "imagem": "",
+      "data": "Fri, 11 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Câmara aponta que pejotização agrava rombo da Previdência e ameaça contas públicas",
+      "resumo": "Por Cleber Lourenço Em meio às discussões sobre o ajuste fiscal e à pressão pela contenção dos gastos públicos, um estudo divulgado pela Câmara dos Deputados nesta quarta-feira (9) aponta que o avanço da pejotização...",
+      "url": "https://iclnoticias.com.br/camara-dos-deputados-aponta-que-pejotizacao/",
+      "imagem": "",
+      "data": "Fri, 11 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "MP aponta risco de choque na decoração de Natal de SP e cobra desligamento imediato",
       "resumo": "Por Mariana Zylberkan (Folhapress) – Perícia técnica do Ministério Público apontou “risco elétrico grave e iminente” de choque nas luzes usadas em decoração de Natal da gestão do prefeito Ricardo Nunes (MDB) na região...",
       "url": "https://iclnoticias.com.br/risco-choque-decoracao-natal-sp-desligamento/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/decoracao_natal_sp07-5-scaled.webp",
-      "data": "Fri, 11 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Exército assumiu obra de 61 km de rodovia em MG e entregou só 4 km em quatro anos",
-      "resumo": "Por Cleber Lourenço Quatro anos depois de assumir uma obra de R$ 328,7 milhões para pavimentar 61,6 quilômetros da BR-367, no Vale do Jequitinhonha, em Minas Gerais, o Exército Brasileiro não conseguiu entregar sequer...",
-      "url": "https://iclnoticias.com.br/exercito-assumiu-obra-de-61-km-de-rodovia-em-mg/",
       "imagem": "",
       "data": "Fri, 11 Dec 2026"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "Após série de falhas em trens privatizados, empresa pede compensação ao governo de SP",
-      "resumo": "Por Cleber Lourenço Após uma sequência de falhas nos trens privatizados de São Paulo, a Trivia Trens apresentou ao governo Tarcísio de Freitas (Republicanos) um pedido de reequilíbrio econômico-financeiro do contrato de...",
-      "url": "https://iclnoticias.com.br/apos-serie-de-falhas-em-trens-privatizados/",
-      "imagem": "",
-      "data": "Fri, 11 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Sindifisco alerta que corte de 30% pode comprometer atuação da Receita Federal",
-      "resumo": "O pacote de ajuste fiscal aprovado pelo Senado Federal nesta quinta-feira (10) prevê um corte de 30% nas despesas de custeio administrativo em caso de crescimento da relação entre a dívida pública e o Produto Interno...",
-      "url": "https://iclnoticias.com.br/sindifisco-corte-atuacao-receita-federal/",
-      "imagem": "",
+      "veiculo": "Brasil de Fato",
+      "titulo": "Câmara inicia análise da PEC do ajuste fiscal após aprovação no Senado",
+      "resumo": "A Câmara dos Deputados iniciou, na noite desta quinta-feira (10), a análise da Proposta de Emenda à Constituição (PEC) 26/2026, que integra o novo pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da...",
+      "url": "https://www.brasildefato.com.br/2026/12/10/camara-inicia-analise-da-pec-do-ajuste-fiscal-apos-aprovacao-no-senado/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/ajuste-fiscal-na-camara-9195577c.webp",
       "data": "Fri, 11 Dec 2026"
     },
     {
@@ -64,7 +72,7 @@
       "titulo": "Prisões de mulheres grávidas realizadas pelo ICE aumentaram 1.320% nos EUA",
       "resumo": "As prisões de mulheres migrantes grávidas pelo Serviço de Imigração e Alfândega dos Estados Unidos (ICE, na sigla em inglês) aumentaram 1.320% entre janeiro de 2025 e março de 2026, passando de nove casos mensais no...",
       "url": "https://www.brasildefato.com.br/2026/12/10/prisoes-de-mulheres-gravidas-realizadas-pelo-ice-aumentaram-1320-nos-eua/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/afp20261009hoen-antiicep281008np8hcv1midresantiiceprotestersclashwithlawe-b0fd0ca1.webp",
+      "imagem": "",
       "data": "Fri, 11 Dec 2026"
     },
     {
@@ -80,14 +88,6 @@
       "titulo": "Senado muda PL que taxa plataformas digitais e texto voltará à Câmara",
       "resumo": "O Senado Federal aprovou nesta quinta-feira (10) o projeto de lei que institui parte do novo pacote fiscal apresentado pelo governo federal. Com 47 votos favoráveis e 25 contrários, o texto-base prevê ganhos de...",
       "url": "https://www.brasildefato.com.br/2026/12/10/senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-a-camara/",
-      "imagem": "",
-      "data": "Thu, 10 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Derrota de Netanyahu pode ser comemorada, mas há muitas ressalvas a Eisenkot, afirma analista internacional",
-      "resumo": "Ricardo Leães afirma que popularidade de Netanyahu terminou de desidratar diante de derrota no Irã Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/10/derrota-de-netanyahu-pode-ser-comemorada-mas-ha-muitas-ressalvas-a-eisenkot-afirma-analista-internacional/",
       "imagem": "",
       "data": "Thu, 10 Dec 2026"
     },
