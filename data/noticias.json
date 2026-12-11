@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 07:29 UTC",
+  "atualizado_em": "11/12/2026 13:13 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,85 +11,93 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Gadi Eisenkot é eleito primeiro-ministro de Israel e desbanca rival Netanyahu",
-      "resumo": "Gadi Eisenkot, de 66 anos, foi eleito primeiro-ministro de Israel nesta quinta-feira (10), com 58 votos favoráveis, 50 contrários e 12 abstenções no Knesset, o Parlamento israelense. O ex-chefe das Forças Armadas...",
-      "url": "https://iclnoticias.com.br/eisenkot-eleito-israel-desbanca-rival-netanyahu/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/AFP__20261025__D4DY7ML__v2__MidRes__IsraelPoliticsElection-1024x683-1.webp",
+      "titulo": "Temporais atingem parte do Sul e Sudeste; Nordeste pode registrar 40°C nesta sexta-feira (11)",
+      "resumo": "A sexta-feira (11) será marcada por mudanças nas condições do tempo em diferentes regiões do Brasil. Enquanto estados do Sul e do Sudeste têm previsão de chuva forte e possibilidade de temporais, o Centro-Oeste também...",
+      "url": "https://iclnoticias.com.br/temporais-atingem-parte-do-sul-e-sudeste-e-nord/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/d6a6585.webp",
       "data": "Fri, 11 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Câmara inicia análise da PEC do ajuste fiscal após aprovação no Senado",
-      "resumo": "A Câmara dos Deputados iniciou, na noite desta quinta-feira (10), a análise da Proposta de Emenda à Constituição (PEC) 26/2026, que integra o novo pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da...",
-      "url": "https://www.brasildefato.com.br/2026/12/10/camara-inicia-analise-da-pec-do-ajuste-fiscal-apos-aprovacao-no-senado/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/ajuste-fiscal-na-camara-9195577c.webp",
+      "titulo": "Festa Literária das Periferias promove debates e oficinas sobre ancestralidade e feminismo negro no Recife",
+      "resumo": "Programação contará com debates, oficinas, lançamentos e atividades formativas, valorizando saberes negros e periféricos Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/11/festa-literaria-das-periferias-promove-debates-e-oficinas-sobre-ancestralidade-e-feminismo-negro-no-recife/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/mirtesfeed-a38f4c69.webp",
       "data": "Fri, 11 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Gadi Eisenkot é eleito primeiro-ministro de Israel e desbanca rival Netanyahu",
-      "resumo": "Gadi Eisenkot, de 66 anos, foi eleito primeiro-ministro de Israel nesta quinta-feira (10), com 58 votos favoráveis, 50 contrários e 12 abstenções no Knesset, o Parlamento israelense. O ex-chefe das Forças Armadas...",
-      "url": "https://iclnoticias.com.br/eisenkot-eleito-israel-desbanca-rival-netanyahu/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/AFP__20261025__D4DY7ML__v2__MidRes__IsraelPoliticsElection-1024x683-1.webp",
+      "titulo": "Temporais atingem parte do Sul e Sudeste; Nordeste pode registrar 40°C nesta sexta-feira (11)",
+      "resumo": "A sexta-feira (11) será marcada por mudanças nas condições do tempo em diferentes regiões do Brasil. Enquanto estados do Sul e do Sudeste têm previsão de chuva forte e possibilidade de temporais, o Centro-Oeste também...",
+      "url": "https://iclnoticias.com.br/temporais-atingem-parte-do-sul-e-sudeste-e-nord/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/d6a6585.webp",
       "data": "Fri, 11 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Câmara inicia votação da PEC do ajuste e excluirá trava a fundos dos estados e municípios",
-      "resumo": "Por Idiana Tomazelli, Raphael Di Cunto e Isadora Albernaz (Folhapress) – A Câmara dos Deputados começou a analisar a PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT) na noite desta...",
-      "url": "https://iclnoticias.com.br/camara-inicia-votacao-da-pec-ajuste/",
-      "imagem": "",
-      "data": "Fri, 11 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Câmara aponta que pejotização agrava rombo da Previdência e ameaça contas públicas",
-      "resumo": "Por Cleber Lourenço Em meio às discussões sobre o ajuste fiscal e à pressão pela contenção dos gastos públicos, um estudo divulgado pela Câmara dos Deputados nesta quarta-feira (9) aponta que o avanço da pejotização...",
-      "url": "https://iclnoticias.com.br/camara-dos-deputados-aponta-que-pejotizacao/",
+      "titulo": "Entenda como PEC do ajuste pode restabelecer doações de empresas a campanhas eleitorais",
+      "resumo": "Por Arthur Guimarães de Oliveira (Folhapress) – Aprovada no Senado nesta quinta-feira (10), a PEC (proposta de emenda à Constituição) do ajuste fiscal prevê a retomada das doações de empresas a campanhas eleitorais,...",
+      "url": "https://iclnoticias.com.br/pec-ajuste-retomada-doacoes-empresas-campanhas/",
       "imagem": "",
       "data": "Fri, 11 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "MP aponta risco de choque na decoração de Natal de SP e cobra desligamento imediato",
-      "resumo": "Por Mariana Zylberkan (Folhapress) – Perícia técnica do Ministério Público apontou “risco elétrico grave e iminente” de choque nas luzes usadas em decoração de Natal da gestão do prefeito Ricardo Nunes (MDB) na região...",
-      "url": "https://iclnoticias.com.br/risco-choque-decoracao-natal-sp-desligamento/",
+      "titulo": "Ala do governo Lula critica condução de Camilo na PEC do ajuste fiscal",
+      "resumo": "Por Arthur Guimarães de Oliveira (Folhapress) – Uma ala forte do governo Lula (PT) criticou a condução do senador Camilo Santana (PT-CE) na PEC (proposta de emenda à Constituição) de ajuste fiscal e ligou o alerta para...",
+      "url": "https://iclnoticias.com.br/ala-do-governo-lula-critica-conducao-de-camilo/",
+      "imagem": "",
+      "data": "Fri, 11 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Ajuste fiscal aprovado prevê taxação de big techs e mudanças na tributação de investimentos",
+      "resumo": "A Câmara dos Deputados concluiu, na madrugada desta sexta-feira (11), a votação do Projeto de Lei 6155/26, que integra a segunda etapa do pacote de ajuste fiscal do governo federal. Entre as principais medidas está a...",
+      "url": "https://iclnoticias.com.br/ajuste-fiscal-aprovado-preve-taxacao-big-techs/",
       "imagem": "",
       "data": "Fri, 11 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Câmara inicia análise da PEC do ajuste fiscal após aprovação no Senado",
-      "resumo": "A Câmara dos Deputados iniciou, na noite desta quinta-feira (10), a análise da Proposta de Emenda à Constituição (PEC) 26/2026, que integra o novo pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da...",
-      "url": "https://www.brasildefato.com.br/2026/12/10/camara-inicia-analise-da-pec-do-ajuste-fiscal-apos-aprovacao-no-senado/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/ajuste-fiscal-na-camara-9195577c.webp",
+      "titulo": "Festa Literária das Periferias promove debates e oficinas sobre ancestralidade e feminismo negro no Recife",
+      "resumo": "Programação contará com debates, oficinas, lançamentos e atividades formativas, valorizando saberes negros e periféricos Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/11/festa-literaria-das-periferias-promove-debates-e-oficinas-sobre-ancestralidade-e-feminismo-negro-no-recife/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/mirtesfeed-a38f4c69.webp",
       "data": "Fri, 11 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Prisões de mulheres grávidas realizadas pelo ICE aumentaram 1.320% nos EUA",
-      "resumo": "As prisões de mulheres migrantes grávidas pelo Serviço de Imigração e Alfândega dos Estados Unidos (ICE, na sigla em inglês) aumentaram 1.320% entre janeiro de 2025 e março de 2026, passando de nove casos mensais no...",
-      "url": "https://www.brasildefato.com.br/2026/12/10/prisoes-de-mulheres-gravidas-realizadas-pelo-ice-aumentaram-1320-nos-eua/",
+      "titulo": "Fachin devolve a André Mendonça relatoria do Caso Master no STF",
+      "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, determinou, nessa quinta-feira (10), a devolução da investigação principal da Operação Compliance Zero (que apura fraudes ligadas ao Banco Master)...",
+      "url": "https://www.brasildefato.com.br/2026/12/11/fachin-devolve-a-andre-mendonca-relatoria-do-caso-master-no-stf/",
       "imagem": "",
       "data": "Fri, 11 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Exposição fotográfica em Brejo da Madre de Deus (PE) aborda invisibilidade de mulheres encarceradas",
-      "resumo": "'Ovelhas', de Priscila Urpia, traz registros realizados na Colônia Penal Feminina do Recife, o Bom Pastor Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/10/exposicao-fotografica-em-brejo-da-madre-de-deus-pe-aborda-invisibilidade-de-mulheres-encarceradas/",
+      "titulo": "Mais tempo para viver, sem trabalho precarizado",
+      "resumo": "O comércio brasileiro e seus trabalhadores e trabalhadoras vivem uma contagem regressiva em dose dupla. À expectativa de boas vendas no Natal somam-se os preparativos para a implantação da escala 5×2, que é até agora a...",
+      "url": "https://www.brasildefato.com.br/2026/12/11/mais-tempo-para-viver-sem-trabalho-precarizado/",
       "imagem": "",
-      "data": "Thu, 10 Dec 2026"
+      "data": "Fri, 11 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Senado muda PL que taxa plataformas digitais e texto voltará à Câmara",
-      "resumo": "O Senado Federal aprovou nesta quinta-feira (10) o projeto de lei que institui parte do novo pacote fiscal apresentado pelo governo federal. Com 47 votos favoráveis e 25 contrários, o texto-base prevê ganhos de...",
-      "url": "https://www.brasildefato.com.br/2026/12/10/senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-a-camara/",
+      "titulo": "Ajuste fiscal: após mudanças no Senado, Câmara aprova taxação de big techs e bancos e avança na PEC do corte de gastos",
+      "resumo": "A Câmara dos Deputados aprovou, na madrugada desta sexta-feira (11), o projeto de lei que cria uma contribuição sobre as grandes empresas de tecnologia, as big techs, e aumenta a tributação dos bancos. O texto integra a...",
+      "url": "https://www.brasildefato.com.br/2026/12/11/ajuste-fiscal-apos-mudancas-no-senado-camara-aprova-taxacao-de-big-techs-e-bancos-e-avanca-na-pec-do-corte-de-gastos/",
       "imagem": "",
-      "data": "Thu, 10 Dec 2026"
+      "data": "Fri, 11 Dec 2026"
+    },
+    {
+      "veiculo": "Jornal A Verdade",
+      "titulo": "Ajuste fiscal: banqueiros, Governo e Congresso em novo ataque contra o povo",
+      "resumo": "Serley Leal | FORTALEZA (CE) BRASIL | Logo após as eleições, foi aprovado o PL 299, que aprofunda o arcabouço fiscal dentro da lógica do “ajuste fiscal”, limitando o crescimento dos gastos sociais a 2% acima da inflação...",
+      "url": "https://averdade.org.br/2026/12/ajuste-fiscal-banqueiros-governo-e-congresso-em-novo-ataque-contra-o-povo/",
+      "imagem": "",
+      "data": "Fri, 11 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
@@ -98,14 +106,6 @@
       "url": "https://averdade.org.br/2026/12/quem-atacou-a-ocupacao-de-mulheres-e-socio-da-empresa-que-diz-ser-dona-do-imovel/",
       "imagem": "",
       "data": "Tue, 08 Dec 2026"
-    },
-    {
-      "veiculo": "Jornal A Verdade",
-      "titulo": "Amaro Luiz de Carvalho, fundador do PCR, tem certidão de óbito retificada",
-      "resumo": "Margareth de Carvalho Bezerra dos Santos, 65 anos, filha de Amaro Luiz de Carvalho, viajou de Recife para Brasília para receber a certidão de óbito retificada. Alexandre Ferreira e Vinicius Lima | Brasília – DF MEMÓRIA...",
-      "url": "https://averdade.org.br/2026/12/amaro-luiz-de-carvalho-fundador-do-pcr-tem-certidao-de-obito-retificada/",
-      "imagem": "",
-      "data": "Mon, 07 Dec 2026"
     }
   ]
 }
