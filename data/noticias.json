@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 07:11 UTC",
+  "atualizado_em": "12/12/2026 12:56 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,85 +11,85 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Rios da Amazônia entram na temporada de chuvas com níveis até 3 metros abaixo do normal",
-      "resumo": "Por André Borges (Folhapress) – Os principais rios usados para o transporte de cargas na amazônia entraram na temporada de chuvas com níveis mais de três metros abaixo do normal em alguns trechos, um cenário que tende a...",
-      "url": "https://iclnoticias.com.br/rios-amazonia-temporada-chuvas-abaixo-do-normal/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/img_1161-18_1.webp",
+      "titulo": "Nasa descobre nova estrutura na região que protege o Sistema Solar da radiação cósmica",
+      "resumo": "A Nasa identificou uma estrutura até então desconhecida na região que envolve e protege o Sistema Solar da radiação cósmica. A descoberta foi realizada durante a missão espacial IMAP (Interstellar Mapping and...",
+      "url": "https://iclnoticias.com.br/nasa-descobre-nova-estrutura-na-regiao/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/apuracao-CNN-5.webp",
       "data": "Sat, 12 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Centenas de famílias deixam suas casas em meio a confrontos entre gangues e forças de segurança no Haiti",
-      "resumo": "A imagem da aglomeração de pessoas no ponto de embarque marítimo de Carrefour, ao sudoeste de Porto Príncipe, trouxe à tona a gravidade da situação que enfrenta a população local, num contexto de intensificação das...",
-      "url": "https://www.brasildefato.com.br/2026/12/11/centenas-de-familias-deixam-suas-casas-em-meio-a-confrontos-entre-gangues-e-forcas-de-seguranca-no-haiti/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/afp20261211e2842ctv1midreshaitisalvadorunrest-03196501.webp",
+      "titulo": "Ministério da Saúde entrega 20 ambulâncias a municípios do Rio Grande do Sul",
+      "resumo": "O Ministério da Saúde entregou 20 novas ambulâncias para reforçar o atendimento de urgência e emergência em 20 municípios do Rio Grande do Sul. A iniciativa recebeu investimento de aproximadamente R$ 6,4 milhões por...",
+      "url": "https://www.brasildefato.com.br/2026/12/12/ministerio-da-saude-entrega-20-ambulancias-a-municipios-do-rio-grande-do-sul/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/imagemambulancia-468c6000.webp",
       "data": "Sat, 12 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Rios da Amazônia entram na temporada de chuvas com níveis até 3 metros abaixo do normal",
-      "resumo": "Por André Borges (Folhapress) – Os principais rios usados para o transporte de cargas na amazônia entraram na temporada de chuvas com níveis mais de três metros abaixo do normal em alguns trechos, um cenário que tende a...",
-      "url": "https://iclnoticias.com.br/rios-amazonia-temporada-chuvas-abaixo-do-normal/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/img_1161-18_1.webp",
+      "titulo": "Nasa descobre nova estrutura na região que protege o Sistema Solar da radiação cósmica",
+      "resumo": "A Nasa identificou uma estrutura até então desconhecida na região que envolve e protege o Sistema Solar da radiação cósmica. A descoberta foi realizada durante a missão espacial IMAP (Interstellar Mapping and...",
+      "url": "https://iclnoticias.com.br/nasa-descobre-nova-estrutura-na-regiao/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/apuracao-CNN-5.webp",
       "data": "Sat, 12 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Portaria permite que mais profissionais possam negociar folga após fim da 6×1",
-      "resumo": "Por Luany Galdeano (Folhapress) – Nova portaria do Ministério do Trabalho sobre o fim da escala 6×1 expande a todos os profissionais que trabalhem em locais distantes de casa a possibilidade de usufruir de seus dias de...",
-      "url": "https://iclnoticias.com.br/portaria-negociar-folga-apos-fim-da-6x1/",
-      "imagem": "",
-      "data": "Sat, 12 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "PGR pede para adiar transição para o fim da escala 6×1, prevista para quarta-feira",
-      "resumo": "Por Anna Júlia Lopes (Folhapress) – O procurador-geral da República, Paulo Gonet, defendeu nesta sexta-feira (11) o adiamento do início da transição para o fim da escala 6×1, marcado para a próxima quarta-feira, em 16...",
-      "url": "https://iclnoticias.com.br/pgr-pede-para-adiar-transicao-para-o-fim-da-escala-6x1-prevista-para-quarta-feira/",
+      "titulo": "Flávio e Eduardo Bolsonaro encontram Valdemar nos EUA e pedem comando de órgão do PL",
+      "resumo": "(Folhapress) – Em meio a uma escalada do racha entre alas do PL, o senador Flávio Bolsonaro (PL-RJ) e seu irmão, o ex-deputado federal Eduardo Bolsonaro, se encontraram com o presidente da sigla, Valdemar Costa Neto,...",
+      "url": "https://iclnoticias.com.br/flavio-e-eduardo-bolsonaro-encontram-valdemar/",
       "imagem": "",
       "data": "Sat, 12 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Filho de Marighella reivindica memorial em SP onde guerrilheiro foi enterrado há 57 anos",
-      "resumo": "Por Kaique Dalapola – Brasil de Fato Passados 57 anos da viagem às pressas vindo do Rio de Janeiro para acompanhar o sepultamento do pai como indigente, Carlos Augusto Marighella, o Carlinhos, voltou ao Cemitério da...",
-      "url": "https://iclnoticias.com.br/filho-marighella-memorial-guerrilheir-enterrado/",
+      "titulo": "Corrupção e rebote sobre gasto são riscos de doação empresarial a campanhas, dizem especialistas",
+      "resumo": "Por Ana Gabriela Oliveira Lima (Folhapress) – A retomada do financiamento de empresas a campanhas eleitorais, aprovada no Congresso Nacional na PEC (proposta de emenda à Constituição) de ajuste fiscal apresentada pelo...",
+      "url": "https://iclnoticias.com.br/corrupcao-e-rebote-doacao-empresarial/",
       "imagem": "",
-      "data": "Fri, 11 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Centenas de famílias deixam suas casas em meio a confrontos entre gangues e forças de segurança no Haiti",
-      "resumo": "A imagem da aglomeração de pessoas no ponto de embarque marítimo de Carrefour, ao sudoeste de Porto Príncipe, trouxe à tona a gravidade da situação que enfrenta a população local, num contexto de intensificação das...",
-      "url": "https://www.brasildefato.com.br/2026/12/11/centenas-de-familias-deixam-suas-casas-em-meio-a-confrontos-entre-gangues-e-forcas-de-seguranca-no-haiti/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/afp20261211e2842ctv1midreshaitisalvadorunrest-03196501.webp",
       "data": "Sat, 12 Dec 2026"
     },
     {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Volta do financiamento empresarial ameaça ajuste fiscal e fortalece centrão e extrema direita, analisam especialistas",
-      "resumo": "A possibilidade de retomada do financiamento empresarial de campanhas eleitorais, alcançada durante a votação do pacote de ajuste fiscal no Congresso, pode ampliar a influência do poder econômico no sistema político...",
-      "url": "https://www.brasildefato.com.br/2026/12/11/volta-do-financiamento-empresarial-ameaca-ajuste-fiscal-e-fortalece-centrao-e-extrema-direita-analisam-especialistas/",
+      "veiculo": "ICL Notícias",
+      "titulo": "Paulo Pimenta assumirá Ministério da Previdência do Lula 4, segundo aliados",
+      "resumo": "Por Catia Seabra (Folhapress) – Ex-secretário de Comunicação da Presidência e atual líder do governo na Câmara, o deputado Paulo Pimenta assumirá o ministério da Previdência Social, segundo aliados do presidente Lula...",
+      "url": "https://iclnoticias.com.br/paulo-pimenta-assumira-ministerio-previdencia/",
       "imagem": "",
       "data": "Sat, 12 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Ajuste fiscal tem avanços na arrecadação, mas pode comprometer crescimento em 2027, avaliam economistas",
-      "resumo": "O pacote de ajuste fiscal aprovado pelo Congresso Nacional apresenta avanços na revisão de benefícios tributários e na contenção de privilégios, mas pode comprometer o crescimento econômico brasileiro em 2027....",
-      "url": "https://www.brasildefato.com.br/2026/12/11/ajuste-fiscal-tem-avancos-na-arrecadacao-mas-pode-comprometer-crescimento-em-2027-avaliam-economistas/",
+      "titulo": "Ministério da Saúde entrega 20 ambulâncias a municípios do Rio Grande do Sul",
+      "resumo": "O Ministério da Saúde entregou 20 novas ambulâncias para reforçar o atendimento de urgência e emergência em 20 municípios do Rio Grande do Sul. A iniciativa recebeu investimento de aproximadamente R$ 6,4 milhões por...",
+      "url": "https://www.brasildefato.com.br/2026/12/12/ministerio-da-saude-entrega-20-ambulancias-a-municipios-do-rio-grande-do-sul/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/imagemambulancia-468c6000.webp",
+      "data": "Sat, 12 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Performance de dança percorre Ilha de Santa Terezinha, no Recife, e resgata memórias da comunidade",
+      "resumo": "Apresentação 'Cheia' reúne 12 dançarinos em criação atravessada por vínculos e experiências no território Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/12/performance-de-danca-percorre-ilha-de-santa-terezinha-no-recife-e-resgata-memorias-da-comunidade/",
       "imagem": "",
       "data": "Sat, 12 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Outros outubros virão: a necessária reconstrução do campo democrático popular",
-      "resumo": "Texto escrito em parceria com Natália Cordeiro, doutora em Ciência Política (UFPE), coordenadora do Fórum de Mulheres de Pernambuco e educadora vinculada ao SOS Corpo. Diante do extraordinário que foi a vitória de Lula,...",
-      "url": "https://www.brasildefato.com.br/colunista/pedro-alcantara/2026/12/11/outros-outubros-virao-a-necessaria-reconstrucao-do-campo-democratico-popular/",
+      "titulo": "Para além da russofobia: entender as atitudes ocidentais em relação à Rússia",
+      "resumo": "A russofobia é com frequência apresentada como uma disposição política ocidental de longa data, que se faz remontar a John Stuart Mill, em 1836, e que foi reanimada durante o atual conflito entre a Rússia e a Ucrânia....",
+      "url": "https://www.brasildefato.com.br/colunista/clube-valdai/2026/12/12/para-alem-da-russofobia-entender-as-atitudes-ocidentais-em-relacao-a-russia/",
       "imagem": "",
-      "data": "Fri, 11 Dec 2026"
+      "data": "Sat, 12 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "#03-Serviço de inteligência alemão vai se engajar diretamente na guerra contra a Rússia",
+      "resumo": "Berlim decidiu passar a Kiev alvos em território russo na semana em que os financiadores da Ucrânia brigaram pela conta: Trump ameaçou cortar a ajuda, Bruxelas adiou o orçamento e Merkel criticou Merz. Na Linha Direta,...",
+      "url": "https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/12/03-servico-de-inteligencia-alemao-vai-se-engajar-diretamente-na-guerra-contra-a-russia/",
+      "imagem": "",
+      "data": "Sat, 12 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
@@ -101,7 +101,7 @@
     },
     {
       "veiculo": "Jornal A Verdade",
-      "titulo": "Ajuste fiscal: banqueiros, Governo e Congresso em novo ataque contra o povo",
+      "titulo": "Ajuste fiscal: banqueiros, Governo e Congresso aprovam novo ataque contra o povo",
       "resumo": "Serley Leal | FORTALEZA (CE) BRASIL | Logo após as eleições, foi aprovado o PL 299, que aprofunda o arcabouço fiscal dentro da lógica do “ajuste fiscal”, limitando o crescimento dos gastos sociais a 2% acima da inflação...",
       "url": "https://averdade.org.br/2026/12/ajuste-fiscal-banqueiros-governo-e-congresso-em-novo-ataque-contra-o-povo/",
       "imagem": "",
