@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 01:07 UTC",
+  "atualizado_em": "12/12/2026 07:11 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -19,10 +19,10 @@
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Volta do financiamento empresarial ameaça ajuste fiscal e fortalece centrão e extrema direita, analisam especialistas",
-      "resumo": "A possibilidade de retomada do financiamento empresarial de campanhas eleitorais, alcançada durante a votação do pacote de ajuste fiscal no Congresso, pode ampliar a influência do poder econômico no sistema político...",
-      "url": "https://www.brasildefato.com.br/2026/12/11/volta-do-financiamento-empresarial-ameaca-ajuste-fiscal-e-fortalece-centrao-e-extrema-direita-analisam-especialistas/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/img20261211182435577-768x473-1-6a92170c.webp",
+      "titulo": "Centenas de famílias deixam suas casas em meio a confrontos entre gangues e forças de segurança no Haiti",
+      "resumo": "A imagem da aglomeração de pessoas no ponto de embarque marítimo de Carrefour, ao sudoeste de Porto Príncipe, trouxe à tona a gravidade da situação que enfrenta a população local, num contexto de intensificação das...",
+      "url": "https://www.brasildefato.com.br/2026/12/11/centenas-de-familias-deixam-suas-casas-em-meio-a-confrontos-entre-gangues-e-forcas-de-seguranca-no-haiti/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/afp20261211e2842ctv1midreshaitisalvadorunrest-03196501.webp",
       "data": "Sat, 12 Dec 2026"
     }
   ],
@@ -61,10 +61,18 @@
     },
     {
       "veiculo": "Brasil de Fato",
+      "titulo": "Centenas de famílias deixam suas casas em meio a confrontos entre gangues e forças de segurança no Haiti",
+      "resumo": "A imagem da aglomeração de pessoas no ponto de embarque marítimo de Carrefour, ao sudoeste de Porto Príncipe, trouxe à tona a gravidade da situação que enfrenta a população local, num contexto de intensificação das...",
+      "url": "https://www.brasildefato.com.br/2026/12/11/centenas-de-familias-deixam-suas-casas-em-meio-a-confrontos-entre-gangues-e-forcas-de-seguranca-no-haiti/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/afp20261211e2842ctv1midreshaitisalvadorunrest-03196501.webp",
+      "data": "Sat, 12 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
       "titulo": "Volta do financiamento empresarial ameaça ajuste fiscal e fortalece centrão e extrema direita, analisam especialistas",
       "resumo": "A possibilidade de retomada do financiamento empresarial de campanhas eleitorais, alcançada durante a votação do pacote de ajuste fiscal no Congresso, pode ampliar a influência do poder econômico no sistema político...",
       "url": "https://www.brasildefato.com.br/2026/12/11/volta-do-financiamento-empresarial-ameaca-ajuste-fiscal-e-fortalece-centrao-e-extrema-direita-analisam-especialistas/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/img20261211182435577-768x473-1-6a92170c.webp",
+      "imagem": "",
       "data": "Sat, 12 Dec 2026"
     },
     {
@@ -84,12 +92,12 @@
       "data": "Fri, 11 Dec 2026"
     },
     {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Acordo destina 5 mil hectares à reforma agrária no Norte do Paraná",
-      "resumo": "Um acordo assinado nesta sexta-feira (11) destina 5,1 mil hectares de terras no Norte do Paraná ao Instituto Nacional de Colonização e Reforma Agrária (Incra). A negociação foi validada pelo Conselho Diretor do órgão...",
-      "url": "https://www.brasildefato.com.br/2026/12/11/acordo-destina-5-mil-hectares-a-reforma-agraria-no-norte-do-parana/",
+      "veiculo": "Jornal A Verdade",
+      "titulo": "Motoristas de Vitória (ES) fazem greve contra o aumento da jornada e cortes nos direitos",
+      "resumo": "A categoria cruzou os braços após proposta dos patrões de aumentar a jornada de trabalho, fim do ticket de alimentação e do plano de saúde e um ajuste salarial de apenas 1%. Redação Espírito Santo TRABALHADOR UNIDO- Na...",
+      "url": "https://averdade.org.br/2026/12/motoristas-de-vitoria-es-fazem-greve-contra-o-aumento-da-jornada-e-cortes-nos-direitos/",
       "imagem": "",
-      "data": "Fri, 11 Dec 2026"
+      "data": "Sat, 12 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
@@ -98,14 +106,6 @@
       "url": "https://averdade.org.br/2026/12/ajuste-fiscal-banqueiros-governo-e-congresso-em-novo-ataque-contra-o-povo/",
       "imagem": "",
       "data": "Fri, 11 Dec 2026"
-    },
-    {
-      "veiculo": "Jornal A Verdade",
-      "titulo": "Quem atacou a ocupação de mulheres é sócio da empresa que diz ser dona do imóvel",
-      "resumo": "Zhibin Liu foi identificado no Boletim de Ocorrência do atentado e aparece no CNPJ como um dos sócios da empresa que arrematou o antigo prédio do Governo do Estado de São Paulo em leilão. O Movimento Olga Benario exige...",
-      "url": "https://averdade.org.br/2026/12/quem-atacou-a-ocupacao-de-mulheres-e-socio-da-empresa-que-diz-ser-dona-do-imovel/",
-      "imagem": "",
-      "data": "Tue, 08 Dec 2026"
     }
   ]
 }
