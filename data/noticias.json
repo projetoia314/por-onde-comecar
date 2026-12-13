@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 18:54 UTC",
+  "atualizado_em": "13/12/2026 01:18 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,52 +11,60 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Janja estima 500 mil pessoas na posse de Lula e anuncia shows de Zeca Pagodinho e Tom Morello",
-      "resumo": "(Folhapress) – A primeira-dama Rosângela da Silva, a Janja, anunciou neste sábado que estima um público de 500 mil pessoas na posse de Lula (PT), no dia 5 de janeiro, e anunciou shows de Zeca Pagodinho e Tom Morello,...",
-      "url": "https://iclnoticias.com.br/janja-estima-500-mil-pessoas-na-posse-de-lula/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/pacto-feminicidio-mc_abr_09122026-3.webp",
+      "titulo": "Santarém tem 2ª morte causada por intoxicação causada por queimadas",
+      "resumo": "Por Luiz Cláudio Costa – Agência Brasil Mais uma pessoa morreu na cidade de Santarém, no oeste do Pará, vítima de intoxicação causada pelas queimadas que atingem a região, conforme divulgou a prefeitura local neste...",
+      "url": "https://iclnoticias.com.br/santarem-tem-2a-morte-causada-por-intoxicacao/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/santarem_encoberta_por_densa_camada_de_fumaca-1.webp",
       "data": "Sat, 12 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "José Sarney é internado em São Luís para tratar infecção urinária",
-      "resumo": "O ex-presidente da República José Sarney, de 96 anos, foi internado nesta quinta-feira (10) no UDI Hospital, em São Luís (MA), para tratar uma infecção urinária. Segundo informações divulgadas pela unidade de saúde, o...",
-      "url": "https://www.brasildefato.com.br/2026/12/12/jose-sarney-e-internado-em-sao-luis-para-tratar-infeccao-urinaria/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/sarney-641a1aea.webp",
+      "titulo": "Na luta por um mundo melhor tem tarefa pra todo mundo",
+      "resumo": "O fim de ano tem sido animado daquele jeito que a gente não gosta que seja. É ajuste fiscal, Trabuco na Fazenda, ameaça ao fim da escala 6×1, recuo na perspectiva de termos uma mulher negra no STF, ameaça de redução da...",
+      "url": "https://www.brasildefato.com.br/colunista/ivan-moraes/2026/12/12/na-luta-por-um-mundo-melhor-tem-tarefa-pra-todo-mundo/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/negrastf-c334a7e2.webp",
       "data": "Sat, 12 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Janja estima 500 mil pessoas na posse de Lula e anuncia shows de Zeca Pagodinho e Tom Morello",
-      "resumo": "(Folhapress) – A primeira-dama Rosângela da Silva, a Janja, anunciou neste sábado que estima um público de 500 mil pessoas na posse de Lula (PT), no dia 5 de janeiro, e anunciou shows de Zeca Pagodinho e Tom Morello,...",
-      "url": "https://iclnoticias.com.br/janja-estima-500-mil-pessoas-na-posse-de-lula/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/pacto-feminicidio-mc_abr_09122026-3.webp",
+      "titulo": "Santarém tem 2ª morte causada por intoxicação causada por queimadas",
+      "resumo": "Por Luiz Cláudio Costa – Agência Brasil Mais uma pessoa morreu na cidade de Santarém, no oeste do Pará, vítima de intoxicação causada pelas queimadas que atingem a região, conforme divulgou a prefeitura local neste...",
+      "url": "https://iclnoticias.com.br/santarem-tem-2a-morte-causada-por-intoxicacao/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/santarem_encoberta_por_densa_camada_de_fumaca-1.webp",
       "data": "Sat, 12 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Lula anuncia projeto contra supersalários e defende reformas política e do Judiciário",
-      "resumo": "Por Gabriel Gomes O presidente Luiz Inácio Lula da Silva (PT) anunciou, neste sábado (12), que enviará ao Congresso Nacional, na próxima segunda-feira (14), um projeto de lei para combater os supersalários no...",
-      "url": "https://iclnoticias.com.br/lula-anuncia-projeto-contra-supersalarios/",
+      "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
+      "resumo": "Por Wellton Máximo – Agência Brasil O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026, que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação...",
+      "url": "https://iclnoticias.com.br/economia/entenda-o-que-muda-ajuste-fiscal/",
       "imagem": "",
       "data": "Sat, 12 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "PF encontrou documentos do caso Master na casa de namorada de amigo de Mendonça, diz jornal",
-      "resumo": "A Polícia Federal (PF) apreendeu documentos relacionados a processos dos empresários Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master, e Eike Batista na residência da advogada Valéria Rodrigues Linhares,...",
-      "url": "https://iclnoticias.com.br/pf-encontrou-documentos-do-caso-master/",
+      "titulo": "Alcolumbre reconhece Senado como instituição científica e abre caminho para despesas fora do arcabouço",
+      "resumo": "Por Idiana Tomazelli (Folhapress) – O presidente do Senado, Davi Alcolumbre (União Brasil-AP), editou um ato para classificar o órgão como uma ICT (Instituição Científica, Tecnológica e de Inovação) pública. A medida...",
+      "url": "https://iclnoticias.com.br/alcolumbre-reconhece-senado/",
       "imagem": "",
       "data": "Sat, 12 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Justiça mantém demissão de grávida por justa causa após empresa acessar conversas no ChatGPT",
-      "resumo": "A Justiça do Trabalho de São Paulo considerou válida a demissão por justa causa de uma funcionária grávida que recorreu ao ChatGPT para solicitar a alteração de uma declaração de comparecimento a uma consulta médica. A...",
-      "url": "https://iclnoticias.com.br/justica-mantem-demissao-de-gravida-justa-causa/",
+      "titulo": "Exército assumiu obra de 61 km de rodovia em MG e entregou só 4 km em quatro anos",
+      "resumo": "Por Cleber Lourenço Quatro anos depois de assumir uma obra de R$ 328,7 milhões para pavimentar 61,6 quilômetros da BR-367, no Vale do Jequitinhonha, em Minas Gerais, o Exército Brasileiro não conseguiu entregar sequer...",
+      "url": "https://iclnoticias.com.br/exercito-assumiu-obra-de-61-km-de-rodovia-em-mg/",
       "imagem": "",
+      "data": "Sat, 12 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Na luta por um mundo melhor tem tarefa pra todo mundo",
+      "resumo": "O fim de ano tem sido animado daquele jeito que a gente não gosta que seja. É ajuste fiscal, Trabuco na Fazenda, ameaça ao fim da escala 6×1, recuo na perspectiva de termos uma mulher negra no STF, ameaça de redução da...",
+      "url": "https://www.brasildefato.com.br/colunista/ivan-moraes/2026/12/12/na-luta-por-um-mundo-melhor-tem-tarefa-pra-todo-mundo/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/negrastf-c334a7e2.webp",
       "data": "Sat, 12 Dec 2026"
     },
     {
@@ -64,7 +72,7 @@
       "titulo": "José Sarney é internado em São Luís para tratar infecção urinária",
       "resumo": "O ex-presidente da República José Sarney, de 96 anos, foi internado nesta quinta-feira (10) no UDI Hospital, em São Luís (MA), para tratar uma infecção urinária. Segundo informações divulgadas pela unidade de saúde, o...",
       "url": "https://www.brasildefato.com.br/2026/12/12/jose-sarney-e-internado-em-sao-luis-para-tratar-infeccao-urinaria/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/sarney-641a1aea.webp",
+      "imagem": "",
       "data": "Sat, 12 Dec 2026"
     },
     {
@@ -80,14 +88,6 @@
       "titulo": "Posse de Lula terá Roger Waters, Zeca Pagodinho, Liniker e mais de 30 atrações",
       "resumo": "A posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro de 2027, em Brasília (DF), terá uma programação cultural com mais de 30 atrações nacionais e internacionais. Anunciada neste sábado (12)...",
       "url": "https://www.brasildefato.com.br/2026/12/12/posse-de-lula-tera-roger-waters-zeca-pagodinho-liniker-e-mais-de-30-atracoes/",
-      "imagem": "",
-      "data": "Sat, 12 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Teatro, cinema e circo: ‘Nossa Palestina’ une linguagens para denunciar violência em Gaza",
-      "resumo": "A partir da inquietação “é possível fazer poesia depois do genocídio de Gaza?”, o Núcleo Leila Khaled de Cinema e Teatro idealizou o espetáculo “Nossa Palestina”, em cartaz até 14 de dezembro, no espaço cultural Al...",
-      "url": "https://www.brasildefato.com.br/2026/12/12/teatro-cinema-e-circo-nossa-palestina-une-linguagens-para-denunciar-violencia-em-gaza/",
       "imagem": "",
       "data": "Sat, 12 Dec 2026"
     },
