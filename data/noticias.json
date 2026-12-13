@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 07:43 UTC",
+  "atualizado_em": "13/12/2026 12:58 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,60 +11,68 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Santarém tem 2ª morte causada por intoxicação causada por queimadas",
-      "resumo": "Por Luiz Cláudio Costa – Agência Brasil Mais uma pessoa morreu na cidade de Santarém, no oeste do Pará, vítima de intoxicação causada pelas queimadas que atingem a região, conforme divulgou a prefeitura local neste...",
-      "url": "https://iclnoticias.com.br/santarem-tem-2a-morte-causada-por-intoxicacao/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/santarem_encoberta_por_densa_camada_de_fumaca-1.webp",
-      "data": "Sat, 12 Dec 2026"
+      "titulo": "Defesa Civil alerta para temporais no estado de SP",
+      "resumo": "Por Elaine Patricia Cruz – Agência Brasil O tempo deve permanecer instável em todo o estado de São Paulo até este domingo (13). Segundo a Defesa Civil, a previsão é de que tempestades, acompanhadas de raios, ventos...",
+      "url": "https://iclnoticias.com.br/defesa-civil-alerta-para-temporais-estado-de-sp/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/20200219_183713.webp",
+      "data": "Sun, 13 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Na luta por um mundo melhor tem tarefa pra todo mundo",
-      "resumo": "O fim de ano tem sido animado daquele jeito que a gente não gosta que seja. É ajuste fiscal, Trabuco na Fazenda, ameaça ao fim da escala 6×1, recuo na perspectiva de termos uma mulher negra no STF, ameaça de redução da...",
-      "url": "https://www.brasildefato.com.br/colunista/ivan-moraes/2026/12/12/na-luta-por-um-mundo-melhor-tem-tarefa-pra-todo-mundo/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/negrastf-c334a7e2.webp",
-      "data": "Sat, 12 Dec 2026"
+      "titulo": "Apenas dois pontos do Guaíba estão próprios para banho em Porto Alegre, aponta relatório",
+      "resumo": "Monitoramento do Dmae identificou condições impróprias em q uatro dos seis locais avaliados; em Belém Novo, nenhum dos pontos está liberado para banhistas Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/13/apenas-dois-pontos-do-guaiba-estao-proprios-para-banho-em-porto-alegre-aponta-relatorio/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/belemnovobalneabilidade-4140504a.webp",
+      "data": "Sun, 13 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Santarém tem 2ª morte causada por intoxicação causada por queimadas",
-      "resumo": "Por Luiz Cláudio Costa – Agência Brasil Mais uma pessoa morreu na cidade de Santarém, no oeste do Pará, vítima de intoxicação causada pelas queimadas que atingem a região, conforme divulgou a prefeitura local neste...",
-      "url": "https://iclnoticias.com.br/santarem-tem-2a-morte-causada-por-intoxicacao/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/santarem_encoberta_por_densa_camada_de_fumaca-1.webp",
-      "data": "Sat, 12 Dec 2026"
+      "titulo": "Defesa Civil alerta para temporais no estado de SP",
+      "resumo": "Por Elaine Patricia Cruz – Agência Brasil O tempo deve permanecer instável em todo o estado de São Paulo até este domingo (13). Segundo a Defesa Civil, a previsão é de que tempestades, acompanhadas de raios, ventos...",
+      "url": "https://iclnoticias.com.br/defesa-civil-alerta-para-temporais-estado-de-sp/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/20200219_183713.webp",
+      "data": "Sun, 13 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
-      "resumo": "Por Wellton Máximo – Agência Brasil O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026, que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação...",
-      "url": "https://iclnoticias.com.br/economia/entenda-o-que-muda-ajuste-fiscal/",
+      "titulo": "Michelle responde a cobrança de Flávio por apoio a Marinho: ‘Minha aliança é com meu marido’",
+      "resumo": "Por Anna Júlia Lopes (Folhapress) – A ex-primeira-dama Michelle Bolsonaro (PL-DF) rebateu nas redes sociais fala do seu enteado, o senador Flávio Bolsonaro (PL-RJ), em que ele cobra a madrasta por não apoiar a...",
+      "url": "https://iclnoticias.com.br/michelle-responde-a-cobranca-de-flavio/",
       "imagem": "",
-      "data": "Sat, 12 Dec 2026"
+      "data": "Sun, 13 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Alcolumbre reconhece Senado como instituição científica e abre caminho para despesas fora do arcabouço",
-      "resumo": "Por Idiana Tomazelli (Folhapress) – O presidente do Senado, Davi Alcolumbre (União Brasil-AP), editou um ato para classificar o órgão como uma ICT (Instituição Científica, Tecnológica e de Inovação) pública. A medida...",
-      "url": "https://iclnoticias.com.br/alcolumbre-reconhece-senado/",
+      "titulo": "Congresso negocia pautas de interesse próprio no fim da legislatura",
+      "resumo": "Por Luana Lisboa (Folhapress) – O Congresso Nacional aprovou na sexta-feira (11) a PEC do ajuste fiscal do governo Lula (PT) com o corte nas emendas parlamentares reduzido a um terço, o fundo partidário fora dos cortes...",
+      "url": "https://iclnoticias.com.br/congresso-negocia-pautas/",
       "imagem": "",
-      "data": "Sat, 12 Dec 2026"
+      "data": "Sun, 13 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Exército assumiu obra de 61 km de rodovia em MG e entregou só 4 km em quatro anos",
-      "resumo": "Por Cleber Lourenço Quatro anos depois de assumir uma obra de R$ 328,7 milhões para pavimentar 61,6 quilômetros da BR-367, no Vale do Jequitinhonha, em Minas Gerais, o Exército Brasileiro não conseguiu entregar sequer...",
-      "url": "https://iclnoticias.com.br/exercito-assumiu-obra-de-61-km-de-rodovia-em-mg/",
+      "titulo": "IA escolhe quais e-mails você lerá",
+      "resumo": "O Gmail ganhou uma caixa de entrada organizada por inteligência artificial, um sistema que decide quais mensagens ficam em destaque e quais nem aparecem para você. Além disso, pode resumir o conteúdo de uma newsletter...",
+      "url": "https://iclnoticias.com.br/ia-escolhe-quais-e-mails-voce-lera/",
       "imagem": "",
-      "data": "Sat, 12 Dec 2026"
+      "data": "Sun, 13 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Apenas dois pontos do Guaíba estão próprios para banho em Porto Alegre, aponta relatório",
+      "resumo": "Monitoramento do Dmae identificou condições impróprias em q uatro dos seis locais avaliados; em Belém Novo, nenhum dos pontos está liberado para banhistas Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/13/apenas-dois-pontos-do-guaiba-estao-proprios-para-banho-em-porto-alegre-aponta-relatorio/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/belemnovobalneabilidade-4140504a.webp",
+      "data": "Sun, 13 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
       "titulo": "Na luta por um mundo melhor tem tarefa pra todo mundo",
       "resumo": "O fim de ano tem sido animado daquele jeito que a gente não gosta que seja. É ajuste fiscal, Trabuco na Fazenda, ameaça ao fim da escala 6×1, recuo na perspectiva de termos uma mulher negra no STF, ameaça de redução da...",
       "url": "https://www.brasildefato.com.br/colunista/ivan-moraes/2026/12/12/na-luta-por-um-mundo-melhor-tem-tarefa-pra-todo-mundo/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/negrastf-c334a7e2.webp",
+      "imagem": "",
       "data": "Sat, 12 Dec 2026"
     },
     {
@@ -80,14 +88,6 @@
       "titulo": "Futuro chefe do IAT assinou lei reivindicada pelo agro enquanto caíam inspeções ambientais em SP",
       "resumo": "Em dezembro de 2018, o engenheiro agrônomo Xico Graziano revelou ter conversado com Jair Bolsonaro sobre os rumos da política ambiental brasileira, quando o então presidente eleito cogitava reunir Agricultura e Meio...",
       "url": "https://www.brasildefato.com.br/2026/12/12/futuro-chefe-do-iat-assinou-lei-reivindicada-pelo-agro-enquanto-caiam-inspecoes-ambientais-em-sp/",
-      "imagem": "",
-      "data": "Sat, 12 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Posse de Lula terá Roger Waters, Zeca Pagodinho, Liniker e mais de 30 atrações",
-      "resumo": "A posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro de 2027, em Brasília (DF), terá uma programação cultural com mais de 30 atrações nacionais e internacionais. Anunciada neste sábado (12)...",
-      "url": "https://www.brasildefato.com.br/2026/12/12/posse-de-lula-tera-roger-waters-zeca-pagodinho-liniker-e-mais-de-30-atracoes/",
       "imagem": "",
       "data": "Sat, 12 Dec 2026"
     },
