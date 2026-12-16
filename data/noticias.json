@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "16/12/2026 00:54 UTC",
+  "atualizado_em": "16/12/2026 06:37 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,28 +11,36 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "FAB mantém negócios com empresa de coronel sob suspeita de superfaturamento",
-      "resumo": "Por Cleber Lourenço A Força Aérea Brasileira (FAB) manteve negócios com uma empresa fundada por um coronel da reserva mesmo após auditores do Tribunal de Contas da União (TCU) identificarem suspeitas de superfaturamento...",
-      "url": "https://iclnoticias.com.br/fab-mantem-negocios-com-empresa-de-coronel-sob/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/06/55277828666_ea5ef828d2_c.webp",
+      "titulo": "Despedida de Raoni tem pintura no corpo e cânticos que rememoram vivências",
+      "resumo": "Por Vinicius Sassine (Folhapress) – Os cinco territórios dos kayapós mebengôkres no norte de Mato Grosso e no sul do Pará são um gigante bloco de floresta amazônica, cercado por uma expansão desenfreada de pasto, gado,...",
+      "url": "https://iclnoticias.com.br/despedida-de-raoni-canticos-vivencias/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/caciqeu-raoni-620x372-1.webp",
       "data": "Wed, 16 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Por culpa dos EUA, não tenho água e luz: a vida de jornalista em Cuba",
-      "resumo": "O Brasil de Fato é dos poucos veículos de comunicação brasileira que possui correspondente em Cuba. Há quatro anos, Gabriel Vera Lopes, chamado pelos seus colegas carinhosamente de Gabo, reporta notícias da ilha...",
-      "url": "https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/15/por-culpa-dos-eua-nao-tenho-agua-e-luz-a-vida-de-jornalista-em-cuba/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/08/afp20260802c3rn68nv1highrescubaussanctionsenergyblackout-4cafff71-scaled.webp",
-      "data": "Tue, 15 Dec 2026"
+      "titulo": "‘Tem que ter o mínimo de civilidade’, diz Lula sobre Trump após o G20",
+      "resumo": "Em entrevista coletiva após a reunião do G20 nesta terça-feira (15), o presidente Luiz Inácio Lula da Silva voltou a criticar o presidente dos Estados Unidos, Donald Trump, após o Brasil se recursar a assinar o acordo...",
+      "url": "https://www.brasildefato.com.br/2026/12/15/tem-que-ter-o-minimo-de-civilidade-diz-lula-sobre-trump-apos-o-g20/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/lula-no-g20-869ca83c.webp",
+      "data": "Wed, 16 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "Despedida de Raoni tem pintura no corpo e cânticos que rememoram vivências",
+      "resumo": "Por Vinicius Sassine (Folhapress) – Os cinco territórios dos kayapós mebengôkres no norte de Mato Grosso e no sul do Pará são um gigante bloco de floresta amazônica, cercado por uma expansão desenfreada de pasto, gado,...",
+      "url": "https://iclnoticias.com.br/despedida-de-raoni-canticos-vivencias/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/caciqeu-raoni-620x372-1.webp",
+      "data": "Wed, 16 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "FAB mantém negócios com empresa de coronel sob suspeita de superfaturamento",
       "resumo": "Por Cleber Lourenço A Força Aérea Brasileira (FAB) manteve negócios com uma empresa fundada por um coronel da reserva mesmo após auditores do Tribunal de Contas da União (TCU) identificarem suspeitas de superfaturamento...",
       "url": "https://iclnoticias.com.br/fab-mantem-negocios-com-empresa-de-coronel-sob/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/06/55277828666_ea5ef828d2_c.webp",
+      "imagem": "",
       "data": "Wed, 16 Dec 2026"
     },
     {
@@ -52,10 +60,18 @@
       "data": "Wed, 16 Dec 2026"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "Mato Grosso do Sul decreta situação de emergência após chuvas intensas",
-      "resumo": "(Folhapress) – O governador de Mato Grosso do Sul, Eduardo Riedel (PP), assinou um decreto de situação de emergência nas áreas urbanas e rurais atingidas pelas chuvas intensas registradas desde setembro e que estão...",
-      "url": "https://iclnoticias.com.br/mato-grosso-do-sul-situacao-emergencia-chuvas/",
+      "veiculo": "Brasil de Fato",
+      "titulo": "‘Tem que ter o mínimo de civilidade’, diz Lula sobre Trump após o G20",
+      "resumo": "Em entrevista coletiva após a reunião do G20 nesta terça-feira (15), o presidente Luiz Inácio Lula da Silva voltou a criticar o presidente dos Estados Unidos, Donald Trump, após o Brasil se recursar a assinar o acordo...",
+      "url": "https://www.brasildefato.com.br/2026/12/15/tem-que-ter-o-minimo-de-civilidade-diz-lula-sobre-trump-apos-o-g20/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/lula-no-g20-869ca83c.webp",
+      "data": "Wed, 16 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026",
+      "resumo": "O Brasil chegou nesta terça-feira (15) a 2.932 casos confirmados de mpox em 2026 e, com os 97 casos prováveis, pode já ter superado os 3 mil. Os dados constam no painel epidemiológico do Ministério da Saúde sobre a...",
+      "url": "https://www.brasildefato.com.br/2026/12/15/brasil-chega-a-quase-3-mil-casos-de-mpox-em-2026/",
       "imagem": "",
       "data": "Wed, 16 Dec 2026"
     },
@@ -64,7 +80,7 @@
       "titulo": "Por culpa dos EUA, não tenho água e luz: a vida de jornalista em Cuba",
       "resumo": "O Brasil de Fato é dos poucos veículos de comunicação brasileira que possui correspondente em Cuba. Há quatro anos, Gabriel Vera Lopes, chamado pelos seus colegas carinhosamente de Gabo, reporta notícias da ilha...",
       "url": "https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/15/por-culpa-dos-eua-nao-tenho-agua-e-luz-a-vida-de-jornalista-em-cuba/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/08/afp20260802c3rn68nv1highrescubaussanctionsenergyblackout-4cafff71-scaled.webp",
+      "imagem": "",
       "data": "Tue, 15 Dec 2026"
     },
     {
@@ -76,20 +92,12 @@
       "data": "Tue, 15 Dec 2026"
     },
     {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Trump fez ‘autopromoção nunca vista antes na história do G20’, avalia professor",
-      "resumo": "A cúpula do G20, encerrada nesta terça-feira (15), em Miami, nos Estados Unidos, foi marcada por divergências sobre o comércio internacional, a crise climática e a exclusão da África do Sul. Na avaliação de Giorgio...",
-      "url": "https://www.brasildefato.com.br/2026/12/15/trump-fez-autopromocao-nunca-vista-antes-na-historia-do-g20-avalia-professor/",
+      "veiculo": "Jornal A Verdade",
+      "titulo": "Moradores do CRUSP protestam após duas mortes na moradia estudantil da USP",
+      "resumo": "Há anos, os moradores do Conjunto Residencial da USP denunciam as péssimas condições de permanência dentro da universidade, que vão desde os problemas estruturais, como as infiltrações, o mofo e o abandono de espaços...",
+      "url": "https://averdade.org.br/2026/12/moradores-do-crusp-protestam-apos-duas-mortes-na-moradia-estudantil-da-usp/",
       "imagem": "",
-      "data": "Tue, 15 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Estudantes da zona norte de Porto Alegre transformam escola em estúdio para contar as histórias do bairro",
-      "resumo": "Uma câmera ligada, uma pergunta no ar e muitas histórias à espera de quem as conte. Ao longo de 2026, 134 estudantes da Escola Estadual de Ensino Médio Santa Rosa trocaram parte da rotina de sala de aula por tripés,...",
-      "url": "https://www.brasildefato.com.br/2026/12/15/estudantes-da-zona-norte-de-porto-alegre-transformam-escola-em-estudio-para-contar-as-historias-do-bairro/",
-      "imagem": "",
-      "data": "Tue, 15 Dec 2026"
+      "data": "Wed, 16 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
@@ -98,14 +106,6 @@
       "url": "https://averdade.org.br/2026/12/6o-congresso-da-ujr-socialismo/",
       "imagem": "",
       "data": "Tue, 15 Dec 2026"
-    },
-    {
-      "veiculo": "Jornal A Verdade",
-      "titulo": "Motoristas de Vitória (ES) fazem greve contra o aumento da jornada e cortes nos direitos",
-      "resumo": "A categoria cruzou os braços após proposta dos patrões de aumentar a jornada de trabalho, fim do ticket de alimentação e do plano de saúde e um ajuste salarial de apenas 1%. Redação Espírito Santo TRABALHADOR UNIDO- Na...",
-      "url": "https://averdade.org.br/2026/12/motoristas-de-vitoria-es-fazem-greve-contra-o-aumento-da-jornada-e-cortes-nos-direitos/",
-      "imagem": "",
-      "data": "Sat, 12 Dec 2026"
     }
   ]
 }
