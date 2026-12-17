@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "17/12/2026 00:34 UTC",
+  "atualizado_em": "17/12/2026 06:38 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,28 +11,44 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "PF suspeita que Master usou dinheiro do BRB para comprar ações do próprio banco",
-      "resumo": "Por Cleber Lourenço A Polícia Federal (PF) suspeita que o Banco Master tenha utilizado dinheiro do próprio Banco de Brasília (BRB) para comprar ações da instituição financeira estatal. Sem recursos suficientes para...",
-      "url": "https://iclnoticias.com.br/pf-suspeita-master-dinheiro-brb-banco/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/0d4a9502.webp",
+      "titulo": "Emprego, renda e produtividade: o que a economia ganha com o fim da escala 6×1",
+      "resumo": "Por Wanessa Celina, Maira Escardovelli e Ludmila Pizarro – Agência Pública Há 1.190 dias, exatamente 170 semanas atrás, um vídeo criticando a escala 6×1, publicado no Tik Tok do então balconista Ricardo Cardoso Azevedo,...",
+      "url": "https://iclnoticias.com.br/economia/emprego-economia-ganha-fim-escala-6x1/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/escala_6x1-1-e1797469366172.webp",
       "data": "Thu, 17 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "2026 em movimento: o investimento popular a serviço da agricultura familiar",
-      "resumo": "Para nós 2026 foi um ano de novas parcerias, experiências de financiamento, fortalecimento das cooperativas e ampliação do diálogo nacional e internacional sobre o investimento com propósito em áreas de reforma agrária....",
-      "url": "https://www.brasildefato.com.br/colunista/finapop/2026/12/16/2026-em-movimento-o-investimento-popular-a-servico-da-agricultura-familiar/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/finapop-51ef35bb.webp",
-      "data": "Wed, 16 Dec 2026"
+      "titulo": "Nova resolução amplia participação da sociedade civil na escolha da Ouvidoria-Geral da DPE-RS",
+      "resumo": "Entidades habilitadas passam a ter direito a até três votos na formação da lista tríplice que será encaminhada ao Conselho Superior da instituição Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/16/nova-resolucao-amplia-participacao-da-sociedade-civil-na-escolha-da-ouvidoria-geral-da-dpe-rs/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-16-at-151412-64ba90f9.webp",
+      "data": "Thu, 17 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "Emprego, renda e produtividade: o que a economia ganha com o fim da escala 6×1",
+      "resumo": "Por Wanessa Celina, Maira Escardovelli e Ludmila Pizarro – Agência Pública Há 1.190 dias, exatamente 170 semanas atrás, um vídeo criticando a escala 6×1, publicado no Tik Tok do então balconista Ricardo Cardoso Azevedo,...",
+      "url": "https://iclnoticias.com.br/economia/emprego-economia-ganha-fim-escala-6x1/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/escala_6x1-1-e1797469366172.webp",
+      "data": "Thu, 17 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Peixes morrem após vazamento de produto tóxico em afluente do Rio Doce em MG",
+      "resumo": "Imagens registradas por moradores mostram peixes agonizando e mortos no Córrego São Domingos, em Lajinha, na Zona da Mata de Minas Gerais. O curso d’água foi contaminado após o vazamento de uma carga de produto químico...",
+      "url": "https://iclnoticias.com.br/peixes-morrem-produto-toxico-corrego-mg/",
+      "imagem": "",
+      "data": "Thu, 17 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "PF suspeita que Master usou dinheiro do BRB para comprar ações do próprio banco",
       "resumo": "Por Cleber Lourenço A Polícia Federal (PF) suspeita que o Banco Master tenha utilizado dinheiro do próprio Banco de Brasília (BRB) para comprar ações da instituição financeira estatal. Sem recursos suficientes para...",
       "url": "https://iclnoticias.com.br/pf-suspeita-master-dinheiro-brb-banco/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/0d4a9502.webp",
+      "imagem": "",
       "data": "Thu, 17 Dec 2026"
     },
     {
@@ -44,52 +60,36 @@
       "data": "Thu, 17 Dec 2026"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "Nota baixa no Enamed vai obrigar 17 cursos de medicina a reduzirem número de vagas",
-      "resumo": "Por Mateus Vargas (Folhapress) – O resultado do Enamed 2026 levará o MEC (Ministério da Educação) a reduzir as vagas para a entrada de novos estudantes em 17 cursos de medicina. Nenhum curso, porém, terá o ingresso de...",
-      "url": "https://iclnoticias.com.br/nota-baixa-no-enamed-vai-obrigar-17-cursos-de/",
-      "imagem": "",
-      "data": "Wed, 16 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Professor espancado no RJ recebe alta e muda de endereço após 1 mês do ataque",
-      "resumo": "O professor André Luiz de Oliveira, de 42 anos, conhecido como André Aires, teve alta hospitalar nesta quarta-feira (16) após ficar cerca de um mês internado. André foi vítima de um ataque no Centro do Rio de Janeiro,...",
-      "url": "https://iclnoticias.com.br/professor-espancado-no-rio-alta-mudou-endereco/",
-      "imagem": "",
-      "data": "Wed, 16 Dec 2026"
+      "veiculo": "Brasil de Fato",
+      "titulo": "Nova resolução amplia participação da sociedade civil na escolha da Ouvidoria-Geral da DPE-RS",
+      "resumo": "Entidades habilitadas passam a ter direito a até três votos na formação da lista tríplice que será encaminhada ao Conselho Superior da instituição Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/16/nova-resolucao-amplia-participacao-da-sociedade-civil-na-escolha-da-ouvidoria-geral-da-dpe-rs/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-16-at-151412-64ba90f9.webp",
+      "data": "Thu, 17 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "2026 em movimento: o investimento popular a serviço da agricultura familiar",
-      "resumo": "Para nós 2026 foi um ano de novas parcerias, experiências de financiamento, fortalecimento das cooperativas e ampliação do diálogo nacional e internacional sobre o investimento com propósito em áreas de reforma agrária....",
-      "url": "https://www.brasildefato.com.br/colunista/finapop/2026/12/16/2026-em-movimento-o-investimento-popular-a-servico-da-agricultura-familiar/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/finapop-51ef35bb.webp",
-      "data": "Wed, 16 Dec 2026"
+      "titulo": "Intercâmbio teatral entre Brasil e Rússia pode inspirar novos projetos culturais no Brics",
+      "resumo": "A parceria entre o Instituto Russo de Artes Teatrais (Gitis, na sigla em russo) e o Teatro Escola Macunaíma já amplia o alcance do intercâmbio pedagógico entre o Brasil e a Rússia, levando conhecimentos da tradição...",
+      "url": "https://www.brasildefato.com.br/2026/12/16/intercambio-teatral-entre-brasil-e-russia-pode-inspirar-novos-projetos-culturais-no-brics/",
+      "imagem": "",
+      "data": "Thu, 17 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Os data centers estão no Brasil, mas não são nossos",
-      "resumo": "No último dia 9 de dezembro, o Cetic.br, centro de pesquisas do NIC.br, lançou o primeiro mapeamento sistemático dos data centers brasileiros. São 535 instalações espalhadas por 128 municípios, 71% delas no Sul e no...",
-      "url": "https://www.brasildefato.com.br/colunista/rafael-da-guia/2026/12/16/os-data-centers-estao-no-brasil-mas-nao-sao-nossos/",
+      "titulo": "Prefeitura de SP quer vender áreas públicas sem compensação para a população, avalia Nabil Bonduki",
+      "resumo": "O prefeito de São Paulo, Ricardo Nunes (MDB), pretende vender duas ruas da cidade e arrecadar mais de R$ 10 milhões: uma na Vila Nova Conceição e outra na região da Faria Lima. Por mais estranheza que a própria...",
+      "url": "https://www.brasildefato.com.br/2026/12/16/prefeitura-de-sp-quer-vender-areas-publicas-sem-compensacao-para-a-populacao-avalia-nabil-bonduki/",
       "imagem": "",
-      "data": "Wed, 16 Dec 2026"
+      "data": "Thu, 17 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Porque o Brasil voltou a comprar ouro",
-      "resumo": "Nos últimos anos, o ouro passou a ganhar cada vez mais espaço como um ativo financeiro nos bancos centrais de diversos países. De 2017 a 2025, as reservas internacionais de ouro cresceram em volume, com o metal precioso...",
-      "url": "https://www.brasildefato.com.br/colunista/observatorio-de-politica-externa/2026/12/16/porque-o-brasil-voltou-a-comprar-ouro/",
+      "titulo": "Cenário internacional: quais foram os principais marcos positivos e negativos de 2026",
+      "resumo": "Episódio faz retrospectiva e destaca que, se por um lado teve avanço da direita, por outro teve resistência popular Fonte",
+      "url": "https://www.brasildefato.com.br/podcast/o-estrangeiro/2026/12/16/cenario-internacional-quais-foram-os-principais-marcos-positivos-e-negativos-de-2026/",
       "imagem": "",
-      "data": "Wed, 16 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Recusa do Brasil em assinar declaração do G20 mostra coerência ambiental e contraposição a Trump, diz analista internacional",
-      "resumo": "O Brasil foi o único país a não assinar a declaração final da cúpula do G20, que terminou nesta terça-feira (15). Segundo o Itamaraty, o texto deixou de fora temas importantes como as mudanças climáticas e a transição...",
-      "url": "https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/12/16/recusa-do-brasil-em-assinar-declaracao-do-g20-mostra-coerencia-ambiental-e-contraposicao-a-trump-diz-analista-internacional/",
-      "imagem": "",
-      "data": "Wed, 16 Dec 2026"
+      "data": "Thu, 17 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
