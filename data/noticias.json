@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "18/12/2026 11:52 UTC",
+  "atualizado_em": "18/12/2026 17:16 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,35 +11,43 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Decisão do STF de limitar penduricalhos elevou salário de metade dos juízes federais",
-      "resumo": "Por Matheus Teixeira e Lucas Marchesini (Folhapress) – A decisão do STF (Supremo Tribunal Federal) de limitar os penduricalhos da magistratura teve como consequência a elevação da remuneração média de quase metade dos...",
-      "url": "https://iclnoticias.com.br/decisao-do-stf-de-limitar-penduricalhos/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/11/a1I4Q9864-Rosinei-Coutinho-e1771449334369.webp",
+      "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+      "resumo": "Por Pedro Peduzzi – Agência Brasil A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para...",
+      "url": "https://iclnoticias.com.br/economia/arrecadacao-federal-bate-recorde-de/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/07/leilao-receita-federal-agencia-brasil-1024x536-1.webp",
       "data": "Fri, 18 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Espetáculo com Taís Araújo e programação natalina são destaques da agenda cultural no DF",
-      "resumo": "O Distrito Federal recebe uma programação cultural diversa neste fim de semana. Espetáculos teatrais, apresentações musicais, feiras de arte independente e atividades ligadas às culturas urbanas. As atrações ocupam...",
-      "url": "https://www.brasildefato.com.br/2026/12/18/espetaculo-com-tais-araujo-e-programacao-natalina-sao-destaques-da-agenda-cultural-no-df/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/mudando-de-pele-3-c3f8331a.webp",
+      "titulo": "Jornalistas do Grupo RBS protestam contra ampliação da jornada e cobram retomada das negociações",
+      "resumo": "Jornalistas do Grupo RBS estão mobilizados contra a decisão da empresa de ampliar a jornada de trabalho da categoria de oito para nove horas diárias efetivas a partir de 4 de janeiro de 2027. A mudança, comunicada aos...",
+      "url": "https://www.brasildefato.com.br/2026/12/18/jornalistas-do-grupo-rbs-protestam-contra-ampliacao-da-jornada-e-cobram-retomada-das-negociacoes/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/637869571-gruporbs-1024x682-1-373ecbe4.webp",
       "data": "Fri, 18 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Decisão do STF de limitar penduricalhos elevou salário de metade dos juízes federais",
-      "resumo": "Por Matheus Teixeira e Lucas Marchesini (Folhapress) – A decisão do STF (Supremo Tribunal Federal) de limitar os penduricalhos da magistratura teve como consequência a elevação da remuneração média de quase metade dos...",
-      "url": "https://iclnoticias.com.br/decisao-do-stf-de-limitar-penduricalhos/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/11/a1I4Q9864-Rosinei-Coutinho-e1771449334369.webp",
+      "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+      "resumo": "Por Pedro Peduzzi – Agência Brasil A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para...",
+      "url": "https://iclnoticias.com.br/economia/arrecadacao-federal-bate-recorde-de/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/07/leilao-receita-federal-agencia-brasil-1024x536-1.webp",
       "data": "Fri, 18 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Cientistas mapeiam maior floresta marinha tropical do mundo no Brasil",
-      "resumo": "(Folhapress) – Um estudo realizado por pesquisadores da UFRJ (Universidade Federal do Rio de Janeiro), da PUC-Rio (Pontifícia Universidade Católica) e da Ufes (Universidade Federal do Espírito Santo) revela que a maior...",
-      "url": "https://iclnoticias.com.br/cientistas-mapeiam-maior-floresta-marinha/",
+      "titulo": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
+      "resumo": "Por Pedro Peduzzi – Agência Brasil As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês do ano passado. Os dados foram divulgados...",
+      "url": "https://iclnoticias.com.br/economia/contas-externas-tem-deficit-de-us-4-4/",
+      "imagem": "",
+      "data": "Fri, 18 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Mendonça determina bloqueio de bens de Ibaneis e Antônio Rueda",
+      "resumo": "Por José Marques e Matheus Teixeira (Folhapress) – O ministro André Mendonça, do STF (Supremo Tribunal Federal), determinou o bloqueio de bens do ex-governador do Distrito Federal Ibaneis Rocha (MDB) e do presidente do...",
+      "url": "https://iclnoticias.com.br/mendonca-bloqueio-de-bens-ibaneis-antonio-rueda/",
       "imagem": "",
       "data": "Fri, 18 Dec 2026"
     },
@@ -52,42 +60,34 @@
       "data": "Fri, 18 Dec 2026"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "Com doença degenerativa, ex-integrante da Justiça pede a Lula discussão sobre direito à morte",
-      "resumo": "O advogado Joel Fernando Benin, de 56 anos, ex-chefe de gabinete do Ministério da Justiça, enviou uma carta ao presidente Luiz Inácio Lula da Silva (PT) para defender a abertura de um debate sobre a regulamentação da...",
-      "url": "https://iclnoticias.com.br/com-doenca-degenerativa-ex-integrante-justica/",
+      "veiculo": "Brasil de Fato",
+      "titulo": "Jornalistas do Grupo RBS protestam contra ampliação da jornada e cobram retomada das negociações",
+      "resumo": "Jornalistas do Grupo RBS estão mobilizados contra a decisão da empresa de ampliar a jornada de trabalho da categoria de oito para nove horas diárias efetivas a partir de 4 de janeiro de 2027. A mudança, comunicada aos...",
+      "url": "https://www.brasildefato.com.br/2026/12/18/jornalistas-do-grupo-rbs-protestam-contra-ampliacao-da-jornada-e-cobram-retomada-das-negociacoes/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/637869571-gruporbs-1024x682-1-373ecbe4.webp",
+      "data": "Fri, 18 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Catálogo sobre mestre azulejista Luiz Domingues tem lançamento neste sábado (19) no Recife",
+      "resumo": "Legado do emblemático artista e sua produção espalhada pelo Recife são reunidos em publicação Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/18/catalogo-sobre-mestre-azulejista-luiz-domingues-tem-lancamento-neste-sabado-19-no-recife/",
       "imagem": "",
       "data": "Fri, 18 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Espetáculo com Taís Araújo e programação natalina são destaques da agenda cultural no DF",
-      "resumo": "O Distrito Federal recebe uma programação cultural diversa neste fim de semana. Espetáculos teatrais, apresentações musicais, feiras de arte independente e atividades ligadas às culturas urbanas. As atrações ocupam...",
-      "url": "https://www.brasildefato.com.br/2026/12/18/espetaculo-com-tais-araujo-e-programacao-natalina-sao-destaques-da-agenda-cultural-no-df/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/mudando-de-pele-3-c3f8331a.webp",
-      "data": "Fri, 18 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "O futuro da IA não pode custar a água e a vida dos povos do Nordeste",
-      "resumo": "A inteligência artificial (IA) deixou de ser um assunto restrito aos laboratórios de pesquisa e às grandes empresas de tecnologia para ocupar espaços cada vez mais presentes em nossas vidas. Ela está na educação, na...",
-      "url": "https://www.brasildefato.com.br/colunista/gildazio-moura/2026/12/18/o-futuro-da-ia-nao-pode-custar-a-agua-e-a-vida-dos-povos-do-nordeste/",
+      "titulo": "O Brasil nas Veredas de Madrid – uma conversa com Caio Camargo",
+      "resumo": "Por Luciano Mendes Quando estive em Madrid, na Espanha, em outubro de 2026, a comunidade brasileira que lá reside estava, em boa parte, mobilizada para e pelas eleições presidenciais. Eram muitos encontros, debates,...",
+      "url": "https://www.brasildefato.com.br/colunista/cidade-das-letras-literatura-e-educacao/2026/12/18/o-brasil-nas-veredas-de-madrid-uma-conversa-com-caio-camargo/",
       "imagem": "",
       "data": "Fri, 18 Dec 2026"
     },
     {
       "veiculo": "Brasil de Fato",
-      "titulo": "Partidos progressistas já se articulam por candidaturas à prefeitura de São Paulo em 2028, que pode ser dominada por mulheres",
-      "resumo": "Atual prefeito, Ricardo Nunes pode escolher vereador da base ou ex-ministro de Jair Bolsonaro Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/18/partidos-progressistas-ja-se-articulam-por-candidaturas-a-prefeitura-de-sao-paulo-em-2028-que-pode-ser-dominada-por-mulheres/",
-      "imagem": "",
-      "data": "Fri, 18 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Cais – Juventudes Hip Hop forma 500 jovens no RS e encerra semestre com cerimônia no Hub Atividade",
-      "resumo": "O programa Cais – Juventudes Hip Hop encerrou as atividades do segundo semestre registrando o atendimento total de 500 jovens no Rio Grande do Sul. A cerimônia de formatura das últimas turmas do período foi celebrada...",
-      "url": "https://www.brasildefato.com.br/2026/12/17/cais-juventudes-hip-hop-forma-500-jovens-no-rs-e-encerra-semestre-com-cerimonia-no-hub-atividade/",
+      "titulo": "Nas redes sociais, alguns jogam em casa e outros no campo do adversário e contra o juiz",
+      "resumo": "Por Bruno Lazzarotti e Marina Diniz Ferreira Pinheiro A popularização das redes sociais ampliou as possibilidades de participação no debate público. Pessoas, movimentos sociais e organizações que antes encontravam...",
+      "url": "https://www.brasildefato.com.br/colunista/observatorios-das-desigualdades/2026/12/18/nas-redes-sociais-alguns-jogam-em-casa-e-outros-no-campo-do-adversario-e-contra-o-juiz/",
       "imagem": "",
       "data": "Fri, 18 Dec 2026"
     },
