@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "19/12/2026 16:24 UTC",
+  "atualizado_em": "19/12/2026 20:48 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,83 +11,43 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses",
-      "resumo": "Por Adriana Fernandes (Folhapress) – Na contramão do pacote de ajuste fiscal, o Senado e a Câmara dos Deputados aprovaram em três dias nesta semana uma série de medidas que colocam em xeque o compromisso do Legislativo...",
-      "url": "https://iclnoticias.com.br/congresso-piora-expectativas-contas-publicas/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/imagem_materia-6.webp",
-      "data": "Sat, 19 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "‘É a minha geração em Cuba’, diz Leonardo Padura sobre novo romance que chega ao Brasil em 2027",
-      "resumo": "“Falo de uma geração que nadou, nadou, nadou e, quando chegou à margem — à areia —, avançou e acabou afundando nela. É a minha geração em Cuba.” É assim que o escritor Leonardo Padura, um dos principais nomes da...",
-      "url": "https://www.brasildefato.com.br/2026/12/19/e-a-minha-geracao-em-cuba-diz-leonardo-padura-sobre-novo-romance-que-chega-ao-brasil-em-2027/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/29969117003a74e0144f4c-70d422a9.webp",
+      "titulo": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
+      "resumo": "Por Agência Brasil O Ministério Público Federal (MPF) decidiu processar um influenciador e as empresas responsáveis pelas redes sociais TikTok, Instagram, Facebook e X em razão de discursos de ódio direcionados à...",
+      "url": "https://iclnoticias.com.br/mpf-processa-influenciador-ana-elisa/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/11/朋友你好-2026-11-09T073556.051.webp",
       "data": "Sat, 19 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
+      "resumo": "Por Agência Brasil O Ministério Público Federal (MPF) decidiu processar um influenciador e as empresas responsáveis pelas redes sociais TikTok, Instagram, Facebook e X em razão de discursos de ódio direcionados à...",
+      "url": "https://iclnoticias.com.br/mpf-processa-influenciador-ana-elisa/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/11/朋友你好-2026-11-09T073556.051.webp",
+      "data": "Sat, 19 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "STF condena ex-assessor de Moraes no TSE a 11 anos e 4 meses de prisão",
+      "resumo": "Por Guilherme Pimenta (Folhapress) – A Primeira Turma do STF (Supremo Tribunal Federal) condenou o ex-assessor do TSE (Tribunal Superior Eleitoral) Eduardo Tagliaferro a 11 anos e quatro meses de prisão por vazamento de...",
+      "url": "https://iclnoticias.com.br/stf-condena-ex-assessor-de-moraes/",
+      "imagem": "",
+      "data": "Sat, 19 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Naza: um novo (velho) relato sobre a banalidade do mal",
+      "resumo": "O filme começa no alto de um terraço em Tel-Aviv, à noite. Um homem que serviu na inteligência militar ajusta a cadeira do entrevistador e faz um pedido: que ele não revele sua identidade, porque “Israel vai me prender...",
+      "url": "https://iclnoticias.com.br/naza-um-novo-velho-relato-sobre-a-banalidade-do-mal/",
+      "imagem": "",
+      "data": "Sat, 19 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses",
       "resumo": "Por Adriana Fernandes (Folhapress) – Na contramão do pacote de ajuste fiscal, o Senado e a Câmara dos Deputados aprovaram em três dias nesta semana uma série de medidas que colocam em xeque o compromisso do Legislativo...",
       "url": "https://iclnoticias.com.br/congresso-piora-expectativas-contas-publicas/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/imagem_materia-6.webp",
-      "data": "Sat, 19 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Show de Shakira em Balneário Camboriú é cancelado após crise na organização",
-      "resumo": "O show da cantora colombiana Shakira previsto para a noite de Réveillon em Balneário Camboriú, no litoral de Santa Catarina, foi cancelado. A confirmação foi feita neste sábado (19) pelas empresas Fenix Entertainment e...",
-      "url": "https://iclnoticias.com.br/shakira-cancela-show-balneario-camboriu/",
-      "imagem": "",
-      "data": "Sat, 19 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Estudo propõe novos critérios para terapia hormonal na menopausa; especialistas pedem cautela",
-      "resumo": "Por Geovana Oliveira (Folhapress) – Nos últimos dias, influenciadores e ginecologistas passaram a falar nas redes sociais sobre um avanço nas pesquisas de terapia hormonal para a menopausa. Alguns vídeos apresentam o...",
-      "url": "https://iclnoticias.com.br/estudo-novos-criterios-terapia-menopausa/",
-      "imagem": "",
-      "data": "Sat, 19 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Primeira diretriz conjunta sobre câncer de próstata orienta rastreamento aos 50 anos",
-      "resumo": "(Folhapress) – Sociedades médicas brasileiras divulgaram na terça-feira (17), Dia Mundial de Combate ao Câncer de Próstata, a primeira diretriz conjunta com recomendações para detecção precoce, diagnóstico e tratamento...",
-      "url": "https://iclnoticias.com.br/primeira-diretriz-conjunta-cancer-prostata/",
-      "imagem": "",
-      "data": "Sat, 19 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "‘É a minha geração em Cuba’, diz Leonardo Padura sobre novo romance que chega ao Brasil em 2027",
-      "resumo": "“Falo de uma geração que nadou, nadou, nadou e, quando chegou à margem — à areia —, avançou e acabou afundando nela. É a minha geração em Cuba.” É assim que o escritor Leonardo Padura, um dos principais nomes da...",
-      "url": "https://www.brasildefato.com.br/2026/12/19/e-a-minha-geracao-em-cuba-diz-leonardo-padura-sobre-novo-romance-que-chega-ao-brasil-em-2027/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/29969117003a74e0144f4c-70d422a9.webp",
-      "data": "Sat, 19 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
-      "resumo": "O Projeto de Integração do Rio São Francisco (PISF), considerado a maior obra de infraestrutura hídrica do país, funcionou como uma espécie de seguro durante momentos de seca mais intensa, nas primeiras cidades...",
-      "url": "https://www.brasildefato.com.br/2026/12/19/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo/",
-      "imagem": "",
-      "data": "Sat, 19 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Putin volta a falar ao G20 depois de três anos, enquanto a Ucrânia sai da declaração final | No. 4",
-      "resumo": "Por vídeo, Putin falou de sanções e das condições para a paz numa cúpula no clube de golfe de Trump, cuja declaração final, por veto estadunidense, deixou de fora a guerra na Ucrânia pela primeira vez desde 2022. Em...",
-      "url": "https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/19/putin-volta-a-falar-ao-g20-depois-de-tres-anos-enquanto-a-ucrania-sai-da-declaracao-final/",
-      "imagem": "",
-      "data": "Sat, 19 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "R$ 68 bi em emendas parlamentares são ‘quase um assalto’, diz Lula, prevendo briga com o Congresso",
-      "resumo": "O presidente Luiz Inácio Lula da Silva (PT) afirmou, na noite desta sexta-feira (18), que a aprovação da destinação de R$ 68,7 bilhões em emendas parlamentares no Orçamento de 2027 pelo Congresso Nacional pode ser a...",
-      "url": "https://www.brasildefato.com.br/2026/12/19/r-68-bi-em-emendas-parlamentares-sao-quase-um-assalto-diz-lula-prevendo-briga-com-o-congresso/",
       "imagem": "",
       "data": "Sat, 19 Dec 2026"
     },
