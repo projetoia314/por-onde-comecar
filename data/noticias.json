@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "20/12/2026 11:29 UTC",
+  "atualizado_em": "20/12/2026 16:41 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,85 +11,45 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções",
-      "resumo": "Por Ana Pompeu (Folhapress) – O governo Lula (PT) deve publicar um indulto natalino nos próximos dias nos mesmos termos do decreto assinado em 2025, excluindo os condenados pelos atos de 8 de janeiro de 2023 e pela...",
-      "url": "https://iclnoticias.com.br/lula-deve-repetir-regras-de-indulto-de-natal/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/atos_golpistas_52.webp",
-      "data": "Sun, 20 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Festa Cidadania PopRua reúne serviços, cultura e acolhimento para população em situação de rua em Porto Alegre",
-      "resumo": "Atividade promovida pela Casa Rita de Cássia ocorre em 21 de dezembro, na Vila Ipiranga, e busca fortalecer vínculos entre a população atendida e a rede de proteção social Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/20/festa-cidadania-poprua-reune-servicos-cultura-e-acolhimento-para-populacao-em-situacao-de-rua-em-porto-alegre/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-18-at-180743-bc8e40fd.webp",
+      "titulo": "Cuba denuncia ameaças de invasão dos EUA e promete ‘inferno na Terra’ caso isso ocorra",
+      "resumo": "Por Brasil de Fato O governo de Cuba voltou a denunciar as ameaças de intervenção dos Estados Unidos contra a ilha e afirmou que está preparado para defender sua soberania diante de uma eventual agressão militar. Nesse...",
+      "url": "https://iclnoticias.com.br/cuba-invasao-eua-inferno-na-terra/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/00094ln3m2-6db96d42.webp",
       "data": "Sun, 20 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "Cuba denuncia ameaças de invasão dos EUA e promete ‘inferno na Terra’ caso isso ocorra",
+      "resumo": "Por Brasil de Fato O governo de Cuba voltou a denunciar as ameaças de intervenção dos Estados Unidos contra a ilha e afirmou que está preparado para defender sua soberania diante de uma eventual agressão militar. Nesse...",
+      "url": "https://iclnoticias.com.br/cuba-invasao-eua-inferno-na-terra/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/00094ln3m2-6db96d42.webp",
+      "data": "Sun, 20 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Dois meses após ser reeleito, Tarcísio admite não saber como acabar com enchentes em SP",
+      "resumo": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou neste sábado (19) que não sabe como resolver os problemas de enchentes na Grande São Paulo. A declaração foi feita durante visita a municípios do...",
+      "url": "https://iclnoticias.com.br/dois-meses-reeleito-tarcisio-enchentes-sp/",
+      "imagem": "",
+      "data": "Sun, 20 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Lula confirma Faleiro no Itamaraty e Esther Dweck, Luiz Marinho e Margareth Menezes",
+      "resumo": "(Folhapress) – O presidente Lula (PT) confirmou neste domingo (20) a substituição do chanceler Mauro Vieira no Ministério das Relações Exteriores pelo diplomata Audo Faleiro, um dos principais formuladores de política...",
+      "url": "https://iclnoticias.com.br/lula-faleiro-itamaraty-confirma-ministerios/",
+      "imagem": "",
+      "data": "Sun, 20 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções",
       "resumo": "Por Ana Pompeu (Folhapress) – O governo Lula (PT) deve publicar um indulto natalino nos próximos dias nos mesmos termos do decreto assinado em 2025, excluindo os condenados pelos atos de 8 de janeiro de 2023 e pela...",
       "url": "https://iclnoticias.com.br/lula-deve-repetir-regras-de-indulto-de-natal/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/atos_golpistas_52.webp",
-      "data": "Sun, 20 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Congressistas enviam R$ 8,1 mihões em emendas Pix para festas de Natal e Ano-Novo",
-      "resumo": "Por Nathália Mendes (Folhapress) – Congressistas destinaram R$ 8,1 milhões em emendas Pix para shows e infraestrutura de festas de Natal e Ano-Novo em 2026, segundo levantamento da Folha com dados do portal...",
-      "url": "https://iclnoticias.com.br/congressistas-enviam-r-81-mihoes-em-emendas/",
       "imagem": "",
       "data": "Sun, 20 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
-      "resumo": "Por Felipe Pontes – Agência Brasil O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023,...",
-      "url": "https://iclnoticias.com.br/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas/",
-      "imagem": "",
-      "data": "Sun, 20 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Ação que cobrava cestas básicas para famílias pobres é reprimida com violência pela PM do RJ",
-      "resumo": "Mobilização do Movimento de Luta nos Bairros, Vilas e Favelas (MLB), realizada neste sábado (19), no supermercado Zona Sul, no Bairro de Botafogo (RJ), que exigia doação de cestas básicas a famílias pobres acabou com...",
-      "url": "https://iclnoticias.com.br/acao-cestas-basicas-reprimida-pm-do-rj/",
-      "imagem": "",
-      "data": "Sat, 19 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Festa Cidadania PopRua reúne serviços, cultura e acolhimento para população em situação de rua em Porto Alegre",
-      "resumo": "Atividade promovida pela Casa Rita de Cássia ocorre em 21 de dezembro, na Vila Ipiranga, e busca fortalecer vínculos entre a população atendida e a rede de proteção social Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/20/festa-cidadania-poprua-reune-servicos-cultura-e-acolhimento-para-populacao-em-situacao-de-rua-em-porto-alegre/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-18-at-180743-bc8e40fd.webp",
-      "data": "Sun, 20 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Moro escolhe ex-consultor econômico do PL para comandar agência de investimentos do Paraná",
-      "resumo": "O governador eleito do Paraná, Sergio Moro (PL), anunciou nessa sexta-feira (18) a escolha do economista Érik Alencar de Figueiredo para a presidência da Invest Paraná, agência responsável pela atração de empresas e...",
-      "url": "https://www.brasildefato.com.br/2026/12/19/moro-escolhe-ex-consultor-economico-do-pl-para-comandar-agencia-de-investimentos-do-parana/",
-      "imagem": "",
-      "data": "Sat, 19 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "EUA impõem novas sanções a setores financeiro, industrial e energético de Cuba",
-      "resumo": "O secretário de Estado dos Estados Unidos, Marco Rubio, anunciou nesta sexta-feira (18) uma nova rodada de sanções contra Cuba, direcionada a cinco pessoas e 11 entidades ligadas aos setores financeiro, industrial e...",
-      "url": "https://www.brasildefato.com.br/2026/12/19/eua-impoem-novas-sancoes-a-setores-financeiro-industrial-e-energetico-de-cuba/",
-      "imagem": "",
-      "data": "Sat, 19 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Putin no G20: qual o peso da participação russa no cenário diplomático entre Moscou e Ocidente?",
-      "resumo": "A participação de Vladimir Putin na cúpula do G20, realizada nos EUA, foi interpretada por Moscou como um sinal de recuperação de seu espaço diplomático internacional. Além do convite do presidente dos EUA, Donald...",
-      "url": "https://www.brasildefato.com.br/2026/12/19/putin-no-g20-qual-o-peso-da-participacao-russa-no-cenario-diplomatico-entre-moscou-e-ocidente/",
-      "imagem": "",
-      "data": "Sat, 19 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
