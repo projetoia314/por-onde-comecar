@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "20/12/2026 03:16 UTC",
+  "atualizado_em": "20/12/2026 11:29 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,20 +11,44 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
-      "resumo": "Por Felipe Pontes – Agência Brasil O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023,...",
-      "url": "https://iclnoticias.com.br/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/ja_9430.webp",
+      "titulo": "Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções",
+      "resumo": "Por Ana Pompeu (Folhapress) – O governo Lula (PT) deve publicar um indulto natalino nos próximos dias nos mesmos termos do decreto assinado em 2025, excluindo os condenados pelos atos de 8 de janeiro de 2023 e pela...",
+      "url": "https://iclnoticias.com.br/lula-deve-repetir-regras-de-indulto-de-natal/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/atos_golpistas_52.webp",
+      "data": "Sun, 20 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Festa Cidadania PopRua reúne serviços, cultura e acolhimento para população em situação de rua em Porto Alegre",
+      "resumo": "Atividade promovida pela Casa Rita de Cássia ocorre em 21 de dezembro, na Vila Ipiranga, e busca fortalecer vínculos entre a população atendida e a rede de proteção social Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/20/festa-cidadania-poprua-reune-servicos-cultura-e-acolhimento-para-populacao-em-situacao-de-rua-em-porto-alegre/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-18-at-180743-bc8e40fd.webp",
       "data": "Sun, 20 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções",
+      "resumo": "Por Ana Pompeu (Folhapress) – O governo Lula (PT) deve publicar um indulto natalino nos próximos dias nos mesmos termos do decreto assinado em 2025, excluindo os condenados pelos atos de 8 de janeiro de 2023 e pela...",
+      "url": "https://iclnoticias.com.br/lula-deve-repetir-regras-de-indulto-de-natal/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/atos_golpistas_52.webp",
+      "data": "Sun, 20 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Congressistas enviam R$ 8,1 mihões em emendas Pix para festas de Natal e Ano-Novo",
+      "resumo": "Por Nathália Mendes (Folhapress) – Congressistas destinaram R$ 8,1 milhões em emendas Pix para shows e infraestrutura de festas de Natal e Ano-Novo em 2026, segundo levantamento da Folha com dados do portal...",
+      "url": "https://iclnoticias.com.br/congressistas-enviam-r-81-mihoes-em-emendas/",
+      "imagem": "",
+      "data": "Sun, 20 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
       "resumo": "Por Felipe Pontes – Agência Brasil O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023,...",
       "url": "https://iclnoticias.com.br/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/ja_9430.webp",
+      "imagem": "",
       "data": "Sun, 20 Dec 2026"
     },
     {
@@ -36,18 +60,34 @@
       "data": "Sat, 19 Dec 2026"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
-      "resumo": "Por Agência Brasil O Ministério Público Federal (MPF) decidiu processar um influenciador e as empresas responsáveis pelas redes sociais TikTok, Instagram, Facebook e X em razão de discursos de ódio direcionados à...",
-      "url": "https://iclnoticias.com.br/mpf-processa-influenciador-ana-elisa/",
+      "veiculo": "Brasil de Fato",
+      "titulo": "Festa Cidadania PopRua reúne serviços, cultura e acolhimento para população em situação de rua em Porto Alegre",
+      "resumo": "Atividade promovida pela Casa Rita de Cássia ocorre em 21 de dezembro, na Vila Ipiranga, e busca fortalecer vínculos entre a população atendida e a rede de proteção social Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/20/festa-cidadania-poprua-reune-servicos-cultura-e-acolhimento-para-populacao-em-situacao-de-rua-em-porto-alegre/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-18-at-180743-bc8e40fd.webp",
+      "data": "Sun, 20 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Moro escolhe ex-consultor econômico do PL para comandar agência de investimentos do Paraná",
+      "resumo": "O governador eleito do Paraná, Sergio Moro (PL), anunciou nessa sexta-feira (18) a escolha do economista Érik Alencar de Figueiredo para a presidência da Invest Paraná, agência responsável pela atração de empresas e...",
+      "url": "https://www.brasildefato.com.br/2026/12/19/moro-escolhe-ex-consultor-economico-do-pl-para-comandar-agencia-de-investimentos-do-parana/",
       "imagem": "",
       "data": "Sat, 19 Dec 2026"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "STF condena ex-assessor de Moraes no TSE a 11 anos e 4 meses de prisão",
-      "resumo": "Por Guilherme Pimenta (Folhapress) – A Primeira Turma do STF (Supremo Tribunal Federal) condenou o ex-assessor do TSE (Tribunal Superior Eleitoral) Eduardo Tagliaferro a 11 anos e quatro meses de prisão por vazamento de...",
-      "url": "https://iclnoticias.com.br/stf-condena-ex-assessor-de-moraes/",
+      "veiculo": "Brasil de Fato",
+      "titulo": "EUA impõem novas sanções a setores financeiro, industrial e energético de Cuba",
+      "resumo": "O secretário de Estado dos Estados Unidos, Marco Rubio, anunciou nesta sexta-feira (18) uma nova rodada de sanções contra Cuba, direcionada a cinco pessoas e 11 entidades ligadas aos setores financeiro, industrial e...",
+      "url": "https://www.brasildefato.com.br/2026/12/19/eua-impoem-novas-sancoes-a-setores-financeiro-industrial-e-energetico-de-cuba/",
+      "imagem": "",
+      "data": "Sat, 19 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Putin no G20: qual o peso da participação russa no cenário diplomático entre Moscou e Ocidente?",
+      "resumo": "A participação de Vladimir Putin na cúpula do G20, realizada nos EUA, foi interpretada por Moscou como um sinal de recuperação de seu espaço diplomático internacional. Além do convite do presidente dos EUA, Donald...",
+      "url": "https://www.brasildefato.com.br/2026/12/19/putin-no-g20-qual-o-peso-da-participacao-russa-no-cenario-diplomatico-entre-moscou-e-ocidente/",
       "imagem": "",
       "data": "Sat, 19 Dec 2026"
     },
