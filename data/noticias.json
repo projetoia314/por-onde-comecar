@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "20/12/2026 16:41 UTC",
+  "atualizado_em": "20/12/2026 20:59 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,20 +11,28 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Cuba denuncia ameaças de invasão dos EUA e promete ‘inferno na Terra’ caso isso ocorra",
-      "resumo": "Por Brasil de Fato O governo de Cuba voltou a denunciar as ameaças de intervenção dos Estados Unidos contra a ilha e afirmou que está preparado para defender sua soberania diante de uma eventual agressão militar. Nesse...",
-      "url": "https://iclnoticias.com.br/cuba-invasao-eua-inferno-na-terra/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/00094ln3m2-6db96d42.webp",
+      "titulo": "Coordenadoras do MLB continuam presas após protesto por cestas básicas no RJ",
+      "resumo": "Duas coordenadoras do Movimento de Luta nos Bairros, Vilas e Favelas (MLB) no Rio de Janeiro, Paula Guedes e Joyce Melo, continuam presas após uma manifestação ocorrida no sábado (19), no Supermercado Zona Sul, em...",
+      "url": "https://iclnoticias.com.br/coordenadoras-mlb-presas-protesto-rj/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/WhatsApp-Image-2026-12-20-at-14.11.50-e1797790473138.webp",
       "data": "Sun, 20 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "Coordenadoras do MLB continuam presas após protesto por cestas básicas no RJ",
+      "resumo": "Duas coordenadoras do Movimento de Luta nos Bairros, Vilas e Favelas (MLB) no Rio de Janeiro, Paula Guedes e Joyce Melo, continuam presas após uma manifestação ocorrida no sábado (19), no Supermercado Zona Sul, em...",
+      "url": "https://iclnoticias.com.br/coordenadoras-mlb-presas-protesto-rj/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/WhatsApp-Image-2026-12-20-at-14.11.50-e1797790473138.webp",
+      "data": "Sun, 20 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "Cuba denuncia ameaças de invasão dos EUA e promete ‘inferno na Terra’ caso isso ocorra",
       "resumo": "Por Brasil de Fato O governo de Cuba voltou a denunciar as ameaças de intervenção dos Estados Unidos contra a ilha e afirmou que está preparado para defender sua soberania diante de uma eventual agressão militar. Nesse...",
       "url": "https://iclnoticias.com.br/cuba-invasao-eua-inferno-na-terra/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/00094ln3m2-6db96d42.webp",
+      "imagem": "",
       "data": "Sun, 20 Dec 2026"
     },
     {
@@ -40,14 +48,6 @@
       "titulo": "Lula confirma Faleiro no Itamaraty e Esther Dweck, Luiz Marinho e Margareth Menezes",
       "resumo": "(Folhapress) – O presidente Lula (PT) confirmou neste domingo (20) a substituição do chanceler Mauro Vieira no Ministério das Relações Exteriores pelo diplomata Audo Faleiro, um dos principais formuladores de política...",
       "url": "https://iclnoticias.com.br/lula-faleiro-itamaraty-confirma-ministerios/",
-      "imagem": "",
-      "data": "Sun, 20 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções",
-      "resumo": "Por Ana Pompeu (Folhapress) – O governo Lula (PT) deve publicar um indulto natalino nos próximos dias nos mesmos termos do decreto assinado em 2025, excluindo os condenados pelos atos de 8 de janeiro de 2023 e pela...",
-      "url": "https://iclnoticias.com.br/lula-deve-repetir-regras-de-indulto-de-natal/",
       "imagem": "",
       "data": "Sun, 20 Dec 2026"
     },
