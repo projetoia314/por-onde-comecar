@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "21/12/2026 23:58 UTC",
+  "atualizado_em": "22/12/2026 05:55 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,85 +11,45 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Além dos dois dias de folga, como ficam os feriados na escala 5×2?",
-      "resumo": "Por Patrícia Shimano Uma leitora do ICL enviou uma dúvida sobre como funcionam os feriados na escala 5×2 em relação aos dois dias de folga. Com o apoio da Fidelia, inteligência artificial especializada em Direito,...",
-      "url": "https://iclnoticias.com.br/como-ficam-os-feriados-na-escala-5x2/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/berat-cakirca-Cp8ZFXMw9ik-unsplash.webp",
-      "data": "Mon, 21 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "BDS e entidades pedem que Brasil não convide Israel para posse presidencial nem normalize relações",
-      "resumo": "O movimento BDS (Boicote, Desinvestimento e Sanção; organização em luta por pressão contra o Estado de Israel e o regime de apartheid do povo palestino) publicou nota nesta segunda-feira (21) pedindo ao governo...",
-      "url": "https://www.brasildefato.com.br/2026/12/21/bds-e-entidades-pedem-que-brasil-nao-convide-israel-para-posse-presidencial-nem-normalize-relacoes/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/afp20261110d72b3j6v1midresisraelpoliticsparliament-a2244197.webp",
-      "data": "Mon, 21 Dec 2026"
+      "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+      "resumo": "Por Wellton Máximo – Agência Brasil Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF)....",
+      "url": "https://iclnoticias.com.br/dino-pede-destaque-reforma-tributaria/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/0g0a0907.webp",
+      "data": "Tue, 22 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Além dos dois dias de folga, como ficam os feriados na escala 5×2?",
-      "resumo": "Por Patrícia Shimano Uma leitora do ICL enviou uma dúvida sobre como funcionam os feriados na escala 5×2 em relação aos dois dias de folga. Com o apoio da Fidelia, inteligência artificial especializada em Direito,...",
-      "url": "https://iclnoticias.com.br/como-ficam-os-feriados-na-escala-5x2/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/berat-cakirca-Cp8ZFXMw9ik-unsplash.webp",
-      "data": "Mon, 21 Dec 2026"
+      "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+      "resumo": "Por Wellton Máximo – Agência Brasil Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF)....",
+      "url": "https://iclnoticias.com.br/dino-pede-destaque-reforma-tributaria/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/0g0a0907.webp",
+      "data": "Tue, 22 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Como entrar com rescisão indireta contra a empresa?",
-      "resumo": "Por Patrícia Shimano Um leitor do ICL enviou uma dúvida sobre como entrar com rescisão indireta contra a empresa. Com o apoio da Fidelia, inteligência artificial especializada em Direito, explico quando a rescisão...",
-      "url": "https://iclnoticias.com.br/rescisao-indireta-contra-a-empresa/",
+      "titulo": "Ex-diretor do BC diz que foi ameaçado por colega para evitar denúncia contra Vorcaro ao MP",
+      "resumo": "Por José Marques, Vinícius Sassine e Aguirre Talento (Folhapress) – O ex-diretor do Banco Central (BC) Renato Gomes disse à Polícia Federal que Paulo Sérgio Neves de Souza, que também ocupou cargo de direção no órgão,...",
+      "url": "https://iclnoticias.com.br/ex-diretor-bc-ameacado-colega-contra-vorcaro-mp/",
       "imagem": "",
-      "data": "Mon, 21 Dec 2026"
+      "data": "Tue, 22 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Acordo de Milei com Trump ameaça autonomia econômica da Argentina",
-      "resumo": "Por Felipe Rabioglio O presidente da Argentina, Javier Milei, pressiona o Congresso Nacional pela aprovação de um acordo comercial com os Estados Unidos que restringe a autonomia econômica do país sul-americano e amplia...",
-      "url": "https://iclnoticias.com.br/economia/acordo-de-milei-com-trump-ameaca/",
+      "titulo": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
+      "resumo": "Por Bruno de Freitas Moura ─ Agência Brasil O Projeto de Integração do Rio São Francisco (PISF), considerado a maior obra de infraestrutura hídrica do país, funcionou como uma espécie de seguro durante momentos de seca...",
+      "url": "https://iclnoticias.com.br/transposicao-do-velho-chico-agiu/",
       "imagem": "",
-      "data": "Mon, 21 Dec 2026"
+      "data": "Tue, 22 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Soldado de 19 anos morre após dormir durante serviço militar no RS",
-      "resumo": "O soldado do Exército Francisco Fiuza da Rocha, de 19 anos, morreu no dia 4 de dezembro, após ser encontrado desacordado em uma cela do 3º Batalhão de Polícia do Exército, em Porto Alegre, no Rio Grande do Sul. O jovem...",
-      "url": "https://iclnoticias.com.br/soldado-19-anos-morre-dormir-servico-no-rs/",
+      "titulo": "Lei da dosimetria: Moraes reduz pena de homem que destruiu relógio histórico no 8/1",
+      "resumo": "Por Ana Pompeu (Folhapress) – O ministro Alexandre de Moraes, do STF (Supremo Tribunal Federal), reduziu de 17 anos para 11 anos e seis meses a pena de Antônio Cláudio Alves Ferreira, condenado por destruir o relógio...",
+      "url": "https://iclnoticias.com.br/dosimetria-moraes-homem-destruiu-relogio-8-1/",
       "imagem": "",
-      "data": "Mon, 21 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "BDS e entidades pedem que Brasil não convide Israel para posse presidencial nem normalize relações",
-      "resumo": "O movimento BDS (Boicote, Desinvestimento e Sanção; organização em luta por pressão contra o Estado de Israel e o regime de apartheid do povo palestino) publicou nota nesta segunda-feira (21) pedindo ao governo...",
-      "url": "https://www.brasildefato.com.br/2026/12/21/bds-e-entidades-pedem-que-brasil-nao-convide-israel-para-posse-presidencial-nem-normalize-relacoes/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/afp20261110d72b3j6v1midresisraelpoliticsparliament-a2244197.webp",
-      "data": "Mon, 21 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "O Brasil que avança pelas mãos do povo",
-      "resumo": "Escrito em parceiria com Isis Thayzi, da coordenação nacional do MTST. O ano de 2026 nos fez pensar muito sobre o Brasil que estamos construindo e o país que queremos deixar para as próximas gerações. Vivemos um ano de...",
-      "url": "https://www.brasildefato.com.br/colunista/jo-cavalcanti/2026/12/21/o-brasil-que-avanca-pelas-maos-do-povo/",
-      "imagem": "",
-      "data": "Mon, 21 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Legado da Índia: o que a presidência do Brics deixa para empresas",
-      "resumo": "A presidência indiana do Brics está chegando ao fim. Em 2027, a China ficará à frente do grupo e definirá suas prioridades. Para a Rússia, o período foi marcado pelo avanço das relações bilaterais com Nova Délhi. Nos...",
-      "url": "https://www.brasildefato.com.br/2026/12/21/legado-da-india-o-que-a-presidencia-do-brics-deixa-para-empresas/",
-      "imagem": "",
-      "data": "Mon, 21 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Ex-secretário-geral da OCX Rashid Alimov: “As relações diplomáticas começam entre Estados, mas a verdadeira amizade nasce das relações entre as pessoas”",
-      "resumo": "O Salão Oval da Biblioteca Rudomino de Literatura Estrangeira, em Moscou, sediou a apresentação do livro “O silêncio de dois gigantes: anotações de um diplomata tajique na China”, de Rashid Alimov, doutor em Ciências...",
-      "url": "https://www.brasildefato.com.br/2026/12/21/ex-secretario-geral-da-ocx-rashid-alimov-as-relacoes-diplomaticas-comecam-entre-estados-mas-a-verdadeira-amizade-nasce-das-relacoes-entre-as-pessoas/",
-      "imagem": "",
-      "data": "Mon, 21 Dec 2026"
+      "data": "Tue, 22 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
