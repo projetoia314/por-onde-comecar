@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "22/12/2026 05:55 UTC",
+  "atualizado_em": "22/12/2026 13:21 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,43 +11,83 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
-      "resumo": "Por Wellton Máximo – Agência Brasil Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF)....",
-      "url": "https://iclnoticias.com.br/dino-pede-destaque-reforma-tributaria/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/0g0a0907.webp",
+      "titulo": "Fachin reage a Mendonça e diz que não ficará refém de julgamento sobre decisões monocráticas",
+      "resumo": "Por Cleber Lourenço O presidente do Supremo Tribunal Federal (STF), Edson Fachin, reagiu nesta terça-feira (22) ao pedido de vista no julgamento que discute os limites das decisões individuais dos ministros. Em nota,...",
+      "url": "https://iclnoticias.com.br/fachin-reage-a-mendonca/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/55715859564_69899685d9_k-1-scaled.webp",
+      "data": "Tue, 22 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Mendonça pede vista e trava julgamento sobre ‘guerra de liminares’ no STF após Gilmar e Fux trocarem farpas",
+      "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), pediu vista no fim da noite de segunda-feira (21) e suspendeu o julgamento que discute se um integrante da Corte pode, sozinho, cassar ou suspender decisões...",
+      "url": "https://www.brasildefato.com.br/2026/12/22/mendonca-pede-vista-e-trava-julgamento-sobre-guerra-de-liminares-no-stf-apos-gilmar-e-fux-trocarem-farpas/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/09/5550701813030a65820eec-826de9e9.webp",
       "data": "Tue, 22 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
-      "resumo": "Por Wellton Máximo – Agência Brasil Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF)....",
-      "url": "https://iclnoticias.com.br/dino-pede-destaque-reforma-tributaria/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/0g0a0907.webp",
+      "titulo": "Fachin reage a Mendonça e diz que não ficará refém de julgamento sobre decisões monocráticas",
+      "resumo": "Por Cleber Lourenço O presidente do Supremo Tribunal Federal (STF), Edson Fachin, reagiu nesta terça-feira (22) ao pedido de vista no julgamento que discute os limites das decisões individuais dos ministros. Em nota,...",
+      "url": "https://iclnoticias.com.br/fachin-reage-a-mendonca/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/55715859564_69899685d9_k-1-scaled.webp",
       "data": "Tue, 22 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Ex-diretor do BC diz que foi ameaçado por colega para evitar denúncia contra Vorcaro ao MP",
-      "resumo": "Por José Marques, Vinícius Sassine e Aguirre Talento (Folhapress) – O ex-diretor do Banco Central (BC) Renato Gomes disse à Polícia Federal que Paulo Sérgio Neves de Souza, que também ocupou cargo de direção no órgão,...",
-      "url": "https://iclnoticias.com.br/ex-diretor-bc-ameacado-colega-contra-vorcaro-mp/",
+      "titulo": "Chuvas mobilizam equipes de emergência em Mato Grosso do Sul",
+      "resumo": "(Folhapress) – Equipes de emergência foram mobilizadas em Mato Grosso do Sul após um período considerado extremamente complicado devido às chuvas intensas, afirmou nesta segunda-feira (21) o governador Eduardo Riedel...",
+      "url": "https://iclnoticias.com.br/chuvas-mobilizam-mato-grosso-do-sul/",
       "imagem": "",
       "data": "Tue, 22 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
-      "resumo": "Por Bruno de Freitas Moura ─ Agência Brasil O Projeto de Integração do Rio São Francisco (PISF), considerado a maior obra de infraestrutura hídrica do país, funcionou como uma espécie de seguro durante momentos de seca...",
-      "url": "https://iclnoticias.com.br/transposicao-do-velho-chico-agiu/",
+      "titulo": "Calor supera 40°C em áreas do Brasil e chuva forte atinge parte do Sul nesta terça-feira (22)",
+      "resumo": "A terça-feira (22) será marcada por contrastes nas condições do tempo pelo Brasil. Enquanto áreas do Sul e do Norte devem registrar pancadas de chuva e possibilidade de temporais, o calor continua intenso em partes do...",
+      "url": "https://iclnoticias.com.br/calor-supera-40c-brasil-chuva-forte-sul-terca/",
       "imagem": "",
       "data": "Tue, 22 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Lei da dosimetria: Moraes reduz pena de homem que destruiu relógio histórico no 8/1",
-      "resumo": "Por Ana Pompeu (Folhapress) – O ministro Alexandre de Moraes, do STF (Supremo Tribunal Federal), reduziu de 17 anos para 11 anos e seis meses a pena de Antônio Cláudio Alves Ferreira, condenado por destruir o relógio...",
-      "url": "https://iclnoticias.com.br/dosimetria-moraes-homem-destruiu-relogio-8-1/",
+      "titulo": "PF faz operação de busca e apreensão contra Willer Tomaz e Flávio Bolsonaro",
+      "resumo": "A Polícia Federal deflagrou, nesta terça-feira (22), a Operação Aposta Fugaz, contra o senador Flávio Bolsonaro e o advogado Willer Tomaz com o objetivo de apurar a atuação de uma estrutura voltada à ocultação e à...",
+      "url": "https://iclnoticias.com.br/pf-faz-operacao-de-busca-e-apreensao-contra-willer-tomaz-e-flavio-bolsonaro/",
+      "imagem": "",
+      "data": "Tue, 22 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Mendonça pede vista e trava julgamento sobre ‘guerra de liminares’ no STF após Gilmar e Fux trocarem farpas",
+      "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), pediu vista no fim da noite de segunda-feira (21) e suspendeu o julgamento que discute se um integrante da Corte pode, sozinho, cassar ou suspender decisões...",
+      "url": "https://www.brasildefato.com.br/2026/12/22/mendonca-pede-vista-e-trava-julgamento-sobre-guerra-de-liminares-no-stf-apos-gilmar-e-fux-trocarem-farpas/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/09/5550701813030a65820eec-826de9e9.webp",
+      "data": "Tue, 22 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "PF mira escritório de Flávio Bolsonaro e Willer Tomaz em operação sobre lavagem de dinheiro com bets",
+      "resumo": "A Polícia Federal (PF) fez buscas, nesta terça-feira (22), no escritório de advocacia do senador Flávio Bolsonaro (PL), em Brasília (DF), durante a Operação Aposta Fugaz. A ação investiga um esquema suspeito de esconder...",
+      "url": "https://www.brasildefato.com.br/2026/12/22/pf-mira-escritorio-de-flavio-bolsonaro-e-willer-tomaz-em-operacao-sobre-lavagem-de-dinheiro-com-bets/",
+      "imagem": "",
+      "data": "Tue, 22 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Candidato à reeleição na Câmara, Hugo Motta vira alvo de inquérito no STF por relação com Vorcaro",
+      "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), que tenta se reeleger para o comando da Casa em fevereiro de 2027, passou a ser investigado no Supremo Tribunal Federal (STF) por suas relações com...",
+      "url": "https://www.brasildefato.com.br/2026/12/22/candidato-a-reeleicao-na-camara-hugo-motta-vira-alvo-de-inquerito-no-stf-por-relacao-com-vorcaro/",
+      "imagem": "",
+      "data": "Tue, 22 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Por que corte de juros e revisão da meta de inflação são prioritárias para economia brasileira em 2027",
+      "resumo": "A economia brasileira foi alvo de intensa disputa no ano de 2026. Tanto de diretrizes políticas quanto de narrativas, com a imprensa comercial e o mercado pregando intensamente contra a “gastança” e o “descontrole das...",
+      "url": "https://www.brasildefato.com.br/2026/12/22/por-que-corte-de-juros-e-revisao-da-meta-de-inflacao-sao-prioritarias-para-economia-brasileira-em-2027/",
       "imagem": "",
       "data": "Tue, 22 Dec 2026"
     },
