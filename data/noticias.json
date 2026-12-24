@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "23/12/2026 22:29 UTC",
+  "atualizado_em": "24/12/2026 04:35 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,20 +11,44 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Lula confirma Camilo Santana na Casa Civil, Gleisi no Desenvolvimento Social e mais 8 ministros",
-      "resumo": "Por Caio Spechoto (Folhapress) – O presidente Lula (PT) confirmou nesta quarta-feira (23) que o senador Camilo Santana (PT-CE) será o ministro da Casa Civil em seu novo mandato. Ele também confirmou Gleisi Hoffmann como...",
-      "url": "https://iclnoticias.com.br/lula-confirma-camilo-e-mais-8-ministros/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/pec-seguranca-publica_mcamgo_abr_08042025-3.webp",
+      "titulo": "Álcool pode fazer mal ao coração mesmo em pequenas doses, diz nova diretriz dos EUA",
+      "resumo": "Por Jhulia Caballero (Folhapress) – Uma nova diretriz de prevenção cardiovascular dos Estados Unidos desaconselha começar a beber álcool, mesmo em pequenas quantidades, desmistificando o objetivo de proteger o coração....",
+      "url": "https://iclnoticias.com.br/alcool-mal-ao-coracao-diretriz-eua/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/ALCOOL-620x360-1.webp",
       "data": "Wed, 23 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Brasil repudia ameaças dos EUA contra Cuba e alerta para risco de escalada na região",
+      "resumo": "O governo brasileiro divulgou uma nota oficial, por meio do Ministério das Relações Exteriores (Itamaraty), repudiando as recentes declarações de autoridades dos Estados Unidos que fazem referência ao uso da força...",
+      "url": "https://www.brasildefato.com.br/2026/12/23/brasil-repudia-ameacas-dos-eua-contra-cuba-e-alerta-para-risco-de-escalada-na-regiao/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/pzzb1932-ee5a3bfd.webp",
+      "data": "Thu, 24 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "Álcool pode fazer mal ao coração mesmo em pequenas doses, diz nova diretriz dos EUA",
+      "resumo": "Por Jhulia Caballero (Folhapress) – Uma nova diretriz de prevenção cardiovascular dos Estados Unidos desaconselha começar a beber álcool, mesmo em pequenas quantidades, desmistificando o objetivo de proteger o coração....",
+      "url": "https://iclnoticias.com.br/alcool-mal-ao-coracao-diretriz-eua/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/ALCOOL-620x360-1.webp",
+      "data": "Wed, 23 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Ambientalistas veem retrocesso em plano de Tarcísio para bombear água do Tietê para o Pinheiros",
+      "resumo": "Por Clayton Castelani (Folhapress) – Ambientalistas afirmam haver retrocesso na decisão do governador de São Paulo, Tarcísio de Freitas (Republicanos), de bombear água do rio Tietê para o rio Pinheiros. A medida,...",
+      "url": "https://iclnoticias.com.br/ambientalistas-retrocesso-plano-de-tarcisio/",
+      "imagem": "",
+      "data": "Wed, 23 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "Lula confirma Camilo Santana na Casa Civil, Gleisi no Desenvolvimento Social e mais 8 ministros",
       "resumo": "Por Caio Spechoto (Folhapress) – O presidente Lula (PT) confirmou nesta quarta-feira (23) que o senador Camilo Santana (PT-CE) será o ministro da Casa Civil em seu novo mandato. Ele também confirmou Gleisi Hoffmann como...",
       "url": "https://iclnoticias.com.br/lula-confirma-camilo-e-mais-8-ministros/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/pec-seguranca-publica_mcamgo_abr_08042025-3.webp",
+      "imagem": "",
       "data": "Wed, 23 Dec 2026"
     },
     {
@@ -36,18 +60,34 @@
       "data": "Wed, 23 Dec 2026"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "MPF investiga emendas para terapia sem eficácia comprovada promovida por deputado",
-      "resumo": "Por Cleber Lourenço O Ministério Público Federal (MPF) abriu um inquérito civil para investigar suspeitas de propaganda enganosa e utilização de recursos de emendas parlamentares em uma terapia sem eficácia científica...",
-      "url": "https://iclnoticias.com.br/mpf-investiga-emendas-terapia-deputado/",
+      "veiculo": "Brasil de Fato",
+      "titulo": "Brasil repudia ameaças dos EUA contra Cuba e alerta para risco de escalada na região",
+      "resumo": "O governo brasileiro divulgou uma nota oficial, por meio do Ministério das Relações Exteriores (Itamaraty), repudiando as recentes declarações de autoridades dos Estados Unidos que fazem referência ao uso da força...",
+      "url": "https://www.brasildefato.com.br/2026/12/23/brasil-repudia-ameacas-dos-eua-contra-cuba-e-alerta-para-risco-de-escalada-na-regiao/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/pzzb1932-ee5a3bfd.webp",
+      "data": "Thu, 24 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
+      "resumo": "Altamente letal para seres humanos e animais, o cianeto utilizado na mineração ilegal de ouro na Amazônia desponta como um novo desafio na Terra Indígena (TI) Raposa Serra do Sol, em Roraima. O território tem sido...",
+      "url": "https://www.brasildefato.com.br/2026/12/23/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia/",
+      "imagem": "",
+      "data": "Thu, 24 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Pela primeira vez, Rio entra no nível de calor 5, com temperaturas acima de 44°C",
+      "resumo": "Por volta das 17h40 desta quarta-feira (23), moradores da cidade do Rio de Janeiro receberam nos seus celulares, pela primeira vez, o alerta de Nível de Calor 5, o mais alto da escala usada pela prefeitura. A cidade...",
+      "url": "https://www.brasildefato.com.br/2026/12/23/pela-primeira-vez-rio-entra-no-nivel-de-calor-5-com-temperaturas-acima-de-44c/",
       "imagem": "",
       "data": "Wed, 23 Dec 2026"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "Depois de Balneário Camboriú, Shakira tem segundo show cancelado no Brasil",
-      "resumo": "Os fãs de Shakira que compraram ingressos para a apresentação da cantora em Cariacica, no Espírito Santo, terão direito à devolução integral dos valores pagos. O show, previsto para 3 de janeiro de 2027, no Estádio...",
-      "url": "https://iclnoticias.com.br/shakira-segundo-show-cancelado-brasil/",
+      "veiculo": "Brasil de Fato",
+      "titulo": "Grupo suspeito de planejar ataques no DF mantinha ‘banco de talentos’",
+      "resumo": "Os investigados na Operação Anti Impetum, que a Polícia Civil do Distrito Federal (PCDF) deflagrou nesta quarta-feira (23), mantinham uma espécie de “banco de talentos” informal para catalogar as habilidades de...",
+      "url": "https://www.brasildefato.com.br/2026/12/23/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos/",
       "imagem": "",
       "data": "Wed, 23 Dec 2026"
     },
