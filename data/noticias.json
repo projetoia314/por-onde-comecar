@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "24/12/2026 13:05 UTC",
+  "atualizado_em": "24/12/2026 22:25 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,83 +11,43 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Onda de calor marca Natal no Brasil, e temperaturas podem chegar a 40°C no Rio",
-      "resumo": "A onda de calor que atinge o Brasil deve marcar as celebrações de Natal, com temperaturas entre 5°C e 7°C acima da média climatológica em diversas áreas do país. Segundo a Climatempo, o fenômeno deve atingir as cinco...",
-      "url": "https://iclnoticias.com.br/onda-de-calor-marca-natal-no-brasil/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/aaffraz_abr_30011911031.webp",
-      "data": "Thu, 24 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "O desnatal",
-      "resumo": "Nas encostas dos morros, nas margens das estradas, à beira dos córregos e riachos, nas periferias e nos territórios esquecidos, o Natal não brilha: revela a desumanização. Ali, as luzes não alcançam os barracos, os...",
-      "url": "https://www.brasildefato.com.br/2026/12/24/o-desnatal/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-18-at-182447-2-a52e344e-1024x768-1-ac6587a9.webp",
+      "titulo": "Governo de São Paulo confirma 7 casos de leptospirose após corrida na lama em Atibaia",
+      "resumo": "(Folhapress) – A Secretaria de Estado da Saúde de São Paulo confirmou, nesta quarta-feira (23), sete casos de leptospirose associados a uma corrida com obstáculos e lama realizada em Atibaia, no interior paulista. Dos...",
+      "url": "https://iclnoticias.com.br/governo-sao-paulo-casos-leptospirose/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/whatsapp-image-2026-12-03-at-15-38-14.webp",
       "data": "Thu, 24 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Onda de calor marca Natal no Brasil, e temperaturas podem chegar a 40°C no Rio",
-      "resumo": "A onda de calor que atinge o Brasil deve marcar as celebrações de Natal, com temperaturas entre 5°C e 7°C acima da média climatológica em diversas áreas do país. Segundo a Climatempo, o fenômeno deve atingir as cinco...",
-      "url": "https://iclnoticias.com.br/onda-de-calor-marca-natal-no-brasil/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/aaffraz_abr_30011911031.webp",
+      "titulo": "Governo de São Paulo confirma 7 casos de leptospirose após corrida na lama em Atibaia",
+      "resumo": "(Folhapress) – A Secretaria de Estado da Saúde de São Paulo confirmou, nesta quarta-feira (23), sete casos de leptospirose associados a uma corrida com obstáculos e lama realizada em Atibaia, no interior paulista. Dos...",
+      "url": "https://iclnoticias.com.br/governo-sao-paulo-casos-leptospirose/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/whatsapp-image-2026-12-03-at-15-38-14.webp",
       "data": "Thu, 24 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Governo do Rio alerta municípios para cuidados com calor extremo",
-      "resumo": "Por Douglas Corrêa – Agência Brasil O Centro de Informações Estratégicas de Vigilância em Saúde (Cievs) emitiu um alerta aos 92 municípios fluminenses sobre os riscos à saúde provocados pelo excesso de calor. Com a...",
-      "url": "https://iclnoticias.com.br/governo-do-rio-cuidados-com-calor-extremo/",
-      "imagem": "",
-      "data": "Thu, 24 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Noite de Paz para quem?",
-      "resumo": "Afonso Borges e Jamil Chade Seres humanos em cerca de 130 países vivem algum tipo de violência ou situação de conflito armado, segundo o Comitê Internacional da Cruz Vermelha. Em apenas um ano, os 37 principais palcos...",
-      "url": "https://iclnoticias.com.br/noite-de-paz-para-quem/",
+      "titulo": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
+      "resumo": "Por Alex Rodrigues – Agência Brasil A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou já...",
+      "url": "https://iclnoticias.com.br/anvisa-recolher-alvejante-esmaltes-cabelo/",
       "imagem": "",
       "data": "Thu, 24 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Indultos mudaram de perfil ao longo dos anos e beneficiaram policiais sob Bolsonaro",
-      "resumo": "Por Anna Júlia Lopes (Folhapress) – O perfil dos decretos de indulto presidencial mudou ao longo das décadas. Com Jair Bolsonaro (PL), houve alteração nos padrões, quando foram concedidos benefícios a policiais e...",
-      "url": "https://iclnoticias.com.br/indultos-mudaram-de-perfil-sob-bolsonaro/",
+      "titulo": "Prefeito do Rio sanciona lei que institui taxa de turismo a partir de 2027",
+      "resumo": "(Folhapress) – O prefeito do Rio de Janeiro Eduardo Cavaliere (PSD) sancionou nesta quarta-feira (23) a taxa de turismo que institui cobrança de R$ 20 para turistas internacionais e R$ 10 para turistas domésticos. A lei...",
+      "url": "https://iclnoticias.com.br/prefeito-do-rio-sanciona-lei-taxa-de-turismo/",
       "imagem": "",
       "data": "Thu, 24 Dec 2026"
     },
     {
-      "veiculo": "Brasil de Fato",
-      "titulo": "O desnatal",
-      "resumo": "Nas encostas dos morros, nas margens das estradas, à beira dos córregos e riachos, nas periferias e nos territórios esquecidos, o Natal não brilha: revela a desumanização. Ali, as luzes não alcançam os barracos, os...",
-      "url": "https://www.brasildefato.com.br/2026/12/24/o-desnatal/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-18-at-182447-2-a52e344e-1024x768-1-ac6587a9.webp",
-      "data": "Thu, 24 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Rússia acusa Ucrânia de 346 violações no início do cessar-fogo de Natal que entra em vigor nesta quinta (24)",
-      "resumo": "O Ministério da Defesa da Rússia declarou nesta quinta-feira (24) que as forças russas registraram 346 violações do cessar-fogo de Natal por parte das Forças Armadas da Ucrânia desde a meia-noite. De acordo com a pasta,...",
-      "url": "https://www.brasildefato.com.br/2026/12/24/russia-acusa-ucrania-de-346-violacoes-no-inicio-do-cessar-fogo-de-natal-que-entra-em-vigor-nesta-quinta-24/",
-      "imagem": "",
-      "data": "Thu, 24 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Projeto ‘O Mundo de Zack’ mostra que a luta contra o racismo começa na escola",
-      "resumo": "O combate ao racismo avança, ainda que haja muito a ser feito. Agora, o setor publicitário gaúcho está lançando o projeto “O Mundo de Zack”, que conquistou o troféu de ouro no Salão da Associação Riograndense de...",
-      "url": "https://www.brasildefato.com.br/2026/12/24/projeto-o-mundo-de-zack-mostra-que-a-luta-contra-o-racismo-comeca-na-escola/",
-      "imagem": "",
-      "data": "Thu, 24 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Eleições no Brasil, tragédias climáticas e protestos pelo mundo: 15 imagens que marcaram 2026",
-      "resumo": "Marcado pela escalada da ofensiva militar dos Estados Unidos, por tragédias climáticas de grandes proporções e por mobilizações populares em diferentes partes do mundo, o ano de 2026 deixou imagens que ajudam a contar a...",
-      "url": "https://www.brasildefato.com.br/2026/12/24/eleicoes-no-brasil-tragedias-climaticas-e-protestos-pelo-mundo-15-imagens-que-marcaram-2026/",
+      "veiculo": "ICL Notícias",
+      "titulo": "Homens são 2/3 dos nomes anunciados por Lula para o 1º escalão do novo mandato",
+      "resumo": "Por Laura Intrieri (Folhapress) – Dos 18 nomes anunciados até esta quarta-feira (23) pelo presidente Luiz Inácio Lula da Silva (PT) para compor o primeiro escalão de seu quarto mandato, 12 são homens e 6 são mulheres....",
+      "url": "https://iclnoticias.com.br/homens-nomes-anunciados-por-lula/",
       "imagem": "",
       "data": "Thu, 24 Dec 2026"
     },
