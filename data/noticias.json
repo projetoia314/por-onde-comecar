@@ -1,93 +1,61 @@
 {
-  "atualizado_em": "26/12/2026 12:17 UTC",
+  "atualizado_em": "26/12/2026 21:17 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
     "descricao": "Capa da edição impressa extraída diretamente do arquivo oficial (padrão javNNN) do Jornal A Verdade.",
-    "url": "https://averdade.org.br/2026/11/sexta-edicao-da-feira-de-livros-do-ccml-movimenta-o-calendario-cultural-do-recife/",
+    "url": "https://averdade.org.br/2026/12/cuba-desenvolve-medicacao-alzheimer/",
     "imagem": "img/capa-a-verdade.jpg",
     "origem_url": "https://averdade.org.br/wp-content/uploads/2026/12/jav346.jpeg"
   },
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-      "resumo": "Por Ana Beatriz Oliveira – Agência Brasil O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento...",
-      "url": "https://iclnoticias.com.br/economia/perdao-de-dividas-do-mei/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/raf2066-21_1.webp",
-      "data": "Sat, 26 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Vice-presidente da Duma propõe que Banco Central russo adote meta de crescimento, como na China | N.5",
-      "resumo": "Com a inflação puxada pelo combustível e as empresas sem encomendas, a Duma abriu o debate sobre o papel do Banco Central, que não promete cortar os juros em 2027. A Europa corre para comprar o gás russo que proíbe em...",
-      "url": "https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/26/vice-presidente-da-duma-propoe-que-banco-central-russo-adote-meta-de-crescimento-como-na-china-n5/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/uvrkwd6qfbxwxo8g0w994iynyixkhn7a-611d07d9.webp",
+      "titulo": "Brasil registra novos recordes de temperatura em meio à onda de calor extremo",
+      "resumo": "A onda de calor que atinge 15 estados brasileiros e o Distrito Federal continua provocando temperaturas extremas, recordes históricos e impactos na saúde da população. Neste sábado (26), o Rio de Janeiro chegou aos...",
+      "url": "https://iclnoticias.com.br/calor-extremo-provoca-recordes-brasil/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/1000017599_0.webp",
       "data": "Sat, 26 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-      "resumo": "Por Ana Beatriz Oliveira – Agência Brasil O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento...",
-      "url": "https://iclnoticias.com.br/economia/perdao-de-dividas-do-mei/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/raf2066-21_1.webp",
+      "titulo": "Brasil registra novos recordes de temperatura em meio à onda de calor extremo",
+      "resumo": "A onda de calor que atinge 15 estados brasileiros e o Distrito Federal continua provocando temperaturas extremas, recordes históricos e impactos na saúde da população. Neste sábado (26), o Rio de Janeiro chegou aos...",
+      "url": "https://iclnoticias.com.br/calor-extremo-provoca-recordes-brasil/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/1000017599_0.webp",
       "data": "Sat, 26 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Imagens mostram como ficou lar de idosos após incêndio que matou 14 pessoas em SC",
-      "resumo": "Imagens divulgadas pelo Corpo de Bombeiros Militar de Santa Catarina (CBMSC) mostram como ficou a casa de repouso atingida por um incêndio que deixou 14 mortos na noite desta sexta-feira (25), dia de Natal, em Porto...",
-      "url": "https://iclnoticias.com.br/imagens-mostram-como-ficou-lar-de-idosos/",
-      "imagem": "",
-      "data": "Sat, 26 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Onda de calor atinge 15 estados e o DF e deve persistir até 2027; Rio pode chegar a 41°C",
-      "resumo": "A onda de calor que atinge 15 estados brasileiros e o Distrito Federal deve persistir até o início de 2027. O último fim de semana do ano será marcado por temperaturas extremas em diferentes regiões do país, com máximas...",
-      "url": "https://iclnoticias.com.br/onda-de-calor-atinge-15-estados/",
+      "titulo": "Adolescente é morto na Cidade de Deus (RJ); família acusa PM e corporação diz que investiga",
+      "resumo": "(Folhapress) – Um adolescente de 16 anos foi morto com um tiro na madrugada deste sábado (26), na Cidade de Deus, em Jacarepaguá, zona sudoeste do Rio de Janeiro. A família acusa a Polícia Militar pelo disparo....",
+      "url": "https://iclnoticias.com.br/adolescente-e-morto-na-cidade-de-deus-rj/",
       "imagem": "",
       "data": "Sat, 26 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Incêndio deixa 14 mortos em casa de repouso no litoral norte de SC",
-      "resumo": "Por Jorge Abreu (Folhapress) – Um incêndio matou 14 pessoas em uma casa de repouso em Porto Belo, litoral norte de Santa Catarina, segundo o Corpo de Bombeiros Militar. A ocorrência foi registrada às 19h24 desta...",
-      "url": "https://iclnoticias.com.br/incendio-mata-14-pessoas-casa-repousosc/",
+      "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+      "resumo": "Por Ana Beatriz Oliveira – Agência Brasil O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento...",
+      "url": "https://iclnoticias.com.br/economia/trocar-e-devolver-compras-de-natal/",
       "imagem": "",
       "data": "Sat, 26 Dec 2026"
     },
     {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Vice-presidente da Duma propõe que Banco Central russo adote meta de crescimento, como na China | N.5",
-      "resumo": "Com a inflação puxada pelo combustível e as empresas sem encomendas, a Duma abriu o debate sobre o papel do Banco Central, que não promete cortar os juros em 2027. A Europa corre para comprar o gás russo que proíbe em...",
-      "url": "https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/26/vice-presidente-da-duma-propoe-que-banco-central-russo-adote-meta-de-crescimento-como-na-china-n5/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/uvrkwd6qfbxwxo8g0w994iynyixkhn7a-611d07d9.webp",
-      "data": "Sat, 26 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Pequim promete apoio firme a Havana e exige que os EUA ponham fim ao bloqueio e às ameaças militares após sanções a empresa sino-cubana de energia solar",
-      "resumo": "Nesta edição, a China reafirma a autonomia tecnológica e a solidariedade Sul-Sul diante da pressão dos EUA, com contramedidas à lei dos chips, apoio firme a Cuba, o avanço da primeira lei nacional de IA e o primeiro ano...",
-      "url": "https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/26/pequim-promete-apoio-firme-a-havana-e-exige-que-os-eua-ponham-fim-ao-bloqueio-e-as-ameacas-militares-apos-sancoes-a-empresa-sino-cubana-de-energia-solar/",
+      "veiculo": "ICL Notícias",
+      "titulo": "Ex-ministra será chefe da comunicação da Fazenda sob Trabuco",
+      "resumo": "(Folhapress) – O Ministério da Fazenda anunciou nesta quinta-feira (24) a jornalista Helena Chagas como chefe da assessoria de comunicação da pasta durante a gestão de Luiz Carlos Trabuco. Chagas foi ministra-chefe da...",
+      "url": "https://iclnoticias.com.br/economia/ex-ministra-chefe-comunicacao-trabuco/",
       "imagem": "",
       "data": "Sat, 26 Dec 2026"
     },
     {
-      "veiculo": "Brasil de Fato",
-      "titulo": "‘A resiliência precisa deixar de ser uma operação emergencial e tornar-se uma cultura de ocupação territorial’, defende Rualdo Menegat",
-      "resumo": "Geólogo Rualdo Menegat alerta para os riscos de um Super El Niño e defende políticas permanentes de prevenção e gestão de riscos Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/26/a-resiliencia-precisa-deixar-de-ser-uma-operacao-emergencial-e-tornar-se-uma-cultura-de-ocupacao-territorial-defende-rualdo-menegat/",
-      "imagem": "",
-      "data": "Sat, 26 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Retrospectiva da Venezuela em 2026: um país em guerra e uma estratégia de resistência arriscada",
-      "resumo": "Ano foi marcado pela agressão imperialista, por um duplo terremoto e pelo avanço no diálogo nacional Fonte",
-      "url": "https://www.brasildefato.com.br/2026/12/26/retrospectiva-da-venezuela-em-2026-um-pais-em-guerra-e-uma-estrategia-de-resistencia-arriscada/",
+      "veiculo": "Jornal A Verdade",
+      "titulo": "Sob ataque dos EUA, Cuba desenvolve medicação para tratamento de Alzheimer",
+      "resumo": "Cuba anuncia remédio para tratar Alzheimer mesmo diante do bloqueio econômico e das ameaças de invasão dos EUA. Júlia Ew e Helena Ew | Florianópolis INTERNACIONAL – No dia 25 de dezembro de 2026, as páginas do periódico...",
+      "url": "https://averdade.org.br/2026/12/cuba-desenvolve-medicacao-alzheimer/",
       "imagem": "",
       "data": "Sat, 26 Dec 2026"
     },
@@ -96,14 +64,6 @@
       "titulo": "Metrô do Recife gasta R$ 16,4 milhões com vigilância armada",
       "resumo": "Metrô do Recife terá vigilantes armados em todas as estações. Contrato emergencial de 180 dias entrega a segurança a uma empresa privada, enquanto passageiros enfrentam descarrilamentos e falta de trens e o governo...",
       "url": "https://averdade.org.br/2026/12/metro-do-recife-gasta-r-164-milhoes-com-vigilancia-armada/",
-      "imagem": "",
-      "data": "Fri, 25 Dec 2026"
-    },
-    {
-      "veiculo": "Jornal A Verdade",
-      "titulo": "Governo de Pernambuco retira dinheiro das creches para pagar dívida pública",
-      "resumo": "Decretos saíram na véspera do Natal. Das 250 creches prometidas até o fim de 2026, o governo de Pernambuco só entregou 23 até o início de dezembro. Jesse Lisboa | Redação PE BRASIL – Na véspera do Natal, a governadora...",
-      "url": "https://averdade.org.br/2026/12/governo-de-pernambuco-retira-dinheiro-das-creches-para-pagar-divida-publica/",
       "imagem": "",
       "data": "Fri, 25 Dec 2026"
     }
