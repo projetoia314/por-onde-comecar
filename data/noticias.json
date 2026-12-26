@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "26/12/2026 04:13 UTC",
+  "atualizado_em": "26/12/2026 12:17 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,45 +11,85 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "São Paulo registra 36,6°C e tem Natal mais quente desde 1943",
-      "resumo": "Por Jorge Abreu e André Fleury Moraes (Folhapress) – A cidade de São Paulo registrou nesta sexta (25) a maior temperatura para um dia de Natal desde o início das medições da estação Mirante de Santana, na zona norte da...",
-      "url": "https://iclnoticias.com.br/sao-paulo-natal-mais-quente-desde-1943/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/image-793.webp",
-      "data": "Fri, 25 Dec 2026"
+      "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+      "resumo": "Por Ana Beatriz Oliveira – Agência Brasil O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento...",
+      "url": "https://iclnoticias.com.br/economia/perdao-de-dividas-do-mei/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/raf2066-21_1.webp",
+      "data": "Sat, 26 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Vice-presidente da Duma propõe que Banco Central russo adote meta de crescimento, como na China | N.5",
+      "resumo": "Com a inflação puxada pelo combustível e as empresas sem encomendas, a Duma abriu o debate sobre o papel do Banco Central, que não promete cortar os juros em 2027. A Europa corre para comprar o gás russo que proíbe em...",
+      "url": "https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/26/vice-presidente-da-duma-propoe-que-banco-central-russo-adote-meta-de-crescimento-como-na-china-n5/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/uvrkwd6qfbxwxo8g0w994iynyixkhn7a-611d07d9.webp",
+      "data": "Sat, 26 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "São Paulo registra 36,6°C e tem Natal mais quente desde 1943",
-      "resumo": "Por Jorge Abreu e André Fleury Moraes (Folhapress) – A cidade de São Paulo registrou nesta sexta (25) a maior temperatura para um dia de Natal desde o início das medições da estação Mirante de Santana, na zona norte da...",
-      "url": "https://iclnoticias.com.br/sao-paulo-natal-mais-quente-desde-1943/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/image-793.webp",
-      "data": "Fri, 25 Dec 2026"
+      "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+      "resumo": "Por Ana Beatriz Oliveira – Agência Brasil O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento...",
+      "url": "https://iclnoticias.com.br/economia/perdao-de-dividas-do-mei/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/raf2066-21_1.webp",
+      "data": "Sat, 26 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Governo do Distrito Federal cria estatal para administrar reestruturação do BRB",
-      "resumo": "Marcelo Brandão – Agência Brasil A governadora do Distrito Federal, Celina Leão, sancionou lei que cria empresa responsável por reestruturar o Banco de Brasília (BRB). O banco estatal vive uma grave crise causada por...",
-      "url": "https://iclnoticias.com.br/governo-distrito-federal-cria-estatal-brb/",
+      "titulo": "Imagens mostram como ficou lar de idosos após incêndio que matou 14 pessoas em SC",
+      "resumo": "Imagens divulgadas pelo Corpo de Bombeiros Militar de Santa Catarina (CBMSC) mostram como ficou a casa de repouso atingida por um incêndio que deixou 14 mortos na noite desta sexta-feira (25), dia de Natal, em Porto...",
+      "url": "https://iclnoticias.com.br/imagens-mostram-como-ficou-lar-de-idosos/",
       "imagem": "",
-      "data": "Fri, 25 Dec 2026"
+      "data": "Sat, 26 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
-      "resumo": "Por Agência Brasil Levantamento da Fiocruz, feito com base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmissor da covid-19) já se espalhou para todas as...",
-      "url": "https://iclnoticias.com.br/covid-19-nova-variante-regioes-brasil/",
+      "titulo": "Onda de calor atinge 15 estados e o DF e deve persistir até 2027; Rio pode chegar a 41°C",
+      "resumo": "A onda de calor que atinge 15 estados brasileiros e o Distrito Federal deve persistir até o início de 2027. O último fim de semana do ano será marcado por temperaturas extremas em diferentes regiões do país, com máximas...",
+      "url": "https://iclnoticias.com.br/onda-de-calor-atinge-15-estados/",
       "imagem": "",
-      "data": "Fri, 25 Dec 2026"
+      "data": "Sat, 26 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Cuba denuncia ‘guerra psicológica’ dos EUA para criar clima de ameaça militar",
-      "resumo": "Por Brasil de Fato O ministro das Relações Exteriores de Cuba, Bruno Rodríguez Parrilla, denunciou nesta quinta-feira (24) que o governo dos Estados Unidos promove uma intensa guerra psicológica contra a ilha, com a...",
-      "url": "https://iclnoticias.com.br/cuba-denuncia-guerra-psicologica-dos-eua/",
+      "titulo": "Incêndio deixa 14 mortos em casa de repouso no litoral norte de SC",
+      "resumo": "Por Jorge Abreu (Folhapress) – Um incêndio matou 14 pessoas em uma casa de repouso em Porto Belo, litoral norte de Santa Catarina, segundo o Corpo de Bombeiros Militar. A ocorrência foi registrada às 19h24 desta...",
+      "url": "https://iclnoticias.com.br/incendio-mata-14-pessoas-casa-repousosc/",
       "imagem": "",
-      "data": "Fri, 25 Dec 2026"
+      "data": "Sat, 26 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Vice-presidente da Duma propõe que Banco Central russo adote meta de crescimento, como na China | N.5",
+      "resumo": "Com a inflação puxada pelo combustível e as empresas sem encomendas, a Duma abriu o debate sobre o papel do Banco Central, que não promete cortar os juros em 2027. A Europa corre para comprar o gás russo que proíbe em...",
+      "url": "https://www.brasildefato.com.br/colunista/leituras-moscovitas/2026/12/26/vice-presidente-da-duma-propoe-que-banco-central-russo-adote-meta-de-crescimento-como-na-china-n5/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/uvrkwd6qfbxwxo8g0w994iynyixkhn7a-611d07d9.webp",
+      "data": "Sat, 26 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Pequim promete apoio firme a Havana e exige que os EUA ponham fim ao bloqueio e às ameaças militares após sanções a empresa sino-cubana de energia solar",
+      "resumo": "Nesta edição, a China reafirma a autonomia tecnológica e a solidariedade Sul-Sul diante da pressão dos EUA, com contramedidas à lei dos chips, apoio firme a Cuba, o avanço da primeira lei nacional de IA e o primeiro ano...",
+      "url": "https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/26/pequim-promete-apoio-firme-a-havana-e-exige-que-os-eua-ponham-fim-ao-bloqueio-e-as-ameacas-militares-apos-sancoes-a-empresa-sino-cubana-de-energia-solar/",
+      "imagem": "",
+      "data": "Sat, 26 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "‘A resiliência precisa deixar de ser uma operação emergencial e tornar-se uma cultura de ocupação territorial’, defende Rualdo Menegat",
+      "resumo": "Geólogo Rualdo Menegat alerta para os riscos de um Super El Niño e defende políticas permanentes de prevenção e gestão de riscos Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/26/a-resiliencia-precisa-deixar-de-ser-uma-operacao-emergencial-e-tornar-se-uma-cultura-de-ocupacao-territorial-defende-rualdo-menegat/",
+      "imagem": "",
+      "data": "Sat, 26 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Retrospectiva da Venezuela em 2026: um país em guerra e uma estratégia de resistência arriscada",
+      "resumo": "Ano foi marcado pela agressão imperialista, por um duplo terremoto e pelo avanço no diálogo nacional Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/26/retrospectiva-da-venezuela-em-2026-um-pais-em-guerra-e-uma-estrategia-de-resistencia-arriscada/",
+      "imagem": "",
+      "data": "Sat, 26 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
