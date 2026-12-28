@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "28/12/2026 04:20 UTC",
+  "atualizado_em": "28/12/2026 15:22 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,45 +11,93 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Pacto entre Brasil e Rússia sobre prisioneiros ignorou EUA e serve de recado",
-      "resumo": "O pacto entre os governos do Brasil e da Rússia para a troca de prisioneiros manda um recado direto aos EUA de que os assuntos domésticos do país serão tratados em total autonomia. Neste domingo, o Itamaraty confirmou...",
-      "url": "https://iclnoticias.com.br/pacto-entre-brasil-e-russia-sobre-prisioneiros-ignorou-eua-e-serve-de-recado/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/01/54508138565_304353e48c_o.webp",
-      "data": "Sun, 27 Dec 2026"
+      "titulo": "Trump ameaça Cuba e apresenta plano de ‘transição’ para Havana",
+      "resumo": "O presidente dos EUA, Donald Trump, alertou que não irá tolerar qualquer retaliação por parte de Cuba, após os ataques contra Havana, e insiste que pode voltar a atacar. Segundo ele, o secretário de Estado Marco Rubio...",
+      "url": "https://iclnoticias.com.br/trump-ameaca-cuba-e-apresenta-plano-de-transicao-para-havana/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/10/Da-esquerda-para-a-direita-O-presidente-dos-EUA-Donald-Trump-discursa-enquanto-o-secretario-de-Estado-Marco-Rubio-observa-durante-um-evento-em-comemoracao-ao-Mes-da-Heranca-Hispanica-no-Salao-Leste-da-Ca.webp",
+      "data": "Mon, 28 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Inmet: aviso de grande perigo para calor permanece em 10 estados e DF",
+      "resumo": "As tempestades e calor intenso permanecerão ao menos até a virada do ano, segundo as previsões do Instituto Nacional de Meteorologia (Inmet). O órgão emitiu um aviso vermelho, que indica grande perigo, em razão da onda...",
+      "url": "https://www.brasildefato.com.br/2026/12/28/inmet-aviso-de-grande-perigo-para-calor-permanece-em-10-estados-e-df/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/10000176110-d834cfc6.webp",
+      "data": "Mon, 28 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Pacto entre Brasil e Rússia sobre prisioneiros ignorou EUA e serve de recado",
-      "resumo": "O pacto entre os governos do Brasil e da Rússia para a troca de prisioneiros manda um recado direto aos EUA de que os assuntos domésticos do país serão tratados em total autonomia. Neste domingo, o Itamaraty confirmou...",
-      "url": "https://iclnoticias.com.br/pacto-entre-brasil-e-russia-sobre-prisioneiros-ignorou-eua-e-serve-de-recado/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/01/54508138565_304353e48c_o.webp",
-      "data": "Sun, 27 Dec 2026"
+      "titulo": "Trump ameaça Cuba e apresenta plano de ‘transição’ para Havana",
+      "resumo": "O presidente dos EUA, Donald Trump, alertou que não irá tolerar qualquer retaliação por parte de Cuba, após os ataques contra Havana, e insiste que pode voltar a atacar. Segundo ele, o secretário de Estado Marco Rubio...",
+      "url": "https://iclnoticias.com.br/trump-ameaca-cuba-e-apresenta-plano-de-transicao-para-havana/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/10/Da-esquerda-para-a-direita-O-presidente-dos-EUA-Donald-Trump-discursa-enquanto-o-secretario-de-Estado-Marco-Rubio-observa-durante-um-evento-em-comemoracao-ao-Mes-da-Heranca-Hispanica-no-Salao-Leste-da-Ca.webp",
+      "data": "Mon, 28 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Projeto de juízes usa teatro em escolas e gera prisão por abuso sexual em São Paulo",
-      "resumo": "Por Bárbara Sá Ao ver no palco da escola atores representando crianças vítimas de abuso sexual em uma apresentação do projeto Eu Tenho Voz, uma aluna de dez anos decidiu pedir ajuda. A criança contou à equipe, ao fim da...",
-      "url": "https://iclnoticias.com.br/projeto-juizes-teatro-escolas-abuso-sexual/",
+      "titulo": "Fachin propõe regra para tentar restringir guerra de liminares entre ministros do STF",
+      "resumo": "Por Matheus Teixeira e Aguirre Talento (Folhapress) – O presidente do STF (Supremo Tribunal Federal), Edson Fachin, apresentou nesta segunda-feira (28) uma proposta para alterar o regimento interno da corte e tentar...",
+      "url": "https://iclnoticias.com.br/fachin-propoe-regra-para-tentar-restringir/",
       "imagem": "",
-      "data": "Sun, 27 Dec 2026"
+      "data": "Mon, 28 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
-      "resumo": "Por Ana Gabriela Oliveira Lima (Folhapress) – O presidente do STF (Supremo Tribunal Federal), Edson Fachin, negou, em entrevista ao jornal O Globo divulgada neste domingo (27), a possibilidade de fazer um acordão com o...",
-      "url": "https://iclnoticias.com.br/fachin-nega-acordao-com-congresso/",
+      "titulo": "BC lança edital de concurso com cem vagas para auditor e remuneração de R$ 20 mil; veja regras",
+      "resumo": "Por Guilherme Matos (Folhapress) – O Banco Central (BC) publicou nesta segunda-feira (28) um edital de concurso público com cem vagas imediatas para o cargo de auditor, além de formação de cadastro de reserva. A...",
+      "url": "https://iclnoticias.com.br/economia/bc-lanca-edital-de-concurso-com-cem/",
       "imagem": "",
-      "data": "Sun, 27 Dec 2026"
+      "data": "Mon, 28 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "A economia brasileira e o que a Folha escolhe ignorar",
-      "resumo": "Por Edinho Silva* A Folha de S.Paulo deveria dedicar à concentração de renda e à desigualdade social, que historicamente assolam o Brasil, a mesma atenção e a mesma indignação que dedica aos gastos públicos. Em seu...",
-      "url": "https://iclnoticias.com.br/a-economia-brasileira-e-o-que-a-folha-escolhe-ignorar/",
+      "titulo": "Inadimplência e endividamento das famílias batem recorde em novembro, segundo BC",
+      "resumo": "Por Tamara Nassif (Folhapress) – As taxas de inadimplência em operações de crédito e de endividamento das famílias bateram novo recorde em novembro, segundo dados divulgados nesta segunda-feira (28) pelo BC (Banco...",
+      "url": "https://iclnoticias.com.br/economia/inadimplencia-e-endividamento-das/",
       "imagem": "",
-      "data": "Sun, 27 Dec 2026"
+      "data": "Mon, 28 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Inmet: aviso de grande perigo para calor permanece em 10 estados e DF",
+      "resumo": "As tempestades e calor intenso permanecerão ao menos até a virada do ano, segundo as previsões do Instituto Nacional de Meteorologia (Inmet). O órgão emitiu um aviso vermelho, que indica grande perigo, em razão da onda...",
+      "url": "https://www.brasildefato.com.br/2026/12/28/inmet-aviso-de-grande-perigo-para-calor-permanece-em-10-estados-e-df/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/10000176110-d834cfc6.webp",
+      "data": "Mon, 28 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Ataque dos EUA a Cuba testa reação do mundo a nova agressão de Trump na América Latina, avaliam analistas",
+      "resumo": "O bombardeio dos Estados Unidos a Havana, na madrugada desta segunda-feira (28), expõe mais a fragilidade do governo Donald Trump do que a força de Washington. Derrotado nas eleições legislativas e desgastado pela...",
+      "url": "https://www.brasildefato.com.br/2026/12/28/ataque-dos-eua-a-cuba-testa-reacao-do-mundo-a-nova-agressao-de-trump-na-america-latina-avaliam-analistas/",
+      "imagem": "",
+      "data": "Mon, 28 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Só notas de repúdio não resolvem; Cuba precisa de uma ‘solidariedade ativa’, afirma correspondente do BdF em Havana",
+      "resumo": "Após o ataque do governo Donald Trump a Cuba na madrugada desta segunda-feira (28) gerou repercussão internacional. Países como México, Brasil, Africa do Sul e Rússia já manifestaram repúdio à ação militar dos Estados...",
+      "url": "https://www.brasildefato.com.br/2026/12/28/so-notas-de-repudio-nao-resolvem-cuba-precisa-de-uma-solidariedade-ativa-afirma-correspondente-do-bdf-em-havana/",
+      "imagem": "",
+      "data": "Mon, 28 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Correa, Evo, Boric e Petro, ex-presidentes condenam ataque dos EUA contra Cuba: ‘Agressores devem ser julgados’",
+      "resumo": "Ex-presidentes da América do Sul foram às redes sociais e condenaram os ataques dos EUA contra Cuba, na manhã desta segunda-feira (28). Rafael Correa, Evo Morales, Gabriel Boric e Gustavo Petro, que governavam Equador,...",
+      "url": "https://www.brasildefato.com.br/2026/12/28/correa-evo-boric-e-petro-ex-presidentes-condenam-ataque-dos-eua-contra-cuba-agressores-devem-ser-julgados/",
+      "imagem": "",
+      "data": "Mon, 28 Dec 2026"
+    },
+    {
+      "veiculo": "Jornal A Verdade",
+      "titulo": "EUA bombardeiam Cuba em ataque imperialista",
+      "resumo": "Rafael Freire | REDAÇÃO INTERNACIONAL | O imperialimo estadunidense atacou o território de Cuba na madrugada desta segunda-feira (28/12), 03h10, no horário local (04h10, no horário de Brasília). O Governo Cubano...",
+      "url": "https://averdade.org.br/2026/12/eua-bombardeiam-cuba-em-ataque-imperialista/",
+      "imagem": "",
+      "data": "Mon, 28 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
@@ -58,14 +106,6 @@
       "url": "https://averdade.org.br/2026/12/cuba-desenvolve-medicacao-alzheimer/",
       "imagem": "",
       "data": "Sat, 26 Dec 2026"
-    },
-    {
-      "veiculo": "Jornal A Verdade",
-      "titulo": "Metrô do Recife gasta R$ 16,4 milhões com vigilância armada",
-      "resumo": "Metrô do Recife terá vigilantes armados em todas as estações. Contrato emergencial de 180 dias entrega a segurança a uma empresa privada, enquanto passageiros enfrentam descarrilamentos e falta de trens e o governo...",
-      "url": "https://averdade.org.br/2026/12/metro-do-recife-gasta-r-164-milhoes-com-vigilancia-armada/",
-      "imagem": "",
-      "data": "Fri, 25 Dec 2026"
     }
   ]
 }
