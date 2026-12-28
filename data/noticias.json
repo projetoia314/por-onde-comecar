@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "27/12/2026 21:48 UTC",
+  "atualizado_em": "28/12/2026 04:20 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,28 +11,28 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Projeto de juízes usa teatro em escolas e gera prisão por abuso sexual em São Paulo",
-      "resumo": "Por Bárbara Sá Ao ver no palco da escola atores representando crianças vítimas de abuso sexual em uma apresentação do projeto Eu Tenho Voz, uma aluna de dez anos decidiu pedir ajuda. A criança contou à equipe, ao fim da...",
-      "url": "https://iclnoticias.com.br/projeto-juizes-teatro-escolas-abuso-sexual/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/17970184236b1c53375c20f_1797018423_3x2_lg-1.webp",
-      "data": "Sun, 27 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "O que é estresse térmico, causado por temperaturas extremas",
-      "resumo": "A onda de calor que atinge diversos estados do Brasil acende o alerta para os riscos do estresse térmico, uma condição ainda pouco conhecida que pode trazer consequências graves para a saúde. O estresse térmico ocorre...",
-      "url": "https://www.brasildefato.com.br/2026/12/27/o-que-e-estresse-termico-causado-por-temperaturas-extremas/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/10000175890-a6cc4b31.webp",
+      "titulo": "Pacto entre Brasil e Rússia sobre prisioneiros ignorou EUA e serve de recado",
+      "resumo": "O pacto entre os governos do Brasil e da Rússia para a troca de prisioneiros manda um recado direto aos EUA de que os assuntos domésticos do país serão tratados em total autonomia. Neste domingo, o Itamaraty confirmou...",
+      "url": "https://iclnoticias.com.br/pacto-entre-brasil-e-russia-sobre-prisioneiros-ignorou-eua-e-serve-de-recado/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/01/54508138565_304353e48c_o.webp",
       "data": "Sun, 27 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "Pacto entre Brasil e Rússia sobre prisioneiros ignorou EUA e serve de recado",
+      "resumo": "O pacto entre os governos do Brasil e da Rússia para a troca de prisioneiros manda um recado direto aos EUA de que os assuntos domésticos do país serão tratados em total autonomia. Neste domingo, o Itamaraty confirmou...",
+      "url": "https://iclnoticias.com.br/pacto-entre-brasil-e-russia-sobre-prisioneiros-ignorou-eua-e-serve-de-recado/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/01/54508138565_304353e48c_o.webp",
+      "data": "Sun, 27 Dec 2026"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "Projeto de juízes usa teatro em escolas e gera prisão por abuso sexual em São Paulo",
       "resumo": "Por Bárbara Sá Ao ver no palco da escola atores representando crianças vítimas de abuso sexual em uma apresentação do projeto Eu Tenho Voz, uma aluna de dez anos decidiu pedir ajuda. A criança contou à equipe, ao fim da...",
       "url": "https://iclnoticias.com.br/projeto-juizes-teatro-escolas-abuso-sexual/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/17970184236b1c53375c20f_1797018423_3x2_lg-1.webp",
+      "imagem": "",
       "data": "Sun, 27 Dec 2026"
     },
     {
@@ -48,46 +48,6 @@
       "titulo": "A economia brasileira e o que a Folha escolhe ignorar",
       "resumo": "Por Edinho Silva* A Folha de S.Paulo deveria dedicar à concentração de renda e à desigualdade social, que historicamente assolam o Brasil, a mesma atenção e a mesma indignação que dedica aos gastos públicos. Em seu...",
       "url": "https://iclnoticias.com.br/a-economia-brasileira-e-o-que-a-folha-escolhe-ignorar/",
-      "imagem": "",
-      "data": "Sun, 27 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Carlos Bolsonaro e Silas Malafaia trocam críticas por visita a Jair depois de racha na direita",
-      "resumo": "Por Ana Gabriela Oliveira Lima (Folhapress) – O senador eleito por Santa Catarina Carlos Bolsonaro (PL) e Silas Malafaia, pastor da Assembleia de Deus Vitória em Cristo, trocaram neste sábado (26) críticas nas redes...",
-      "url": "https://iclnoticias.com.br/carlos-bolsonaro-e-silas-malafaia-trocam-criticas-por-visita-a-jair-depois-de-racha-na-direita/",
-      "imagem": "",
-      "data": "Sun, 27 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "O que é estresse térmico, causado por temperaturas extremas",
-      "resumo": "A onda de calor que atinge diversos estados do Brasil acende o alerta para os riscos do estresse térmico, uma condição ainda pouco conhecida que pode trazer consequências graves para a saúde. O estresse térmico ocorre...",
-      "url": "https://www.brasildefato.com.br/2026/12/27/o-que-e-estresse-termico-causado-por-temperaturas-extremas/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/10000175890-a6cc4b31.webp",
-      "data": "Sun, 27 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Comunidade de países do Caribe propõe mediar diálogo entre Cuba e Estados Unidos",
-      "resumo": "A Comunidade do Caribe (Caricom) se ofereceu para mediar um diálogo entre os governos de Cuba e dos Estados Unidos diante do aumento das ameaças de uma ação militar estadunidense contra a ilha. Em declaração divulgada...",
-      "url": "https://www.brasildefato.com.br/2026/12/27/comunidade-de-paises-do-caribe-propoe-mediar-dialogo-entre-cuba-e-estados-unidos/",
-      "imagem": "",
-      "data": "Sun, 27 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Inmet estende alerta de calor extremo em 10 estados e Distrito Federal até terça (29)",
-      "resumo": "O Instituto Nacional de Meteorologia (Inmet) prorrogou até as 23h59 de terça-feira (29) o alerta vermelho de grande perigo de calor extremo. O aviso abrange 1.939 municípios de dez estados, além do Distrito Federal, e...",
-      "url": "https://www.brasildefato.com.br/2026/12/27/inmet-estende-alerta-de-calor-extremo-em-10-estados-e-distrito-federal-ate-terca-29/",
-      "imagem": "",
-      "data": "Sun, 27 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
-      "resumo": "Milhares de pessoas atravessam os dias de calor extremo no Rio de Janeiro sem energia elétrica em suas casas. Segundo o painel de ocorrências da concessionária Light, 25.799 unidades consumidoras de energia estavam sem...",
-      "url": "https://www.brasildefato.com.br/2026/12/27/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia/",
       "imagem": "",
       "data": "Sun, 27 Dec 2026"
     },
