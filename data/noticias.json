@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "30/12/2026 13:31 UTC",
+  "atualizado_em": "30/12/2026 23:55 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,61 +11,101 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Onda de calor cresce e 15 estados e Distrito Federal têm alerta máximo nesta quarta (30)",
-      "resumo": "(Folhapress) – A onda de calor que atinge boa parte do Brasil deve se intensificar nesta quarta-feira (30), com a ampliação da área sob alerta vermelho do Inmet (Instituto Nacional de Meteorologia), que passa a abranger...",
-      "url": "https://iclnoticias.com.br/onda-de-calor-cresce-e-15-estados-e-df/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/dsc4326.webp",
+      "titulo": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
+      "resumo": "Por Caio Spechoto, Mariana Brasil e Juliana Arreguy (Folhapress) – O governo do presidente Lula (PT) anunciou mais 21 ministros, nesta quarta-feira (30), e concluiu a montagem de seu governo sem conseguir encaixar...",
+      "url": "https://iclnoticias.com.br/lula-anuncia-mais-21-ministros-e-conclui-forma/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/lula-ministros1_mcamgo_abr_221220221818-8.webp",
+      "data": "Wed, 30 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Composição do ministério de Lula 4 indica escolha por conciliação, afirma cientista político",
+      "resumo": "O presidente da República, Luiz Inácio Lula da Silva (PT), já escolheu todos os nomes para compor os ministérios do quarto mandato. O anúncio foi feito nesta quarta-feira (30). Partidos como PP, PSD, MDB, Republicanos e...",
+      "url": "https://www.brasildefato.com.br/2026/12/30/composicao-do-ministerio-de-lula-4-indica-escolha-por-conciliacao-afirma-cientista-politico/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/5571701779924c2ca9bb4o-dc85ea67-scaled.webp",
       "data": "Wed, 30 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Onda de calor cresce e 15 estados e Distrito Federal têm alerta máximo nesta quarta (30)",
-      "resumo": "(Folhapress) – A onda de calor que atinge boa parte do Brasil deve se intensificar nesta quarta-feira (30), com a ampliação da área sob alerta vermelho do Inmet (Instituto Nacional de Meteorologia), que passa a abranger...",
-      "url": "https://iclnoticias.com.br/onda-de-calor-cresce-e-15-estados-e-df/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/dsc4326.webp",
+      "titulo": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
+      "resumo": "Por Caio Spechoto, Mariana Brasil e Juliana Arreguy (Folhapress) – O governo do presidente Lula (PT) anunciou mais 21 ministros, nesta quarta-feira (30), e concluiu a montagem de seu governo sem conseguir encaixar...",
+      "url": "https://iclnoticias.com.br/lula-anuncia-mais-21-ministros-e-conclui-forma/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/lula-ministros1_mcamgo_abr_221220221818-8.webp",
       "data": "Wed, 30 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Corpo de Diógenes, goleiro do Santos, é encontrado em Búzios",
-      "resumo": "(Folhapress) – O corpo do goleiro Diógenes Vinicius da Silva, 25, do Santos, foi encontrado na manhã desta quarta-feira (30) em Armação dos Búzios, na Região dos Lagos do Rio. A identidade foi confirmada pelo delegado...",
-      "url": "https://iclnoticias.com.br/corpo-de-diogenes-goleiro-do-santos-e-encontrado-em-buzios/",
+      "titulo": "Polícia ouve testemunhas em Búzios (RJ) e diz que nenhum passageiro usava colete no momento do acidente",
+      "resumo": "Por Catarina Scortecci (Folhapress) – A Polícia Civil do Rio de Janeiro afirmou que os passageiros da embarcação envolvida no acidente desta terça-feira (29) que deixou quatro pessoas mortas em Armação dos Búzios não...",
+      "url": "https://iclnoticias.com.br/policia-ouve-testemunhas-em-buzios-rj/",
       "imagem": "",
       "data": "Wed, 30 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Governo dos EUA emite alerta de segurança para o Réveillon de Copacabana",
-      "resumo": "O governo dos Estados Unidos emitiu um alerta de segurança direcionado aos cidadãos americanos que pretendem participar das comemorações do Réveillon no Rio de Janeiro, principalmente na Praia de Copacabana. O...",
-      "url": "https://iclnoticias.com.br/governo-eua-emite-alerta-de-seguranca-reveillon/",
+      "titulo": "Sabesp e governo Tarcísio sabiam de risco de desabastecimento em cidades da Grande SP",
+      "resumo": "Por Cleber Lourenço A Sabesp e o governo de Tarcísio de Freitas (Republicanos) foram alertados pela Prefeitura de Cotia sobre o risco de desabastecimento de água em municípios da Grande São Paulo semanas antes do...",
+      "url": "https://iclnoticias.com.br/sabesp-e-governo-tarcisio-sabiam-de/",
       "imagem": "",
       "data": "Wed, 30 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Fumaça das queimadas provoca mais de 1,2 mil atendimentos médicos em Santarém, no Pará",
-      "resumo": "A fumaça provocada pelas queimadas que atingem o oeste do Pará tem causado impactos significativos à saúde da população de Santarém. Até 27 de dezembro de 2026, o município contabilizou 1.213 atendimentos médicos...",
-      "url": "https://iclnoticias.com.br/fumaca-das-queimadas-provoca-mais-de-12-mil-atendimentos-medicos-em-santarem-no-para/",
+      "titulo": "Ex-diretor da PRF Silvinei Vasques tem aposentadoria de R$ 23 mil cassada por ordem de Moraes",
+      "resumo": "(Folhapress) – O Ministério da Segurança Pública determinou hoje (30) a cassação da aposentadoria do ex-diretor-geral da PRF (Polícia Rodoviária Federal) Silvinei Vasques, condenado por atuar na trama golpista em favor...",
+      "url": "https://iclnoticias.com.br/ex-diretor-da-prf-silvinei-vasques-tem/",
+      "imagem": "",
+      "data": "Wed, 30 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Composição do ministério de Lula 4 indica escolha por conciliação, afirma cientista político",
+      "resumo": "O presidente da República, Luiz Inácio Lula da Silva (PT), já escolheu todos os nomes para compor os ministérios do quarto mandato. O anúncio foi feito nesta quarta-feira (30). Partidos como PP, PSD, MDB, Republicanos e...",
+      "url": "https://www.brasildefato.com.br/2026/12/30/composicao-do-ministerio-de-lula-4-indica-escolha-por-conciliacao-afirma-cientista-politico/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/5571701779924c2ca9bb4o-dc85ea67-scaled.webp",
+      "data": "Wed, 30 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Lula fecha equipe ministerial para novo governo; confira todos os nomes",
+      "resumo": "O presidente da República, Luiz Inácio Lula da Silva (PT) finalizou as negociações e fechou os nomes de todos os ministros e ministras que vão compor o primeiro escalão do quarto mandato à frente do governo federal. A...",
+      "url": "https://www.brasildefato.com.br/2026/12/30/lula-fecha-equipe-ministerial-para-novo-governo-confira-todos-os-nomes/",
+      "imagem": "",
+      "data": "Wed, 30 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Putin critica ações dos EUA contra Cuba em ligação com Trump",
+      "resumo": "O presidente dos Estados Unidos, Donald Trump, conversou por telefone nesta quarta-feira (30) com o presidente russo, Vladimir Putin. A situação de Cuba esteve entre os assuntos discutidos, em meio ao agravamento das...",
+      "url": "https://www.brasildefato.com.br/2026/12/30/putin-critica-acoes-dos-eua-contra-cuba-em-ligacao-com-trump/",
+      "imagem": "",
+      "data": "Wed, 30 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Díaz-Canel volta a condenar ataque dos EUA e afirma que Cuba ‘não se ajoelhará’",
+      "resumo": "Na rádio cubana, líder da ilha responde às ameaças de Washington e convoca solidariedade internacional Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/30/diaz-canel-volta-a-condenar-ataque-dos-eua-e-afirma-que-cuba-nao-se-ajoelhara/",
       "imagem": "",
       "data": "Wed, 30 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
-      "titulo": "Crise na saúde de Alagoas: hospitais enfrentam acúmulo de lixo hospitalar",
-      "resumo": "Falta de repasses para saúde do Estado suspende coleta de lixo hospitalar em Alagoas e expõe unidades como o Hospital do Idoso a risco sanitário. Redação Alagoas SAÚDE – A crise administrativa e financeira que assola a...",
-      "url": "https://averdade.org.br/2026/12/crise-na-saude-de-alagoas-hospitais-enfrentam-acumulo-de-lixo-hospitalar/",
+      "titulo": "Solidariedade com Cuba e seu povo!",
+      "resumo": "Não à agressão militar do imperialismo estadunidense! Expressamos nosso total rechaço ao ataque militar perpetrado pelo imperialismo estadunidense contra Cuba na madrugada do dia 28 de dezembro de 2026. Ao mesmo tempo,...",
+      "url": "https://averdade.org.br/2026/12/solidariedade-com-cuba-e-seu-povo/",
       "imagem": "",
-      "data": "Tue, 29 Dec 2026"
+      "data": "Wed, 30 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
-      "titulo": "Operários da Brasforma denúnciam demissões em massa",
-      "resumo": "As denúncias foram colhidas na porta da fábrica após meses de constância das equipes do Movimento Luta de Classes (MLC) e da Unidade Popular pelo Socialismo (UP) que, desde antes do período eleitoral tem dialogado com a...",
-      "url": "https://averdade.org.br/2026/12/operarios-da-brasforma-denunciam-demissoes-em-massa/",
+      "titulo": "Queimadas na Amazônia: Santarém enfrenta poluição extrema do ar",
+      "resumo": "Com partículas finas em concentração extrema, Santarém enfrenta uma crise que ultrapassa o céu encoberto pela fumaça. Por trás dos incêndios que avançam sobre a floresta Amazônica. Os dados apontam para uma rede de...",
+      "url": "https://averdade.org.br/2026/12/queimadas-na-amazonia-santarem-enfrenta-poluicao-extrema-do-ar/",
       "imagem": "",
-      "data": "Tue, 29 Dec 2026"
+      "data": "Wed, 30 Dec 2026"
     }
   ]
 }
