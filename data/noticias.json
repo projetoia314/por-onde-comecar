@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "30/12/2026 04:38 UTC",
+  "atualizado_em": "30/12/2026 13:31 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,85 +11,45 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Nunes autoriza R$ 1,4 bilhão a consórcio que vai implantar bonde no centro de SP sem licitação",
-      "resumo": "Por Fábio Pescarini (Folhapress) – A gestão do prefeito Ricardo Nunes (MDB) autorizou o empenho de R$ 1,4 bilhão em favor do Consórcio Transvida, responsável pela operação de linhas de ônibus e trólebus na região...",
-      "url": "https://iclnoticias.com.br/nunes-autoriza-1-4-bilhao-a-consorcio-que-vai/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/11/20260105_REUNIAO_FELICIO_RAMUTH_0077_JFD-2048x1307-1-scaled.webp",
-      "data": "Wed, 30 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Trump abre reunião do Escudo das Américas repetindo falsas acusações contra Cuba",
-      "resumo": "O presidente dos Estados Unidos, Donald Trump, abriu a reunião do Escudo das Américas repetindo falsas acusações sobre Cuba, nesta terça-feira (29), em Mar-A-Lago, resort pessoal dele. O estadunidense espera obter...",
-      "url": "https://www.brasildefato.com.br/2026/12/29/trump-abre-reuniao-do-escudo-das-americas-repetindo-falsas-acusacoes-contra-cuba/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-07-at-16.34.13.webp",
+      "titulo": "Onda de calor cresce e 15 estados e Distrito Federal têm alerta máximo nesta quarta (30)",
+      "resumo": "(Folhapress) – A onda de calor que atinge boa parte do Brasil deve se intensificar nesta quarta-feira (30), com a ampliação da área sob alerta vermelho do Inmet (Instituto Nacional de Meteorologia), que passa a abranger...",
+      "url": "https://iclnoticias.com.br/onda-de-calor-cresce-e-15-estados-e-df/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/dsc4326.webp",
       "data": "Wed, 30 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Nunes autoriza R$ 1,4 bilhão a consórcio que vai implantar bonde no centro de SP sem licitação",
-      "resumo": "Por Fábio Pescarini (Folhapress) – A gestão do prefeito Ricardo Nunes (MDB) autorizou o empenho de R$ 1,4 bilhão em favor do Consórcio Transvida, responsável pela operação de linhas de ônibus e trólebus na região...",
-      "url": "https://iclnoticias.com.br/nunes-autoriza-1-4-bilhao-a-consorcio-que-vai/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/11/20260105_REUNIAO_FELICIO_RAMUTH_0077_JFD-2048x1307-1-scaled.webp",
+      "titulo": "Onda de calor cresce e 15 estados e Distrito Federal têm alerta máximo nesta quarta (30)",
+      "resumo": "(Folhapress) – A onda de calor que atinge boa parte do Brasil deve se intensificar nesta quarta-feira (30), com a ampliação da área sob alerta vermelho do Inmet (Instituto Nacional de Meteorologia), que passa a abranger...",
+      "url": "https://iclnoticias.com.br/onda-de-calor-cresce-e-15-estados-e-df/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/dsc4326.webp",
       "data": "Wed, 30 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Bráulio Borges desiste de ocupar cargo na equipe de Trabuco na Fazenda",
-      "resumo": "Por Idiana Tomazelli (Folhapress) – O economista Bráulio Borges desistiu de ocupar o cargo de secretário-adjunto de Política Econômica do Ministério da Fazenda, para o qual havia sido indicado na equipe do chefe da...",
-      "url": "https://iclnoticias.com.br/braulio-borges-desiste-ocupar-cargo-fazenda/",
-      "imagem": "",
-      "data": "Wed, 30 Dec 2026"
-    },
-    {
-      "veiculo": "ICL Notícias",
-      "titulo": "Goleiro do Santos está desaparecido após acidente com lanchas em Búzios (RJ)",
-      "resumo": "Por Nicola Pamplona (Folhapress) – Três pessoas morreram nesta terça-feira (29) em um acidente envolvendo lanchas na praia dos Ossos, em Búzios, no litoral do Rio de Janeiro, segundo a Polícia Civil do estado. As...",
-      "url": "https://iclnoticias.com.br/goleiro-santos-desaparecido-buzios-rj/",
+      "titulo": "Corpo de Diógenes, goleiro do Santos, é encontrado em Búzios",
+      "resumo": "(Folhapress) – O corpo do goleiro Diógenes Vinicius da Silva, 25, do Santos, foi encontrado na manhã desta quarta-feira (30) em Armação dos Búzios, na Região dos Lagos do Rio. A identidade foi confirmada pelo delegado...",
+      "url": "https://iclnoticias.com.br/corpo-de-diogenes-goleiro-do-santos-e-encontrado-em-buzios/",
       "imagem": "",
       "data": "Wed, 30 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Lula telefona a presidente de Cuba e manifesta solidariedade após ataque dos EUA",
-      "resumo": "O presidente Luiz Inácio Lula da Silva telefonou nesta segunda-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para manifestar solidariedade ao povo cubano após o recente ataque perpetrado pelos Estados Unidos....",
-      "url": "https://iclnoticias.com.br/lula-telefona-a-presidente-de-cuba-e-manifesta-solidariedade-apos-ataque-dos-eua/",
+      "titulo": "Governo dos EUA emite alerta de segurança para o Réveillon de Copacabana",
+      "resumo": "O governo dos Estados Unidos emitiu um alerta de segurança direcionado aos cidadãos americanos que pretendem participar das comemorações do Réveillon no Rio de Janeiro, principalmente na Praia de Copacabana. O...",
+      "url": "https://iclnoticias.com.br/governo-eua-emite-alerta-de-seguranca-reveillon/",
       "imagem": "",
       "data": "Wed, 30 Dec 2026"
     },
     {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Trump abre reunião do Escudo das Américas repetindo falsas acusações contra Cuba",
-      "resumo": "O presidente dos Estados Unidos, Donald Trump, abriu a reunião do Escudo das Américas repetindo falsas acusações sobre Cuba, nesta terça-feira (29), em Mar-A-Lago, resort pessoal dele. O estadunidense espera obter...",
-      "url": "https://www.brasildefato.com.br/2026/12/29/trump-abre-reuniao-do-escudo-das-americas-repetindo-falsas-acusacoes-contra-cuba/",
-      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-07-at-16.34.13.webp",
-      "data": "Wed, 30 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Lula expressa solidariedade em telefonema ao presidente de Cuba",
-      "resumo": "O presidente Luiz Inácio Lula da Silva ligou nesta terça-feira (29) para o presidente cubano, Miguel Díaz-Canel, e expressou solidariedade ao país caribenho após o ataque dos Estados Unidos. Na ligação, Lula “criticou a...",
-      "url": "https://www.brasildefato.com.br/2026/12/29/lula-expressa-solidariedade-em-telefonema-ao-presidente-de-cuba/",
+      "veiculo": "ICL Notícias",
+      "titulo": "Fumaça das queimadas provoca mais de 1,2 mil atendimentos médicos em Santarém, no Pará",
+      "resumo": "A fumaça provocada pelas queimadas que atingem o oeste do Pará tem causado impactos significativos à saúde da população de Santarém. Até 27 de dezembro de 2026, o município contabilizou 1.213 atendimentos médicos...",
+      "url": "https://iclnoticias.com.br/fumaca-das-queimadas-provoca-mais-de-12-mil-atendimentos-medicos-em-santarem-no-para/",
       "imagem": "",
       "data": "Wed, 30 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Brasil aciona Lei de Reciprocidade contra a União Europeia",
-      "resumo": "O governo do presidente Luiz Inácio Lula da Silva (PT) informou, nesta terça-feira (29), que acionou a Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em reação às restrições impostas pela...",
-      "url": "https://www.brasildefato.com.br/2026/12/29/brasil-aciona-lei-de-reciprocidade-contra-a-uniao-europeia/",
-      "imagem": "",
-      "data": "Wed, 30 Dec 2026"
-    },
-    {
-      "veiculo": "Brasil de Fato",
-      "titulo": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté",
-      "resumo": "Uma decisão liminar da Justiça paulista obrigou a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) a restabelecer, em até 24 horas, o fornecimento regular e contínuo de água encanada em todos os bairros de...",
-      "url": "https://www.brasildefato.com.br/2026/12/29/justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate/",
-      "imagem": "",
-      "data": "Tue, 29 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
