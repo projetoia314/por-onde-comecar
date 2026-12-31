@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "31/12/2026 04:44 UTC",
+  "atualizado_em": "31/12/2026 13:47 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,45 +11,85 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
-      "resumo": "Por Caio Spechoto, Mariana Brasil e Juliana Arreguy (Folhapress) – O governo do presidente Lula (PT) anunciou mais 21 ministros, nesta quarta-feira (30), e concluiu a montagem de seu governo sem conseguir encaixar...",
-      "url": "https://iclnoticias.com.br/lula-anuncia-mais-21-ministros-e-conclui-forma/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/lula-ministros1_mcamgo_abr_221220221818-8.webp",
-      "data": "Wed, 30 Dec 2026"
+      "titulo": "‘Não pulamos, fomos arremessados’: viúva de goleiro Diógenes relata acidente de lancha em Búzios",
+      "resumo": "A viúva do goleiro Diógenes, do Santos Futebol Clube, Maria Clara Coutinho, divulgou um relato sobre o acidente de lancha ocorrido em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro. Na publicação, ela...",
+      "url": "https://iclnoticias.com.br/nao-pulamos-fomos-arremessados-viuva-de-goleiro-diogenes-relata-acidente-de-lancha-em-buzios/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/朋友你好-2026-12-30T052505.801.webp",
+      "data": "Thu, 31 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Réveillon 2027 no Brasil: veja a programação gratuita nas capitais",
+      "resumo": "A Virada de Ano em várias partes do Brasil vai contar com uma extensa programação gratuita, com shows variados e a tradicional queima de fogos. No Rio de Janeiro, o maior e mais famoso réveillon do país terá mais de 70...",
+      "url": "https://www.brasildefato.com.br/2026/12/31/reveillon-2027-no-brasil-veja-a-programacao-gratuita-nas-capitais/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/reveillon2025-f89d568d.webp",
+      "data": "Thu, 31 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
-      "resumo": "Por Caio Spechoto, Mariana Brasil e Juliana Arreguy (Folhapress) – O governo do presidente Lula (PT) anunciou mais 21 ministros, nesta quarta-feira (30), e concluiu a montagem de seu governo sem conseguir encaixar...",
-      "url": "https://iclnoticias.com.br/lula-anuncia-mais-21-ministros-e-conclui-forma/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/lula-ministros1_mcamgo_abr_221220221818-8.webp",
-      "data": "Wed, 30 Dec 2026"
+      "titulo": "‘Não pulamos, fomos arremessados’: viúva de goleiro Diógenes relata acidente de lancha em Búzios",
+      "resumo": "A viúva do goleiro Diógenes, do Santos Futebol Clube, Maria Clara Coutinho, divulgou um relato sobre o acidente de lancha ocorrido em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro. Na publicação, ela...",
+      "url": "https://iclnoticias.com.br/nao-pulamos-fomos-arremessados-viuva-de-goleiro-diogenes-relata-acidente-de-lancha-em-buzios/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/朋友你好-2026-12-30T052505.801.webp",
+      "data": "Thu, 31 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Polícia ouve testemunhas em Búzios (RJ) e diz que nenhum passageiro usava colete no momento do acidente",
-      "resumo": "Por Catarina Scortecci (Folhapress) – A Polícia Civil do Rio de Janeiro afirmou que os passageiros da embarcação envolvida no acidente desta terça-feira (29) que deixou quatro pessoas mortas em Armação dos Búzios não...",
-      "url": "https://iclnoticias.com.br/policia-ouve-testemunhas-em-buzios-rj/",
+      "titulo": "Quenianos vencem a São Silvestre 2026; Núbia Oliveira garante o Brasil no pódio",
+      "resumo": "A 101ª edição da Corrida Internacional de São Silvestre, realizada na manhã desta quinta-feira (31), em São Paulo, foi marcada pelo domínio dos atletas quenianos. Sheila Chepkirui venceu a disputa feminina, enquanto...",
+      "url": "https://iclnoticias.com.br/quenianos-vencem-a-sao-silvestre-2026/",
       "imagem": "",
-      "data": "Wed, 30 Dec 2026"
+      "data": "Thu, 31 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Sabesp e governo Tarcísio sabiam de risco de desabastecimento em cidades da Grande SP",
-      "resumo": "Por Cleber Lourenço A Sabesp e o governo de Tarcísio de Freitas (Republicanos) foram alertados pela Prefeitura de Cotia sobre o risco de desabastecimento de água em municípios da Grande São Paulo semanas antes do...",
-      "url": "https://iclnoticias.com.br/sabesp-e-governo-tarcisio-sabiam-de/",
+      "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro com custo de R$ 1,8 bi",
+      "resumo": "Por Adriana Fernandes (Folhapress) – O governo federal prorrogou até 31 de janeiro de 2027 a desoneração dos tributos federais sobre a gasolina, mas reduziu o benefício. O desconto cai de R$ 0,89 para R$ 0,79 por litro...",
+      "url": "https://iclnoticias.com.br/economia/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi/",
       "imagem": "",
-      "data": "Wed, 30 Dec 2026"
+      "data": "Thu, 31 Dec 2026"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Ex-diretor da PRF Silvinei Vasques tem aposentadoria de R$ 23 mil cassada por ordem de Moraes",
-      "resumo": "(Folhapress) – O Ministério da Segurança Pública determinou hoje (30) a cassação da aposentadoria do ex-diretor-geral da PRF (Polícia Rodoviária Federal) Silvinei Vasques, condenado por atuar na trama golpista em favor...",
-      "url": "https://iclnoticias.com.br/ex-diretor-da-prf-silvinei-vasques-tem/",
+      "titulo": "Decisão de Moraes sobre Bolsonaro é coerente com posições anteriores, dizem especialistas",
+      "resumo": "Por Flávio Ferreira (Folhapress) – A decisão do ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes, relator da trama golpista, de manter nesta quarta-feira (30) a pena do ex-presidente Jair Bolsonaro,...",
+      "url": "https://iclnoticias.com.br/decisao-de-moraes-sobre-bolsonaro-e-coerente/",
       "imagem": "",
-      "data": "Wed, 30 Dec 2026"
+      "data": "Thu, 31 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Réveillon 2027 no Brasil: veja a programação gratuita nas capitais",
+      "resumo": "A Virada de Ano em várias partes do Brasil vai contar com uma extensa programação gratuita, com shows variados e a tradicional queima de fogos. No Rio de Janeiro, o maior e mais famoso réveillon do país terá mais de 70...",
+      "url": "https://www.brasildefato.com.br/2026/12/31/reveillon-2027-no-brasil-veja-a-programacao-gratuita-nas-capitais/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/reveillon2025-f89d568d.webp",
+      "data": "Thu, 31 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Virada do ano terá calor e risco de chuva em 17 capitais; veja a previsão do tempo para a chegada de 2027",
+      "resumo": "A virada de 2026 para 2027 será de calor em grande parte do Brasil, com possibilidade de chuva em 17 capitais, segundo o Instituto Nacional de Meteorologia (Inmet). À meia-noite desta quinta-feira (31), as temperaturas...",
+      "url": "https://www.brasildefato.com.br/2026/12/31/virada-do-ano-tera-calor-e-risco-de-chuva-em-17-capitais-veja-a-previsao-do-tempo-para-a-chegada-de-2027/",
+      "imagem": "",
+      "data": "Thu, 31 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Núbia de Oliveira chega em terceiro e garante o Brasil no pódio da São Silvestre; Quênia vence no feminino e no masculino",
+      "resumo": "A brasileira Núbia de Oliveira conquistou o terceiro lugar da Corrida Internacional de São Silvestre pelo terceiro ano consecutivo, nesta quinta-feira (31), em São Paulo (SP). Os quenianos Sheila Chepkirui e Samwel...",
+      "url": "https://www.brasildefato.com.br/2026/12/31/nubia-de-oliveira-chega-em-terceiro-e-garante-o-brasil-no-podio-da-sao-silvestre-quenia-vence-no-feminino-e-no-masculino/",
+      "imagem": "",
+      "data": "Thu, 31 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Vai participar da posse do presidente Lula? Veja horários, como chegar e itens proibidos",
+      "resumo": "Quem vai acompanhar a posse do presidente Luiz Inácio Lula da Silva (PT), na próxima terça-feira (5), em Brasília (DF), deve chegar cedo, dar preferência ao transporte público e ficar atento à lista de itens proibidos....",
+      "url": "https://www.brasildefato.com.br/2026/12/31/vai-participar-da-posse-do-presidente-lula-veja-horarios-como-chegar-e-itens-proibidos/",
+      "imagem": "",
+      "data": "Thu, 31 Dec 2026"
     },
     {
       "veiculo": "Jornal A Verdade",
