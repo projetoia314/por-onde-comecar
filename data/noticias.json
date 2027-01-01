@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "31/12/2026 23:03 UTC",
+  "atualizado_em": "01/01/2027 04:59 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,20 +11,36 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Canjira de ano novo",
-      "resumo": "Desejo a cerveja gelada o fígado em ordem o coração nos conformes os amigos presentes a bola na rede a mão na roda Pixinguinha na vitrola Exu centroavante Ogum de ronda Xangô no apito o camarão no prato o moleque na...",
-      "url": "https://iclnoticias.com.br/canjira-de-ano-novo/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/rj_secom_abr_010120192470.webp",
+      "titulo": "RECEITA DE ANO NOVO",
+      "resumo": "RECEITA DE ANO NOVO (Carlos Drummond de Andrade) Para você ganhar belíssimo Ano Novo cor do arco-íris, ou da cor da sua paz, Ano Novo sem comparação com todo o tempo já vivido (mal vivido talvez ou sem sentido) para...",
+      "url": "https://iclnoticias.com.br/receita-de-ano-novo-2/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2027/01/55737852604_633d1d1250_k-scaled.webp",
+      "data": "Fri, 01 Jan 2027"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Relatório da CIA contradiz argumentos de Trump para justificar ataque contra Cuba",
+      "resumo": "Avaliação da CIA aponta que drones cubanos não ameaçam os EUA, contrariando justificativa de Washington para o ataque Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/31/relatorio-da-cia-contradiz-argumentos-de-trump-para-justificar-ataque-contra-cuba/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/afp20261229e3lb7uav1midrescubausconflictattackaftermath-5894742c.webp",
       "data": "Thu, 31 Dec 2026"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
+      "titulo": "RECEITA DE ANO NOVO",
+      "resumo": "RECEITA DE ANO NOVO (Carlos Drummond de Andrade) Para você ganhar belíssimo Ano Novo cor do arco-íris, ou da cor da sua paz, Ano Novo sem comparação com todo o tempo já vivido (mal vivido talvez ou sem sentido) para...",
+      "url": "https://iclnoticias.com.br/receita-de-ano-novo-2/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2027/01/55737852604_633d1d1250_k-scaled.webp",
+      "data": "Fri, 01 Jan 2027"
+    },
+    {
+      "veiculo": "ICL Notícias",
       "titulo": "Canjira de ano novo",
       "resumo": "Desejo a cerveja gelada o fígado em ordem o coração nos conformes os amigos presentes a bola na rede a mão na roda Pixinguinha na vitrola Exu centroavante Ogum de ronda Xangô no apito o camarão no prato o moleque na...",
       "url": "https://iclnoticias.com.br/canjira-de-ano-novo/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2026/12/rj_secom_abr_010120192470.webp",
+      "imagem": "",
       "data": "Thu, 31 Dec 2026"
     },
     {
@@ -44,10 +60,34 @@
       "data": "Thu, 31 Dec 2026"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "Jorge Viana diz que não vai retroceder política ambiental após críticas a Lula por dispensar Marina",
-      "resumo": "Por Mariana Brasil (Folhapress) – Após reações negativas à decisão do presidente Luiz Inácio Lula da Silva (PT) de não reconduzir Marina Silva à chefia do Ministério do Meio Ambiente no próximo mandato, o futuro chefe...",
-      "url": "https://iclnoticias.com.br/jorge-viana-diz-que-nao-vai-retroceder-politica/",
+      "veiculo": "Brasil de Fato",
+      "titulo": "Relatório da CIA contradiz argumentos de Trump para justificar ataque contra Cuba",
+      "resumo": "Avaliação da CIA aponta que drones cubanos não ameaçam os EUA, contrariando justificativa de Washington para o ataque Fonte",
+      "url": "https://www.brasildefato.com.br/2026/12/31/relatorio-da-cia-contradiz-argumentos-de-trump-para-justificar-ataque-contra-cuba/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/afp20261229e3lb7uav1midrescubausconflictattackaftermath-5894742c.webp",
+      "data": "Thu, 31 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Governo anuncia R$ 100 milhões para combate a queimadas no Pará",
+      "resumo": "O governo federal anunciou nesta quinta-feira (31) a liberação de mais R$ 100 milhões e a ampliação do efetivo de brigadistas com o objetivo de reforçar o combate aos incêndios florestais registrados no Pará. O anúncio...",
+      "url": "https://www.brasildefato.com.br/2026/12/31/governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para/",
+      "imagem": "",
+      "data": "Thu, 31 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+      "resumo": "O governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina. De acordo com decreto publicado no Diário Oficial da União, o desconto teve redução de R$ 0,10 por litro. O abatimento, que...",
+      "url": "https://www.brasildefato.com.br/2026/12/31/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor/",
+      "imagem": "",
+      "data": "Thu, 31 Dec 2026"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Lula amplia alianças, mira inovação nas pautas e deve buscar agilidade no governo, apontam analistas",
+      "resumo": "O presidente Lula da Silva anunciou nesta quarta-feira (30) os últimos ministros do quarto mandato. Foram confirmados os nomes que vão comandar áreas como Meio Ambiente, Justiça e Ciência e Tecnologia. Com a finalização...",
+      "url": "https://www.brasildefato.com.br/2026/12/31/lula-amplia-aliancas-mira-inovacao-nas-pautas-e-deve-buscar-agilidade-no-governo-apontam-analistas/",
       "imagem": "",
       "data": "Thu, 31 Dec 2026"
     },
