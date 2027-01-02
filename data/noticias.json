@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "01/01/2027 23:09 UTC",
+  "atualizado_em": "02/01/2027 04:31 UTC",
   "capa_averdade": {
     "titulo": "Jornal A Verdade — Edição nº 346",
     "edicao": "Edição nº 346",
@@ -11,43 +11,83 @@
   "destaques_ao_vivo": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Light corta energia em Copacabana e Rio chega a 38,8 mil clientes sem luz",
-      "resumo": "A concessionária Light interrompeu o fornecimento de energia elétrica em trechos de Copacabana, na Zona Sul do Rio de Janeiro, na manhã desta sexta-feira (1º), poucas horas após as comemorações de réveillon que reuniram...",
-      "url": "https://iclnoticias.com.br/light-corta-energia-em-copacabana-e-rio-chega-a/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2027/01/light-6.webp",
+      "titulo": "Líder supremo do Irã, Mojtaba Khamenei foi um dos alvos dos ataques, diz CNN",
+      "resumo": "O líder supremo do Irã, Mojtaba Khamenei, está entre os alvos da ofensiva militar conjunta dos Estados Unidos e de Israel contra o país, neste sábado (2), segundo informações divulgadas pela CNN Internacional. A...",
+      "url": "https://iclnoticias.com.br/lider-supremo-do-ira-mojtaba-khamenei-foi-um-dos-alvos-dos-ataques-diz-cnn/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2027/01/IMG_1854.webp",
+      "data": "Sat, 02 Jan 2027"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Mineração, soberania e segurança alimentar: os limites da nova política de minerais críticos do Brasil",
+      "resumo": "Charles Trocate é professor visitante da Universidade Federal da Bahia (Ufba), no Instituto de Geociências, e integrante do Movimento pela Soberania Popular na Mineração (MAM). Em lavra recente, apresentou obras...",
+      "url": "https://www.brasildefato.com.br/2027/01/01/mineracao-soberania-e-seguranca-alimentar-os-limites-da-nova-politica-de-minerais-criticos-do-brasil/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/09/exploracaodemetaiscriticosimpactamcomunidadesemmg02-5f06140d.webp",
       "data": "Fri, 01 Jan 2027"
     }
   ],
   "manchetes": [
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Light corta energia em Copacabana e Rio chega a 38,8 mil clientes sem luz",
-      "resumo": "A concessionária Light interrompeu o fornecimento de energia elétrica em trechos de Copacabana, na Zona Sul do Rio de Janeiro, na manhã desta sexta-feira (1º), poucas horas após as comemorações de réveillon que reuniram...",
-      "url": "https://iclnoticias.com.br/light-corta-energia-em-copacabana-e-rio-chega-a/",
-      "imagem": "https://iclnoticias.com.br/app/uploads/2027/01/light-6.webp",
-      "data": "Fri, 01 Jan 2027"
+      "titulo": "Líder supremo do Irã, Mojtaba Khamenei foi um dos alvos dos ataques, diz CNN",
+      "resumo": "O líder supremo do Irã, Mojtaba Khamenei, está entre os alvos da ofensiva militar conjunta dos Estados Unidos e de Israel contra o país, neste sábado (2), segundo informações divulgadas pela CNN Internacional. A...",
+      "url": "https://iclnoticias.com.br/lider-supremo-do-ira-mojtaba-khamenei-foi-um-dos-alvos-dos-ataques-diz-cnn/",
+      "imagem": "https://iclnoticias.com.br/app/uploads/2027/01/IMG_1854.webp",
+      "data": "Sat, 02 Jan 2027"
     },
     {
       "veiculo": "ICL Notícias",
-      "titulo": "Pix MEI: governo prevê incentivo de até R$ 5 mil para pequenos empreendedores",
-      "resumo": "O governo federal planeja conceder um incentivo financeiro de até R$ 5 mil a microempreendedores individuais (MEIs) a partir de 2027. Batizada de Pix MEI, a iniciativa prevê investimentos de R$ 5 bilhões até 2030, com a...",
-      "url": "https://iclnoticias.com.br/pix-mei-governo-preve-incentivo-de-ate/",
+      "titulo": "Trajetória de queda da população pode começar em 2027 em Alagoas e no Rio Grande do Sul",
+      "resumo": "Por Leonardo Viceli (Folhapress) – Dois estados podem iniciar a trajetória de queda da população já em 2027. São os casos de Alagoas e Rio Grande do Sul, indicam as projeções do IBGE (Instituto Brasileiro de Geografia e...",
+      "url": "https://iclnoticias.com.br/trajetoria-de-queda-da-populacao-pode-comecar-em-2027-em-alagoas-e-no-rio-grande-do-sul/",
+      "imagem": "",
+      "data": "Sat, 02 Jan 2027"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Políticos dos EUA criticam Trump por retomada de ataques ao Irã",
+      "resumo": "A retomada dos ataques de Estados Unidos e Israel contra o Irã provocou reações negativas entre parlamentares norte-americanos de diferentes partidos na noite de sexta-feira (1º). As críticas foram direcionadas ao...",
+      "url": "https://iclnoticias.com.br/politicos-dos-eua-criticam-trump-ataques-ao-ira/",
+      "imagem": "",
+      "data": "Sat, 02 Jan 2027"
+    },
+    {
+      "veiculo": "ICL Notícias",
+      "titulo": "Estados Unidos e Israel fazem novos ataques a cidades iranianas",
+      "resumo": "Uma nova operação militar de Estados Unidos e Israel contra o território iraniano foi registrada na madrugada deste sábado (noite de sexta-feira no Brasil). O presidente norte-americano, Donald Trump, confirmou a...",
+      "url": "https://iclnoticias.com.br/estados-unidos-israel-ataques-cidades-iranianas/",
       "imagem": "",
       "data": "Fri, 01 Jan 2027"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
-      "resumo": "Por Ana Cristina Campos – Agência Brasil A previsão do Instituto Nacional de Meteorologia (Inmet) para janeiro de 2027 indica chuvas acima da média na região Nordeste, em áreas do Sudeste e nos estados de Tocantins,...",
-      "url": "https://iclnoticias.com.br/janeiro-tera-chuvas-acima-da-media-e-em/",
+      "veiculo": "Brasil de Fato",
+      "titulo": "Mineração, soberania e segurança alimentar: os limites da nova política de minerais críticos do Brasil",
+      "resumo": "Charles Trocate é professor visitante da Universidade Federal da Bahia (Ufba), no Instituto de Geociências, e integrante do Movimento pela Soberania Popular na Mineração (MAM). Em lavra recente, apresentou obras...",
+      "url": "https://www.brasildefato.com.br/2027/01/01/mineracao-soberania-e-seguranca-alimentar-os-limites-da-nova-politica-de-minerais-criticos-do-brasil/",
+      "imagem": "https://www.brasildefato.com.br/wp-content/uploads/2026/09/exploracaodemetaiscriticosimpactamcomunidadesemmg02-5f06140d.webp",
+      "data": "Fri, 01 Jan 2027"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "Local bombardeado pelos EUA em Cuba produzia itens de cozinha e tinha drones que não passavam de 10 km; BdF visitou fábrica em Havana",
+      "resumo": "Utensílios de cozinha, talheres, equipamentos gastronômicos e portas metálicas para residências eram fabricados na instalação militar bombardeada pelos Estados Unidos em Havana, segundo autoridades cubanas. O Brasil de...",
+      "url": "https://www.brasildefato.com.br/2027/01/01/local-bombardeado-pelos-eua-em-cuba-produzia-itens-de-cozinha-e-tinha-drones-que-nao-passavam-de-10-km-bdf-visitou-fabrica-em-havana/",
       "imagem": "",
       "data": "Fri, 01 Jan 2027"
     },
     {
-      "veiculo": "ICL Notícias",
-      "titulo": "Lula veta regra que livraria Congresso e Judiciário de cortes para atingir meta fiscal",
-      "resumo": "O presidente Luiz Inácio Lula da Silva (PT) vetou, na quinta-feira (31), um trecho da Lei de Diretrizes Orçamentárias (LDO) de 2027 que atribuía exclusivamente ao Executivo a responsabilidade pelo contingenciamento de...",
-      "url": "https://iclnoticias.com.br/lula-veta-regra-que-livraria-congresso/",
+      "veiculo": "Brasil de Fato",
+      "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta (1º)",
+      "resumo": "A partir desta sexta-feira (1º) está valendo o novo valor do salário mínimo de R$ 1.743. O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122. Apesar de começar a valer hoje, os trabalhadores só vão receber o...",
+      "url": "https://www.brasildefato.com.br/2027/01/01/salario-minimo-de-r-1743-passa-a-valer-nesta-sexta-1o/",
+      "imagem": "",
+      "data": "Fri, 01 Jan 2027"
+    },
+    {
+      "veiculo": "Brasil de Fato",
+      "titulo": "‘Venceremos todos os obstáculos’: Raúl Castro e Díaz-Canel exaltam unidade contra ameaças dos EUA nos 68 anos da Revolução Cubana",
+      "resumo": "A Revolução Cubana completa 68 anos nesta sexta-feira (1º), quatro dias depois do ataque dos Estados Unidos a Havana, com um chamado à unidade feito por duas gerações de dirigentes do país. Em mensagens à população, o...",
+      "url": "https://www.brasildefato.com.br/2027/01/01/venceremos-todos-os-obstaculos-raul-castro-e-diaz-canel-exaltam-unidade-contra-ameacas-dos-eua-nos-68-anos-da-revolucao-cubana/",
       "imagem": "",
       "data": "Fri, 01 Jan 2027"
     },
